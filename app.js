@@ -16,8 +16,7 @@ window.addEventListener('DOMContentLoaded', async () => {
     bouwTagFilters();
     renderOverzicht(allePrompts);
   } catch (e) {
-    document.getElementById('prompts-grid').innerHTML = 
-      '<p style="color:#dc2626;">Kan <b>prompts/index.json</b> nog niet vinden.</p>';
+    document.getElementById('prompts-grid').textContent = 'Kan prompts/index.json nog niet vinden.';
   }
 });
 
@@ -26,10 +25,12 @@ function updateApiStatus() {
   const badge = document.getElementById('api-status');
   if (key && key.startsWith('sk-')) {
     badge.textContent = '✓ API-key actief';
-    badge.style.background = '#d1fae5'; badge.style.color = '#065f46';
+    badge.style.background = '#d1fae5';
+    badge.style.color = '#065f46';
   } else {
     badge.textContent = 'Geen API-key';
-    badge.style.background = '#fef3c7'; badge.style.color = '#92400e';
+    badge.style.background = '#fef3c7';
+    badge.style.color = '#92400e';
   }
 }
 
@@ -53,9 +54,15 @@ function slaApiKeyOp() {
 function bouwTagFilters() {
   const tagSet = new Set(['Alles']);
   allePrompts.forEach(p => (p.tags || []).forEach(t => tagSet.add(t)));
-  document.getElementById('tag-filters').innerHTML = [...tagSet].map(tag => 
-    '<button onclick="kiesTag(\'' + tag.replace(/'/g, "\\'") + '\')" class="tag-btn ' + (tag === actieveTag ? 'active' : '') + '">' + tag + '</button>'
-  ).join('');
+  const container = document.getElementById('tag-filters');
+  container.innerHTML = '';
+  [...tagSet].forEach(tag => {
+    const btn = document.createElement('button');
+    btn.className = 'tag-btn' + (tag === actieveTag ? ' active' : '');
+    btn.textContent = tag;
+    btn.onclick = () => kiesTag(tag);
+    container.appendChild(btn);
+  });
 }
 
 function kiesTag(tag) {
@@ -72,15 +79,20 @@ function filterPrompts() {
   ));
 }
 
+function bewerkOpGitHub(slug) {
+  const delen = ['https://github.com', 'allardstrijker', 'Prompts', 'edit', 'main', 'prompts', slug + '.md'];
+  window.open(delen.join('/'), '_blank', 'noopener');
+}
+
 function renderOverzicht(lijst) {
   const grid = document.getElementById('prompts-grid');
   grid.className = 'tag-columns';
+  grid.innerHTML = '';
   if (!lijst.length) {
-    grid.innerHTML = '<p>Geen prompts gevonden.</p>';
+    grid.textContent = 'Geen prompts gevonden.';
     return;
   }
 
-  // Groepeer prompts per tag (ondersteunt automatisch alle toekomstige tags)
   const groepen = {};
   lijst.forEach(p => {
     const tags = (p.tags && p.tags.length) ? p.tags : ['Algemeen'];
@@ -91,32 +103,61 @@ function renderOverzicht(lijst) {
     });
   });
 
-  // Sorteer tag-groepen alfabetisch
   const gesorteerdeTags = Object.keys(groepen).sort((a, b) => a.localeCompare(b));
 
-  grid.innerHTML = gesorteerdeTags.map(tag => {
+  gesorteerdeTags.forEach(tag => {
     const items = groepen[tag].sort((a, b) => a.title.localeCompare(b.title));
-    const rijenHtml = items.map(p => {
-      const editUrl = 'https://github.com' + p.slug + '.md';
-      const iconInhoud = p.image ? '<img src="' + p.image + '" alt="Bewerk" />' : '✏️';
-      
-      return '<div class="compact-item">' +
-        '<a href="' + editUrl + '" target="_blank" rel="noopener" class="edit-icon-link" title="Bewerk bronbestand in github.dev">' + iconInhoud + '</a>' +
-        '<span class="compact-title" onclick="openPrompt(\'' + p.slug + '\')">' + p.title + '</span>' +
-      '</div>';
-    }).join('');
+    
+    const groupDiv = document.createElement('div');
+    groupDiv.className = 'tag-group';
 
-    return '<div class="tag-group">' +
-      '<h3 class="tag-group-title">' +
-        '<span>' + tag + '</span>' +
-        '<span class="tag-count">' + items.length + '</span>' +
-      '</h3>' +
-      '<div class="compact-list">' + rijenHtml + '</div>' +
-    '</div>';
-  }).join('');
+    const titleH3 = document.createElement('h3');
+    titleH3.className = 'tag-group-title';
+    const titleSpan = document.createElement('span');
+    titleSpan.textContent = tag;
+    const countSpan = document.createElement('span');
+    countSpan.className = 'tag-count';
+    countSpan.textContent = items.length;
+    titleH3.appendChild(titleSpan);
+    titleH3.appendChild(countSpan);
+    groupDiv.appendChild(titleH3);
+
+    const listDiv = document.createElement('div');
+    listDiv.className = 'compact-list';
+
+    items.forEach(p => {
+      const itemDiv = document.createElement('div');
+      itemDiv.className = 'compact-item';
+
+      const iconSpan = document.createElement('span');
+      iconSpan.className = 'edit-icon-link';
+      iconSpan.style.cursor = 'pointer';
+      iconSpan.title = 'Bewerk bronbestand op GitHub';
+      iconSpan.onclick = () => bewerkOpGitHub(p.slug);
+
+      if (p.image) {
+        const img = document.createElement('img');
+        img.src = p.image;
+        img.alt = 'Bewerk';
+        iconSpan.appendChild(img);
+      } else {
+        iconSpan.textContent = '✏️';
+      }
+
+      const titleText = document.createElement('span');
+      titleText.className = 'compact-title';
+      titleText.textContent = p.title;
+      titleText.onclick = () => openPrompt(p.slug);
+
+      itemDiv.appendChild(iconSpan);
+      itemDiv.appendChild(titleText);
+      listDiv.appendChild(itemDiv);
+    });
+
+    groupDiv.appendChild(listDiv);
+    grid.appendChild(groupDiv);
+  });
 }
-
-
 async function openPrompt(slug) {
   const meta = allePrompts.find(p => p.slug === slug);
   const res = await fetch('prompts/' + slug + '.md');
@@ -126,7 +167,6 @@ async function openPrompt(slug) {
   }
   const mdTekst = await res.text().then(t => t.replace(/\r\n/g, '\n'));
   
-  // Splits ALLEEN op de eerste twee --- lijnen bovenaan
   let fm = '';
   let body = mdTekst;
   if (mdTekst.startsWith('---\n')) {
@@ -145,7 +185,6 @@ async function openPrompt(slug) {
     return (enkel && enkel[1] && enkel[1] !== '""') ? enkel[1].trim() : '';
   }
 
-  // Controleer of body is opgedeeld met onze vaste sectiekoppen
   let uitleg = leesYamlVeld('wat_doet_het') || meta.summary || 'Geen beschrijving.';
   let sjabloon = body;
   let bronnen = leesYamlVeld('bronnen');
@@ -167,10 +206,22 @@ async function openPrompt(slug) {
   }
 
   document.getElementById('detail-titel').textContent = meta.title;
-  document.getElementById('detail-tags').innerHTML = (meta.tags || []).map(t => '<span class="badge">' + t + '</span>').join('');
+  const tagsContainer = document.getElementById('detail-tags');
+  tagsContainer.innerHTML = '';
+  (meta.tags || []).forEach(t => {
+    const badge = document.createElement('span');
+    badge.className = 'badge';
+    badge.textContent = t;
+    tagsContainer.appendChild(badge);
+  });
+
   const imgEl = document.getElementById('detail-image');
-  if (meta.image) { imgEl.src = meta.image; imgEl.classList.remove('hidden'); }
-  else { imgEl.classList.add('hidden'); }
+  if (meta.image) {
+    imgEl.src = meta.image;
+    imgEl.classList.remove('hidden');
+  } else {
+    imgEl.classList.add('hidden');
+  }
 
   document.getElementById('detail-uitleg').innerHTML = renderMd(uitleg);
   document.getElementById('prompt-editor').value = sjabloon;
@@ -179,11 +230,17 @@ async function openPrompt(slug) {
   toggleSectie('blok-voorbeeld', 'detail-voorbeeld', voorbeeld);
 
   const opBlok = document.getElementById('blok-openingen');
+  const opContainer = document.getElementById('detail-openingen');
+  opContainer.innerHTML = '';
   if (openingen) {
     const regels = openingen.split('\n').map(r => r.replace(/^[-*•–]\s*/, '').replace(/^[“"]|[”"]$/g, '').trim()).filter(Boolean);
-    document.getElementById('detail-openingen').innerHTML = regels.map(r => 
-      '<button class="tag-btn" onclick="document.getElementById(\'extra-input\').value=this.textContent.trim()">' + r + '</button>'
-    ).join('');
+    regels.forEach(r => {
+      const btn = document.createElement('button');
+      btn.className = 'tag-btn';
+      btn.textContent = r;
+      btn.onclick = () => { document.getElementById('extra-input').value = r; };
+      opContainer.appendChild(btn);
+    });
     opBlok.classList.remove('hidden');
   } else {
     opBlok.classList.add('hidden');
@@ -282,9 +339,15 @@ async function voerPromptUit() {
 
 async function stuurVervolgvraag() {
   const el = document.getElementById('vervolg-input');
-  if (!el.value.trim()) return;
-  gesprekBerichten.push({ role: 'user', content: el.value.trim() });
-  document.getElementById('chat-geschiedenis').insertAdjacentHTML('beforeend', '<div class="chat-user"><b>Jij:</b> ' + el.value.trim() + '</div>');
+  const tekst = el.value.trim();
+  if (!tekst) return;
+  gesprekBerichten.push({ role: 'user', content: tekst });
+  
+  const userDiv = document.createElement('div');
+  userDiv.className = 'chat-user';
+  userDiv.textContent = 'Jij: ' + tekst;
+  document.getElementById('chat-geschiedenis').appendChild(userDiv);
+  
   el.value = '';
   await stuurNaarOpenAI();
 }
@@ -293,8 +356,12 @@ async function stuurNaarOpenAI() {
   const knop = document.getElementById('uitvoer-knop');
   knop.disabled = true;
   knop.textContent = '⏳ Bezig...';
-  const laadId = 'laad-' + Date.now();
-  document.getElementById('chat-geschiedenis').insertAdjacentHTML('beforeend', '<p id="' + laadId + '"><i>AI denkt na...</i></p>');
+  
+  const laadP = document.createElement('p');
+  laadP.textContent = 'AI denkt na...';
+  laadP.style.fontStyle = 'italic';
+  document.getElementById('chat-geschiedenis').appendChild(laadP);
+
   try {
     const res = await fetch('https://openai.com', {
       method: 'POST',
@@ -308,20 +375,21 @@ async function stuurNaarOpenAI() {
       })
     });
     const data = await res.json();
-    document.getElementById(laadId)?.remove();
+    laadP.remove();
     if (data.error) throw new Error(data.error.message);
     const antw = data.choices[0].message.content;
     gesprekBerichten.push({ role: 'assistant', content: antw });
+
     const aiDiv = document.createElement('div');
     aiDiv.className = 'chat-ai';
     aiDiv.innerHTML = renderMd(antw);
     document.getElementById('chat-geschiedenis').appendChild(aiDiv);
   } catch (e) {
-    document.getElementById(laadId)?.remove();
+    laadP.remove();
     const errDiv = document.createElement('div');
     errDiv.className = 'chat-ai';
     errDiv.style.color = '#dc2626';
-    errDiv.innerHTML = 'Fout: ' + e.message;
+    errDiv.textContent = 'Fout: ' + e.message;
     document.getElementById('chat-geschiedenis').appendChild(errDiv);
   } finally {
     knop.disabled = false;
