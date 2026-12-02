@@ -1,6 +1,7 @@
 name: Update Prompt Index
 
 on:
+workflow_dispatch:
   push:
     paths:
       - 'prompts/*.md'
