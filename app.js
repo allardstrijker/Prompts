@@ -97,7 +97,7 @@ function renderOverzicht(lijst) {
   grid.innerHTML = gesorteerdeTags.map(tag => {
     const items = groepen[tag].sort((a, b) => a.title.localeCompare(b.title));
     const rijenHtml = items.map(p => {
-      const editUrl = 'https://github.dev' + p.slug + '.md';
+      const editUrl = 'https://github.com' + p.slug + '.md';
       const iconInhoud = p.image ? '<img src="' + p.image + '" alt="Bewerk" />' : '✏️';
       
       return '<div class="compact-item">' +
