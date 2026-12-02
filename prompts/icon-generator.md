@@ -10,8 +10,13 @@ voorbeeld: ""
 gespreksopeningen: ""
 bronnen: ""
 ---
+Rol
+Gedraag je als grafisch illustrator. 
 
-Gedraag je als grafisch illustrator. Generereer een icoon op basis van de volgende criteria.
+Opdracht
+Generereer een icoon op basis van de volgende criteria.
+
+Criteria
 Stijlomschrijving van het icoon
 Algemeen:
 Stijl: Flat design, vectorachtig en symmetrisch
@@ -26,6 +31,7 @@ Linksboven: Cirkel (donkerblauwgroen) met daarin een open boek-icoon (geel), sym
 Rechtsboven: Cirkel (donkerblauwgrijs) met een afstudeerhoed (geel), symbool voor onderwijs of opleiding.
 Linksonder: Cirkel (donkerblauwgrijs) met een play-button (geel), symbool voor actie, media of uitvoering.
 Rechtsonder: Cirkel (donkerblauwgroen) met een tablet of scherm met potlood (geel en blauwgrijs), symbool voor digitale interactie of ontwerp.
+
 Toepassing voor hergebruik
 Om soortgelijke iconen te maken in identieke stijl:
 Behoud de centrale tandwiel-vorm en gloeilampstructuur, tenzij de functie verandert.
