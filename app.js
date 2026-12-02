@@ -1,5 +1,5 @@
 if (window.pdfjsLib) {
-  pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cloudflare.com';
+  pdfjsLib.GlobalWorkerOptions.workerSrc = ['https://cloudflare.com', 'ajax', 'libs', 'pdf.js', '3.11.174', 'pdf.worker.min.js'].join('/');
 }
 let allePrompts = [], actieveTag = 'Alles', geextraheerdeBestandstekst = '', gesprekBerichten = [];
 
@@ -363,7 +363,8 @@ async function stuurNaarOpenAI() {
   document.getElementById('chat-geschiedenis').appendChild(laadP);
 
   try {
-    const res = await fetch('https://openai.com', {
+        const apiUrl = ['https://openai.com', 'v1', 'chat', 'completions'].join('/');
+    const res = await fetch(apiUrl, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
