@@ -1,1 +1,173 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prompt Bibliotheek & Werkplaats</title>
+  
+  <!-- Tailwind CSS voor strakke vormgeving -->
+  <script src="https://tailwindcss.com"></script>
+  <!-- Marked.js om Markdown netjes te tonen -->
+  <script src="https://jsdelivr.net"></script>
+  <!-- PDF.js om PDF-bestanden in de browser uit te lezen -->
+  <script src="https://cloudflare.com"></script>
+  <!-- Mammoth.js om Word (.docx) bestanden uit te lezen -->
+  <script src="https://cloudflare.com"></script>
 
+  <style>
+    .prose h2 { font-size: 1.25rem; font-weight: 700; margin-top: 1.25rem; margin-bottom: 0.5rem; color: #1e293b; }
+    .prose h3 { font-size: 1.1rem; font-weight: 600; margin-top: 1rem; margin-bottom: 0.4rem; color: #334155; }
+    .prose p { margin-bottom: 0.75rem; line-height: 1.6; }
+    .prose ul, .prose ol { margin-left: 1.5rem; margin-bottom: 0.75rem; list-style-type: disc; }
+    .prose ol { list-style-type: decimal; }
+    .prose code { background: #f1f5f9; padding: 0.15rem 0.35rem; border-radius: 0.25rem; font-size: 0.875em; }
+    .prose pre { background: #0f172a; color: #f8fafc; padding: 1rem; border-radius: 0.5rem; overflow-x: auto; margin-bottom: 1rem; }
+    .prose pre code { background: transparent; color: inherit; padding: 0; }
+    .prose table { width: 100%; border-collapse: collapse; margin-bottom: 1rem; }
+    .prose th, .prose td { border: 1px solid #cbd5e1; padding: 0.5rem; text-align: left; }
+    .prose th { background: #f8fafc; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+
+  <!-- Navigatiebalk -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-10">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-3 cursor-pointer" onclick="toonOverzicht()">
+        <div class="bg-indigo-600 text-white font-bold p-2 rounded-lg">AI</div>
+        <div>
+          <h1 class="text-xl font-bold text-slate-900 leading-tight">Prompt Bibliotheek</h1>
+          <p class="text-xs text-slate-500">Onderwijs, Toetsing & Curriculumontwikkeling</p>
+        </div>
+      </div>
+
+      <!-- API Key knop -->
+      <div class="flex items-center gap-2">
+        <span id="api-status" class="text-xs font-medium px-2.5 py-1 rounded-full bg-amber-100 text-amber-800">
+          Geen API-key ingesteld
+        </span>
+        <button onclick="openApiModal()" class="text-sm bg-slate-800 hover:bg-slate-700 text-white px-3.5 py-2 rounded-lg font-medium transition">
+          🔑 OpenAI Sleutel
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hoofdinhoud -->
+  <main class="max-w-6xl mx-auto px-4 py-8 flex-grow w-full">
+    
+    <!-- WEERGAVE 1: OVERZICHT MET ZOEKEN & TAGS -->
+    <section id="overzicht-view">
+      <div class="mb-6 flex flex-col md:flex-row gap-4 justify-between items-start md:items-center">
+        <input type="text" id="zoekbalk" oninput="filterPrompts()" placeholder="Zoek op titel of onderwerp..." 
+               class="w-full md:w-96 px-4 py-2.5 bg-white border border-slate-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+        
+        <div id="tag-filters" class="flex flex-wrap gap-2">
+          <!-- Tags worden hier dynamisch geladen -->
+        </div>
+      </div>
+
+      <div id="prompts-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <p class="text-slate-500">Prompts laden...</p>
+      </div>
+    </section>
+
+    <!-- WEERGAVE 2: DETAIL & UITVOEREN VAN ÉÉN PROMPT -->
+    <section id="detail-view" class="hidden">
+      <button onclick="toonOverzicht()" class="mb-6 inline-flex items-center gap-2 text-sm font-medium text-indigo-600 hover:text-indigo-800">
+        ← Terug naar alle prompts
+      </button>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <!-- Linkerkolom: Uitleg, Voorbeeld & Bronnen -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+            <div class="flex items-start gap-4 mb-4">
+              <img id="detail-image" src="" alt="" class="w-16 h-16 rounded-lg object-cover bg-slate-100 hidden" />
+              <div>
+                <div id="detail-tags" class="flex flex-wrap gap-1.5 mb-2"></div>
+                <h2 id="detail-titel" class="text-2xl font-bold text-slate-900"></h2>
+              </div>
+            </div>
+
+            <div id="blok-uitleg" class="mt-4">
+              <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-2">Wat doet de prompt?</h3>
+              <div id="detail-uitleg" class="prose text-sm text-slate-700"></div>
+            </div>
+          </div>
+
+          <!-- Bronnen kaart -->
+          <div id="blok-bronnen" class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hidden">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-2">Benodigde bronnen & documenten</h3>
+            <div id="detail-bronnen" class="prose text-sm text-slate-700"></div>
+          </div>
+
+          <!-- Voorbeeld kaart -->
+          <div id="blok-voorbeeld" class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hidden">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-2">Voorbeeldinvoer</h3>
+            <div id="detail-voorbeeld" class="prose text-sm text-slate-600 bg-slate-50 p-3 rounded-lg border border-slate-100"></div>
+          </div>
+        </div>
+
+        <!-- Rechterkolom: Interactieve Prompt Werkplaats -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-lg font-bold text-slate-900">Promptsjabloon (aanpasbaar)</h3>
+              <button onclick="kopieerPrompt()" class="text-xs bg-slate-100 hover:bg-slate-200 text-slate-700 px-3 py-1.5 rounded-md font-medium transition">
+                📋 Kopieer voor ChatGPT
+              </button>
+            </div>
+            <p class="text-xs text-slate-500 mb-3">Vul eventuele tekst tussen <code>[haakjes]</code> of <code>{{accolades}}</code> hieronder direct aan, of voeg hieronder je bestanden en context toe.</p>
+            
+            <textarea id="prompt-editor" rows="10" class="w-full p-3.5 text-sm font-mono bg-slate-50 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+
+            <!-- Bestandsupload & Extra Context -->
+            <div class="mt-5 pt-5 border-t border-slate-200 space-y-4">
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-1">📎 Voeg brondocumenten toe (PDF, Word .docx, TXT, CSV)</label>
+                <input type="file" id="bestand-input" multiple accept=".pdf,.docx,.txt,.csv,.md" onchange="verwerkBestanden(event)"
+                       class="block w-full text-sm text-slate-500 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-sm file:font-semibold file:bg-indigo-50 file:text-indigo-700 hover:file:bg-indigo-100" />
+                <p id="bestand-status" class="text-xs text-emerald-600 mt-1.5 font-medium"></p>
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-1">✍️ Jouw casus, leerdoelen of aanvullende instructie</label>
+                <textarea id="extra-input" rows="3" placeholder="Typ of plak hier je eigen gegevens..." 
+                          class="w-full p-3 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+              </div>
+
+              <!-- Gespreksopeningen als snelkeuze-knoppen -->
+              <div id="blok-openingen" class="hidden">
+                <span class="block text-xs font-semibold text-slate-500 mb-1.5">Snelstart / Gespreksopeningen:</span>
+                <div id="detail-openingen" class="flex flex-wrap gap-2"></div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                <select id="model-keuze" class="text-sm border border-slate-300 rounded-lg px-3 py-2 bg-white">
+                  <option value="gpt-4o">Model: GPT-4o (Aanbevolen)</option>
+                  <option value="gpt-4o-mini">Model: GPT-4o-mini (Snel & goedkoop)</option>
+                  <option value="o3-mini">Model: o3-mini (Redeneren)</option>
+                </select>
+
+                <button id="uitvoer-knop" onclick="voerPromptUit()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-6 py-2.5 rounded-lg shadow-sm transition flex items-center gap-2">
+                  ▶ Uitvoeren met AI
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Resultaat & Vervolggesprek -->
+          <div id="resultaat-kaart" class="bg-white p-6 rounded-xl border border-indigo-200 shadow-sm hidden">
+            <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
+              <h3 class="text-lg font-bold text-slate-900">Resultaat</h3>
+              <button onclick="kopieerResultaat()" class="text-xs bg-indigo-50 hover:bg-indigo-100 text-indigo-700 px-3 py-1.5 rounded-md font-medium">
+                📋 Kopieer antwoord
+              </button>
+            </div>
+            
+            <div id="chat-geschiedenis" class="space-y-6"></div>
+
+            <!-- Vervolgvraag sturen (handig voor stapsgewijze prompts!) -->
+            <div class="mt-6 pt-4 border-t border-slate-200 flex gap-2">
