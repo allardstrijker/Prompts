@@ -92,14 +92,51 @@ function renderOverzicht(lijst) {
 async function openPrompt(slug) {
   const meta = allePrompts.find(p => p.slug === slug);
   const res = await fetch('prompts/' + slug + '.md');
-  const mdTekst = await res.text();
-  const body = mdTekst.replace(/^---[\s\S]*?---\n*/, '');
-  const secties = {};
-  body.split(/^## /m).forEach(deel => {
-    if (!deel.trim()) return;
-    const regels = deel.split('\n');
-    secties[regels[0].trim().toLowerCase()] = regels.slice(1).join('\n').trim();
-  });
+  if (!res.ok) {
+    alert('Bestand prompts/' + slug + '.md is nog niet beschikbaar.');
+    return;
+  }
+  const mdTekst = await res.text().then(t => t.replace(/\r\n/g, '\n'));
+  
+  // Splits ALLEEN op de eerste twee --- lijnen bovenaan
+  let fm = '';
+  let body = mdTekst;
+  if (mdTekst.startsWith('---\n')) {
+    const eindIndex = mdTekst.indexOf('\n---\n', 4);
+    if (eindIndex !== -1) {
+      fm = mdTekst.slice(4, eindIndex);
+      body = mdTekst.slice(eindIndex + 5).trim();
+    }
+  }
+
+  function leesYamlVeld(naam) {
+    const regex = new RegExp('^' + naam + ':\\s*\\|\\s*\\n((?:  .*\\n?)*)', 'm');
+    const m = fm.match(regex);
+    if (m && m[1]) return m[1].replace(/^  /gm, '').trim();
+    const enkel = fm.match(new RegExp('^' + naam + ':\\s*"?(.*?)"?$', 'm'));
+    return (enkel && enkel[1] && enkel[1] !== '""') ? enkel[1].trim() : '';
+  }
+
+  // Controleer of body is opgedeeld met onze vaste sectiekoppen
+  let uitleg = leesYamlVeld('wat_doet_het') || meta.summary || 'Geen beschrijving.';
+  let sjabloon = body;
+  let bronnen = leesYamlVeld('bronnen');
+  let voorbeeld = leesYamlVeld('voorbeeld');
+  let openingen = leesYamlVeld('gespreksopeningen');
+
+  if (body.includes('## Promptsjabloon')) {
+    const secties = {};
+    body.split(/^## /m).forEach(deel => {
+      if (!deel.trim()) return;
+      const regels = deel.split('\n');
+      secties[regels[0].trim().toLowerCase()] = regels.slice(1).join('\n').trim();
+    });
+    if (secties['wat doet de prompt?']) uitleg = secties['wat doet de prompt?'];
+    if (secties['promptsjabloon']) sjabloon = secties['promptsjabloon'];
+    if (secties['bronnen']) bronnen = secties['bronnen'];
+    if (secties['voorbeeld']) voorbeeld = secties['voorbeeld'];
+    if (secties['gespreksopeningen']) openingen = secties['gespreksopeningen'];
+  }
 
   document.getElementById('detail-titel').textContent = meta.title;
   document.getElementById('detail-tags').innerHTML = (meta.tags || []).map(t => '<span class="badge">' + t + '</span>').join('');
@@ -107,13 +144,12 @@ async function openPrompt(slug) {
   if (meta.image) { imgEl.src = meta.image; imgEl.classList.remove('hidden'); }
   else { imgEl.classList.add('hidden'); }
 
-  document.getElementById('detail-uitleg').innerHTML = renderMd(secties['wat doet de prompt?'] || 'Geen beschrijving.');
-  document.getElementById('prompt-editor').value = secties['promptsjabloon'] || body;
+  document.getElementById('detail-uitleg').innerHTML = renderMd(uitleg);
+  document.getElementById('prompt-editor').value = sjabloon;
 
-  toggleSectie('blok-bronnen', 'detail-bronnen', secties['bronnen']);
-  toggleSectie('blok-voorbeeld', 'detail-voorbeeld', secties['voorbeeld']);
+  toggleSectie('blok-bronnen', 'detail-bronnen', bronnen);
+  toggleSectie('blok-voorbeeld', 'detail-voorbeeld', voorbeeld);
 
-  const openingen = secties['gespreksopeningen'];
   const opBlok = document.getElementById('blok-openingen');
   if (openingen) {
     const regels = openingen.split('\n').map(r => r.replace(/^[-*•–]\s*/, '').replace(/^[“"]|[”"]$/g, '').trim()).filter(Boolean);
