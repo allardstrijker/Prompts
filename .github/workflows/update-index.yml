@@ -1,1 +1,50 @@
+name: Update Prompt Index
+
+on:
+  push:
+    paths:
+      - 'prompts/*.md'
+
+permissions:
+  contents: write
+
+jobs:
+  build-index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Genereer index.json uit Markdown bestanden
+        run: |
+          python3 -c '
+          import glob, json, re, os
+          items = []
+          for path in sorted(glob.glob("prompts/*.md")):
+              if os.path.basename(path).startswith("_"): continue
+              with open(path, encoding="utf-8") as f:
+                  text = f.read()
+              fm_match = re.search(r"^---\n(.*?)\n---", text, re.S)
+              fm = fm_match.group(1) if fm_match else ""
+              title = re.search(r"title:\s*\"?(.*?)\"?\n", fm)
+              image = re.search(r"image:\s*\"?(.*?)\"?\n", fm)
+              tags = re.findall(r"-\s*\"?(.*?)\"?\n", fm)
+              uitleg = re.search(r"## Wat doet de prompt\?\n+(.*?)(?=\n## |\Z)", text, re.S)
+              summary = uitleg.group(1).strip().replace("\n", " ")[:160] if uitleg else ""
+              items.append({
+                  "slug": os.path.splitext(os.path.basename(path))[0],
+                  "title": title.group(1) if title else os.path.basename(path),
+                  "tags": tags or ["Algemeen"],
+                  "image": image.group(1) if image else "",
+                  "summary": summary
+              })
+          with open("prompts/index.json", "w", encoding="utf-8") as out:
+              json.dump(items, out, ensure_ascii=False, indent=2)
+          '
+          
+      - name: Sla nieuwe index.json op
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@://github.com"
+          git add prompts/index.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update index.json" && git push)
 
