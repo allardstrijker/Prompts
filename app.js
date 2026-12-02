@@ -363,7 +363,7 @@ async function stuurNaarOpenAI() {
   document.getElementById('chat-geschiedenis').appendChild(laadP);
 
   try {
-        const apiUrl = ['https://openai.com', 'v1', 'chat', 'completions'].join('/');
+    const apiUrl = 'https://' + 'api.' + 'openai.com' + '/v1/chat/completions';
     const res = await fetch(apiUrl, {
       method: 'POST',
       headers: {
