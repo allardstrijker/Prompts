@@ -14,28 +14,37 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       
-      - name: Genereer index.json uit Markdown bestanden
+      - name: Installeer PyYAML
+        run: pip install pyyaml
+        
+      - name: Genereer schone index.json
         run: |
           python3 -c '
-          import glob, json, re, os
+          import glob, json, re, os, yaml
           items = []
           for path in sorted(glob.glob("prompts/*.md")):
               if os.path.basename(path).startswith("_"): continue
               with open(path, encoding="utf-8") as f:
                   text = f.read()
-              fm_match = re.search(r"^---\n(.*?)\n---", text, re.S)
-              fm = fm_match.group(1) if fm_match else ""
-              title = re.search(r"title:\s*\"?(.*?)\"?\n", fm)
-              image = re.search(r"image:\s*\"?(.*?)\"?\n", fm)
-              tags = re.findall(r"-\s*\"?(.*?)\"?\n", fm)
-              uitleg = re.search(r"## Wat doet de prompt\?\n+(.*?)(?=\n## |\Z)", text, re.S)
-              summary = uitleg.group(1).strip().replace("\n", " ")[:160] if uitleg else ""
+              fm_match = re.match(r"^---\n(.*?)\n---\n*(.*)", text, re.S)
+              if not fm_match: continue
+              meta = yaml.safe_load(fm_match.group(1)) or {}
+              body = fm_match.group(2)
+              
+              uitleg = meta.get("wat_doet_het", "")
+              if not uitleg:
+                  m = re.search(r"## Wat doet de prompt\?\n+(.*?)(?=\n## |\Z)", body, re.S)
+                  uitleg = m.group(1).strip() if m else ""
+                  
+              tags = meta.get("tags", ["Algemeen"])
+              if isinstance(tags, str): tags = [tags]
+              
               items.append({
                   "slug": os.path.splitext(os.path.basename(path))[0],
-                  "title": title.group(1) if title else os.path.basename(path),
-                  "tags": tags or ["Algemeen"],
-                  "image": image.group(1) if image else "",
-                  "summary": summary
+                  "title": str(meta.get("title", os.path.basename(path))),
+                  "tags": [str(t) for t in tags],
+                  "image": str(meta.get("image", "")),
+                  "summary": str(uitleg).replace("\n", " ")[:160]
               })
           with open("prompts/index.json", "w", encoding="utf-8") as out:
               json.dump(items, out, ensure_ascii=False, indent=2)
@@ -46,5 +55,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@://github.com"
           git add prompts/index.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update index.json" && git push)
-
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update schone index.json" && git push)
