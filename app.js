@@ -74,20 +74,48 @@ function filterPrompts() {
 
 function renderOverzicht(lijst) {
   const grid = document.getElementById('prompts-grid');
+  grid.className = 'tag-columns';
   if (!lijst.length) {
     grid.innerHTML = '<p>Geen prompts gevonden.</p>';
     return;
   }
-  grid.innerHTML = lijst.map(p => {
-    const badges = (p.tags || []).map(t => '<span class="badge">' + t + '</span>').join('');
-    const img = p.image ? '<img src="' + p.image + '" alt="" />' : '';
-    return '<div class="card" onclick="openPrompt(\'' + p.slug + '\')">' +
-      '<div><div class="card-header"><div>' + badges + '</div>' + img + '</div>' +
-      '<h3 style="margin:0 0 0.5rem 0; font-size:1.1rem;">' + p.title + '</h3>' +
-      '<p style="margin:0; font-size:0.88rem; color:#475569; line-height:1.5;">' + (p.summary || '') + '</p></div>' +
-      '<div style="margin-top:1rem; padding-top:0.75rem; border-top:1px solid #f1f5f9; color:#4f46e5; font-weight:600; font-size:0.85rem;">Open prompt →</div></div>';
+
+  // Groepeer prompts per tag (ondersteunt automatisch alle toekomstige tags)
+  const groepen = {};
+  lijst.forEach(p => {
+    const tags = (p.tags && p.tags.length) ? p.tags : ['Algemeen'];
+    tags.forEach(tag => {
+      if (actieveTag !== 'Alles' && tag !== actieveTag) return;
+      if (!groepen[tag]) groepen[tag] = [];
+      groepen[tag].push(p);
+    });
+  });
+
+  // Sorteer tag-groepen alfabetisch
+  const gesorteerdeTags = Object.keys(groepen).sort((a, b) => a.localeCompare(b));
+
+  grid.innerHTML = gesorteerdeTags.map(tag => {
+    const items = groepen[tag].sort((a, b) => a.title.localeCompare(b.title));
+    const rijenHtml = items.map(p => {
+      const editUrl = 'https://github.dev' + p.slug + '.md';
+      const iconInhoud = p.image ? '<img src="' + p.image + '" alt="Bewerk" />' : '✏️';
+      
+      return '<div class="compact-item">' +
+        '<a href="' + editUrl + '" target="_blank" rel="noopener" class="edit-icon-link" title="Bewerk bronbestand in github.dev">' + iconInhoud + '</a>' +
+        '<span class="compact-title" onclick="openPrompt(\'' + p.slug + '\')">' + p.title + '</span>' +
+      '</div>';
+    }).join('');
+
+    return '<div class="tag-group">' +
+      '<h3 class="tag-group-title">' +
+        '<span>' + tag + '</span>' +
+        '<span class="tag-count">' + items.length + '</span>' +
+      '</h3>' +
+      '<div class="compact-list">' + rijenHtml + '</div>' +
+    '</div>';
   }).join('');
 }
+
 
 async function openPrompt(slug) {
   const meta = allePrompts.find(p => p.slug === slug);
