@@ -1,0 +1,266 @@
+if (window.pdfjsLib) {
+  pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cloudflare.com';
+}
+let allePrompts = [], actieveTag = 'Alles', geextraheerdeBestandstekst = '', gesprekBerichten = [];
+
+function renderMd(txt) {
+  return window.marked ? marked.parse(txt) : txt.replace(/\n/g, '<br>');
+}
+
+window.addEventListener('DOMContentLoaded', async () => {
+  updateApiStatus();
+  try {
+    const res = await fetch('prompts/index.json');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    allePrompts = await res.json();
+    bouwTagFilters();
+    renderOverzicht(allePrompts);
+  } catch (e) {
+    document.getElementById('prompts-grid').innerHTML = 
+      '<p style="color:#dc2626;">Kan <b>prompts/index.json</b> nog niet vinden.</p>';
+  }
+});
+
+function updateApiStatus() {
+  const key = localStorage.getItem('openai_api_key');
+  const badge = document.getElementById('api-status');
+  if (key && key.startsWith('sk-')) {
+    badge.textContent = '✓ API-key actief';
+    badge.style.background = '#d1fae5'; badge.style.color = '#065f46';
+  } else {
+    badge.textContent = 'Geen API-key';
+    badge.style.background = '#fef3c7'; badge.style.color = '#92400e';
+  }
+}
+
+function openApiModal() {
+  document.getElementById('api-key-veld').value = localStorage.getItem('openai_api_key') || '';
+  document.getElementById('api-modal').classList.remove('hidden');
+}
+
+function sluitApiModal() {
+  document.getElementById('api-modal').classList.add('hidden');
+}
+
+function slaApiKeyOp() {
+  const val = document.getElementById('api-key-veld').value.trim();
+  if (val) localStorage.setItem('openai_api_key', val);
+  else localStorage.removeItem('openai_api_key');
+  updateApiStatus();
+  sluitApiModal();
+}
+
+function bouwTagFilters() {
+  const tagSet = new Set(['Alles']);
+  allePrompts.forEach(p => (p.tags || []).forEach(t => tagSet.add(t)));
+  document.getElementById('tag-filters').innerHTML = [...tagSet].map(tag => 
+    '<button onclick="kiesTag(\'' + tag.replace(/'/g, "\\'") + '\')" class="tag-btn ' + (tag === actieveTag ? 'active' : '') + '">' + tag + '</button>'
+  ).join('');
+}
+
+function kiesTag(tag) {
+  actieveTag = tag;
+  bouwTagFilters();
+  filterPrompts();
+}
+
+function filterPrompts() {
+  const zoek = document.getElementById('zoekbalk').value.toLowerCase();
+  renderOverzicht(allePrompts.filter(p => 
+    (actieveTag === 'Alles' || (p.tags && p.tags.includes(actieveTag))) &&
+    (p.title.toLowerCase().includes(zoek) || (p.summary && p.summary.toLowerCase().includes(zoek)))
+  ));
+}
+
+function renderOverzicht(lijst) {
+  const grid = document.getElementById('prompts-grid');
+  if (!lijst.length) {
+    grid.innerHTML = '<p>Geen prompts gevonden.</p>';
+    return;
+  }
+  grid.innerHTML = lijst.map(p => {
+    const badges = (p.tags || []).map(t => '<span class="badge">' + t + '</span>').join('');
+    const img = p.image ? '<img src="' + p.image + '" alt="" />' : '';
+    return '<div class="card" onclick="openPrompt(\'' + p.slug + '\')">' +
+      '<div><div class="card-header"><div>' + badges + '</div>' + img + '</div>' +
+      '<h3 style="margin:0 0 0.5rem 0; font-size:1.1rem;">' + p.title + '</h3>' +
+      '<p style="margin:0; font-size:0.88rem; color:#475569; line-height:1.5;">' + (p.summary || '') + '</p></div>' +
+      '<div style="margin-top:1rem; padding-top:0.75rem; border-top:1px solid #f1f5f9; color:#4f46e5; font-weight:600; font-size:0.85rem;">Open prompt →</div></div>';
+  }).join('');
+}
+
+async function openPrompt(slug) {
+  const meta = allePrompts.find(p => p.slug === slug);
+  const res = await fetch('prompts/' + slug + '.md');
+  const mdTekst = await res.text();
+  const body = mdTekst.replace(/^---[\s\S]*?---\n*/, '');
+  const secties = {};
+  body.split(/^## /m).forEach(deel => {
+    if (!deel.trim()) return;
+    const regels = deel.split('\n');
+    secties[regels[0].trim().toLowerCase()] = regels.slice(1).join('\n').trim();
+  });
+
+  document.getElementById('detail-titel').textContent = meta.title;
+  document.getElementById('detail-tags').innerHTML = (meta.tags || []).map(t => '<span class="badge">' + t + '</span>').join('');
+  const imgEl = document.getElementById('detail-image');
+  if (meta.image) { imgEl.src = meta.image; imgEl.classList.remove('hidden'); }
+  else { imgEl.classList.add('hidden'); }
+
+  document.getElementById('detail-uitleg').innerHTML = renderMd(secties['wat doet de prompt?'] || 'Geen beschrijving.');
+  document.getElementById('prompt-editor').value = secties['promptsjabloon'] || body;
+
+  toggleSectie('blok-bronnen', 'detail-bronnen', secties['bronnen']);
+  toggleSectie('blok-voorbeeld', 'detail-voorbeeld', secties['voorbeeld']);
+
+  const openingen = secties['gespreksopeningen'];
+  const opBlok = document.getElementById('blok-openingen');
+  if (openingen) {
+    const regels = openingen.split('\n').map(r => r.replace(/^[-*•–]\s*/, '').replace(/^[“"]|[”"]$/g, '').trim()).filter(Boolean);
+    document.getElementById('detail-openingen').innerHTML = regels.map(r => 
+      '<button class="tag-btn" onclick="document.getElementById(\'extra-input\').value=this.textContent.trim()">' + r + '</button>'
+    ).join('');
+    opBlok.classList.remove('hidden');
+  } else {
+    opBlok.classList.add('hidden');
+  }
+
+  geextraheerdeBestandstekst = '';
+  gesprekBerichten = [];
+  document.getElementById('bestand-input').value = '';
+  document.getElementById('bestand-status').textContent = '';
+  document.getElementById('extra-input').value = '';
+  document.getElementById('resultaat-kaart').classList.add('hidden');
+  document.getElementById('chat-geschiedenis').innerHTML = '';
+
+  document.getElementById('overzicht-view').classList.add('hidden');
+  document.getElementById('detail-view').classList.remove('hidden');
+  window.scrollTo(0, 0);
+}
+
+function toggleSectie(blokId, inhoudId, tekst) {
+  const blok = document.getElementById(blokId);
+  if (tekst) {
+    document.getElementById(inhoudId).innerHTML = renderMd(tekst);
+    blok.classList.remove('hidden');
+  } else {
+    blok.classList.add('hidden');
+  }
+}
+
+function toonOverzicht() {
+  document.getElementById('detail-view').classList.add('hidden');
+  document.getElementById('overzicht-view').classList.remove('hidden');
+}
+
+async function verwerkBestanden(event) {
+  const files = event.target.files;
+  const statusEl = document.getElementById('bestand-status');
+  if (!files.length) {
+    geextraheerdeBestandstekst = '';
+    statusEl.textContent = '';
+    return;
+  }
+  statusEl.textContent = 'Bestanden uitlezen...';
+  let teksten = [];
+  for (const file of files) {
+    const naam = file.name.toLowerCase();
+    if (naam.endsWith('.pdf') && window.pdfjsLib) {
+      const pdf = await pdfjsLib.getDocument({ data: await file.arrayBuffer() }).promise;
+      let t = '';
+      for (let i = 1; i <= pdf.numPages; i++) {
+        const c = await (await pdf.getPage(i)).getTextContent();
+        t += c.items.map(x => x.str).join(' ') + '\n';
+      }
+      teksten.push('--- BESTAND: ' + file.name + ' ---\n' + t);
+    } else if (naam.endsWith('.docx') && window.mammoth) {
+      const res = await mammoth.extractRawText({ arrayBuffer: await file.arrayBuffer() });
+      teksten.push('--- BESTAND: ' + file.name + ' ---\n' + res.value);
+    } else {
+      teksten.push('--- BESTAND: ' + file.name + ' ---\n' + await file.text());
+    }
+  }
+  geextraheerdeBestandstekst = teksten.join('\n\n');
+  statusEl.textContent = '✓ ' + files.length + ' bestand(en) klaar om mee te sturen.';
+}
+
+function bouwVolledigePromptTekst() {
+  let p = document.getElementById('prompt-editor').value.trim();
+  const extra = document.getElementById('extra-input').value.trim();
+  if (extra) p += '\n\n### Aanvullende input:\n' + extra;
+  if (geextraheerdeBestandstekst) p += '\n\n### Bijgevoegde documenten:\n' + geextraheerdeBestandstekst;
+  return p;
+}
+
+function kopieerPrompt() {
+  navigator.clipboard.writeText(bouwVolledigePromptTekst());
+  alert('Prompt gekopieerd!');
+}
+
+function kopieerResultaat() {
+  const laatst = [...gesprekBerichten].reverse().find(m => m.role === 'assistant');
+  if (laatst) {
+    navigator.clipboard.writeText(laatst.content);
+    alert('Antwoord gekopieerd!');
+  }
+}
+
+async function voerPromptUit() {
+  if (!localStorage.getItem('openai_api_key')) {
+    openApiModal();
+    return;
+  }
+  gesprekBerichten = [{ role: 'user', content: bouwVolledigePromptTekst() }];
+  document.getElementById('resultaat-kaart').classList.remove('hidden');
+  document.getElementById('chat-geschiedenis').innerHTML = '';
+  await stuurNaarOpenAI();
+}
+
+async function stuurVervolgvraag() {
+  const el = document.getElementById('vervolg-input');
+  if (!el.value.trim()) return;
+  gesprekBerichten.push({ role: 'user', content: el.value.trim() });
+  document.getElementById('chat-geschiedenis').insertAdjacentHTML('beforeend', '<div class="chat-user"><b>Jij:</b> ' + el.value.trim() + '</div>');
+  el.value = '';
+  await stuurNaarOpenAI();
+}
+
+async function stuurNaarOpenAI() {
+  const knop = document.getElementById('uitvoer-knop');
+  knop.disabled = true;
+  knop.textContent = '⏳ Bezig...';
+  const laadId = 'laad-' + Date.now();
+  document.getElementById('chat-geschiedenis').insertAdjacentHTML('beforeend', '<p id="' + laadId + '"><i>AI denkt na...</i></p>');
+  try {
+    const res = await fetch('https://openai.com', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Authorization': 'Bearer ' + localStorage.getItem('openai_api_key')
+      },
+      body: JSON.stringify({
+        model: document.getElementById('model-keuze').value,
+        messages: gesprekBerichten
+      })
+    });
+    const data = await res.json();
+    document.getElementById(laadId)?.remove();
+    if (data.error) throw new Error(data.error.message);
+    const antw = data.choices[0].message.content;
+    gesprekBerichten.push({ role: 'assistant', content: antw });
+    const aiDiv = document.createElement('div');
+    aiDiv.className = 'chat-ai';
+    aiDiv.innerHTML = renderMd(antw);
+    document.getElementById('chat-geschiedenis').appendChild(aiDiv);
+  } catch (e) {
+    document.getElementById(laadId)?.remove();
+    const errDiv = document.createElement('div');
+    errDiv.className = 'chat-ai';
+    errDiv.style.color = '#dc2626';
+    errDiv.innerHTML = 'Fout: ' + e.message;
+    document.getElementById('chat-geschiedenis').appendChild(errDiv);
+  } finally {
+    knop.disabled = false;
+    knop.textContent = '▶ Uitvoeren met AI';
+  }
+}
