@@ -172,3 +172,27 @@ textarea.code {
 .modal { background: #fff; padding: 1.5rem; border-radius: 12px; max-width: 420px; width: 90%; }
 .chat-user { background: #eef2ff; padding: 0.85rem; border-radius: 8px; margin-bottom: 0.75rem; margin-left: 2rem; font-size: 0.9rem; }
 .chat-ai { background: #f8fafc; border: 1px solid #e2e8f0; padding: 1rem; border-radius: 8px; margin-bottom: 0.75rem; line-height: 1.6; }
+/* Forceer 65% breedte voor Promptsjabloon en 35% voor rechterkolom */
+.detail-grid {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr) !important;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.col-left, .col-right {
+  min-width: 0;
+  width: 100%;
+}
+
+/* Zorg dat lange URL's in de rechterkolom netjes afbreken en de kolom niet oprekken */
+.col-right a, .col-right p, .voorbeeld-box {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+@media (max-width: 900px) {
+  .detail-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
