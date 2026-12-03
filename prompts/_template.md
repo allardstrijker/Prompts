@@ -18,16 +18,11 @@ voorbeeld: |
     Afnameperiode: Start 1 september, studiejaar 2026–2027
     Herkansingsvorm: Casus
     Beoordeling: Individueel, op basis van rubric
-    Kerntaak 4: Ethisch, juridisch en maatschappelijk verantwoord omgaan met AI
-    Prestatie 4: De deelnemer kan ethische, juridische en maatschappelijke aspecten van AI herkennen en er in handelen.
-    Deeltaak 4.1: Ethische dilemma's in AI
-    Prestatie 4.1: De deelnemer kan ethische dilemma's rondom AI herkennen en erover reflecteren in praktijksituaties.
-    Deeltaak 4.2: Wetgeving en regelgeving voor AI
-    Prestatie 4.2: De deelnemer kan de relevante wet- en regelgeving rondom AI toepassen in beroepshandelingen.
-    Deeltaak 4.3: Maatschappelijke impact van AI
-    Prestatie 4.3: De deelnemer kan de maatschappelijke gevolgen van AI benoemen en duiden in relatie tot het eigen werkveld.
-    Deeltaak 4.4: Duurzaamheid in AI
-    Prestatie 4.4: De deelnemer kan duurzame keuzes maken bij het gebruik of ontwerp van AI-toepassingen.
+    Leerdoelen: 
+      Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
+      Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
+      Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
+      Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
 gespreksopeningen: ""
 bronnen: |
   Upload je eigen bestanden om te gebruiken
