@@ -1,5 +1,5 @@
 ---
-title: "Online coach - sAxI_Studentcoach"
+title: "Rollenspel - Studiecoach sAxI"
 model: gpt-4o
 image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrIgprAcyKty8_1y0VaLRqXYw8dubVrVWknTe56q82YQbkaA7IEuvXy8bBzT_6i0h78J3KItRVQ2DIhS0G6pojEbk4OP-OeICbrVZuFwVe_TXp9B-aMZrcYbnmeHCgpBKivQg45ZGVdfD22NWkZhovj5JntucX12VTlxNWBu6Fpsc2rCxseMbyX0LB6tM/w200-h200/Innovatie%20met%20generatieve%20AI.png"
 tags:
