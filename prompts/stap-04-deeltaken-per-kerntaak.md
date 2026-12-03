@@ -20,4 +20,4 @@ Kaders:
 Formuleer in actieve werkwoorden met een concreet contextueel beroepsproduct of resultaat.
 Kenmerk elke deeltaak met een Zelcom-complexiteitsniveau.
 Borg dat de som van de deeltaken de gehele kerntaak dekt conform het LOP.
-Geef aan welke deeltaken een directe link hebben met de vastgestelde Strategische Thema’s.
+Geef aan welke deeltaken een directe link hebben met de vastgestelde Strategische Thema's.

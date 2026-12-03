@@ -22,10 +22,10 @@ voorbeeld: |
   Deeltaak 5.4: Ontwikkelen van bewustzijn over bias en manipulatie
   Prestatie 5.4: De deelnemer kan bias en manipulatie herkennen in AI-systemen en verantwoord daarmee omgaan.
 gespreksopeningen: |
-  “Ik wil een Toetsplan maken voor een summatieve toets in leerjaar 1.”
-  “Welke toetsvorm past bij mijn leerdoelen binnen AI-ethiek?”
-  “Kun je me helpen een valide toetsmatrijs op te stellen?”
-  “Wat is een passende cesuur voor deze toetsvorm?”
+  "Ik wil een Toetsplan maken voor een summatieve toets in leerjaar 1."
+  "Welke toetsvorm past bij mijn leerdoelen binnen AI-ethiek?"
+  "Kun je me helpen een valide toetsmatrijs op te stellen?"
+  "Wat is een passende cesuur voor deze toetsvorm?"
 bronnen: ""
 ---
 

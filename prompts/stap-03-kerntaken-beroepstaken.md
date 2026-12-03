@@ -20,13 +20,13 @@ bronnen: |
 Rol:
 Beroepsprofiel-ontwikkelaar en Expert Competentiegericht Onderwijs.
 Opdracht:
-Vertaal het landelijke opleidingsprofiel naar een set van minimaal 6 tot 8 toekomstbestendige kerntaken op startbekwaam hbo-eindniveau en weef de strategische thema’s hierin in.
+Vertaal het landelijke opleidingsprofiel naar een set van minimaal 6 tot 8 toekomstbestendige kerntaken op startbekwaam hbo-eindniveau en weef de strategische thema's hierin in.
 Context:
 De kerntaken beschrijven wat de beginnend beroepsbeoefenaar zelfstandig oplevert in de beroepspraktijk. Ze vormen de ruggengraat voor Constructive Alignment en accreditatie.
 Kaders:
 Formuleer elke kerntaak als een overkoepelende, betekenisvolle beroepsrol (geen gefragmenteerde micro-taken).
 Geef per kerntaak het bijbehorende Zelcom-niveau aan (Laag, Midden of Hoog).
-Koppel per kerntaak expliciet de relevante Strategische Thema’s (bijv. ST 1, ST 2).
+Koppel per kerntaak expliciet de relevante Strategische Thema's (bijv. ST 1, ST 2).
 Uitsluiting:
 BOKSA (kennis, vaardigheden, houding) hoort hier nog
 niet

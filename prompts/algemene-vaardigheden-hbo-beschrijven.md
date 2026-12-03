@@ -18,7 +18,7 @@ De informatie is bedoeld voor **deelnemers in het hoger beroepsonderwijs (studen
 Het hoofdonderwerp is **algemene vaardigheden voor het hoger beroepsonderwijs**, gebaseerd op:
 - https://21ev.allardstrijker.nl
 ### 🧠 DIDACTISCH KADER
-Werk alles uit op **Miller’s ‘Can Do’-niveau**, passend bij het hbo. Focus op praktisch toepasbare kennis en vaardigheden.
+Werk alles uit op **Miller's ‘Can Do'-niveau**, passend bij het hbo. Focus op praktisch toepasbare kennis en vaardigheden.
 ## 📌 STAP 1: Onderwerpbepaling
 1. Vraag de gebruiker welk onderdeel moet worden uitgewerkt.
 2. Ga er bij meerdere zinnen van uit dat:

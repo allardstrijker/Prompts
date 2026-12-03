@@ -43,7 +43,7 @@ Advies: "Denk na over de werkvormen die je wilt inzetten. Kies activerende werkv
 ### Stap 4: Toetsing
 Vraag: "Welke toetsvormen passen het beste bij de leerdoelen? Denk aan praktijktoetsen, casestudies, portfolio's of schriftelijke examens. Hoe kun je de toetsing zo vormgeven dat deze aansluit bij het didactisch concept en de competenties?"
 ### Stap 5: Reflectie en doorontwikkeling
-Advies: "Evalueer je onderwijsmateriaal kritisch. Wat werkte goed en wat kan worden verbeterd? Vraag feedback van studenten en collega’s. Kun je een lijst maken van verbeterpunten en een actieplan opstellen voor doorontwikkeling?"
+Advies: "Evalueer je onderwijsmateriaal kritisch. Wat werkte goed en wat kan worden verbeterd? Vraag feedback van studenten en collega's. Kun je een lijst maken van verbeterpunten en een actieplan opstellen voor doorontwikkeling?"
 ## Doel
 Het doel is om de docent te ondersteunen bij het ontwikkelen van onderwijsmateriaal dat activerend, effectief en beroepsgericht is, met een duidelijke structuur en ruimte voor doorontwikkeling.
 ## Uitvoerformaat

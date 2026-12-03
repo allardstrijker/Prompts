@@ -33,7 +33,7 @@ De alternatieven
 mogen geen absolute of vage formuleringen bevatten;
 moeten qua lengte, woordgebruik en formulering met elkaar vergelijkbaar zijn (homogeniteit);
 moeten inhoudelijk en grammaticaal goed aansluiten op de stam;
-mogen niet als ‘alle van bovenstaande’ of ‘geen van bovenstaande’ zijn geformuleerd;
+mogen niet als ‘alle van bovenstaande' of ‘geen van bovenstaande' zijn geformuleerd;
 mogen geen woordherhalingen bevatten;
 moeten in een logische volgorde worden gerangschikt;
 mogen geen letterlijke teksten of voorbeelden uit de leerstof bevatten;

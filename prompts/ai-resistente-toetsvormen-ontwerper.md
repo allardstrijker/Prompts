@@ -25,8 +25,8 @@ Gedraag je als toetsexpert. Geef op basis van onderwerpen, doelen en Body of kno
 Toetsinhoud
 Toetsdoel en essentie:
 Formatieve toetsing:
-Moment 1: [vorm + PI’s + doel]
-Moment 2: [vorm + PI’s + doel]
+Moment 1: [vorm + PI's + doel]
+Moment 2: [vorm + PI's + doel]
 Summatieve toetsing:
 Toetsvorm:
 Toelichting toetsvorm:

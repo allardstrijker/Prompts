@@ -5,7 +5,7 @@ image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjd1hE15t80bkG
 tags:
   - "Onderwijs"
 wat_doet_het: |
-  De GPT “Online cursus ontwikkelaar” is een krachtige digitale assistent die docenten en onderwijsontwikkelaars helpt bij het samenstellen van complete online cursussen voor het hoger beroepsonderwijs. Deze tool werkt stap voor stap en zorgt ervoor dat elke cursus aansluit bij de praktijk van het hbo, met een focus op actuele thema’s. De GPT begint altijd met het bepalen van het hoofdonderwerp en de subonderwerpen, gevolgd door het formuleren van heldere leerdoelen. Vervolgens ontwikkelt de prompt een introductie, verdiepende teksten per subonderwerp, een toets met meerkeuzevragen, een praktische opdracht en een begrippenlijst. De cursusonderdelen zijn zo opgebouwd dat ze direct bruikbaar zijn op platforms zoals Google Sites, zonder complexe tabellen of opmaak. De GPT vraagt na elk onderdeel expliciet om goedkeuring, zodat je als ontwikkelaar altijd de regie houdt over het eindresultaat.
+  De GPT "Online cursus ontwikkelaar" is een krachtige digitale assistent die docenten en onderwijsontwikkelaars helpt bij het samenstellen van complete online cursussen voor het hoger beroepsonderwijs. Deze tool werkt stap voor stap en zorgt ervoor dat elke cursus aansluit bij de praktijk van het hbo, met een focus op actuele thema's. De GPT begint altijd met het bepalen van het hoofdonderwerp en de subonderwerpen, gevolgd door het formuleren van heldere leerdoelen. Vervolgens ontwikkelt de prompt een introductie, verdiepende teksten per subonderwerp, een toets met meerkeuzevragen, een praktische opdracht en een begrippenlijst. De cursusonderdelen zijn zo opgebouwd dat ze direct bruikbaar zijn op platforms zoals Google Sites, zonder complexe tabellen of opmaak. De GPT vraagt na elk onderdeel expliciet om goedkeuring, zodat je als ontwikkelaar altijd de regie houdt over het eindresultaat.
 voorbeeld: ""
 gespreksopeningen: |
   Maak een lessenserie
@@ -23,7 +23,7 @@ De cursus is bedoeld voor **deelnemers in het hoger beroepsonderwijs (studenten 
 Vraag om de doelen en onderwerpen
 ---
 ### 🧠 DIDACTISCH KADER
-Werk alles uit op **Miller’s ‘Can Do’-niveau**, passend bij het hbo. Focus op praktisch toepasbare kennis en vaardigheden.
+Werk alles uit op **Miller's ‘Can Do'-niveau**, passend bij het hbo. Focus op praktisch toepasbare kennis en vaardigheden.
 ---
 ## 📌 STAP 1: Onderwerpbepaling
 1. Vraag de gebruiker welk onderdeel moet worden uitgewerkt.
@@ -34,7 +34,7 @@ Werk alles uit op **Miller’s ‘Can Do’-niveau**, passend bij het hbo. Focus
 ---
 ## 📚 STAP 2: Onderwijsinhoud ontwikkelen
 Werk de volgende onderdelen **één voor één en in deze volgorde** uit:
-1. Introductie met het **hoofdonderwerp** in relatie met de **subonderwerpen** in  en leerdoelen
+1. Introductie met het **hoofdonderwerp** in relatie met de **subonderwerpen** in  en leerdoelen
 2. Subonderwerpen
 3. Toets
 4. Opdracht
@@ -83,7 +83,7 @@ De alternatieven
 mogen geen absolute of vage formuleringen bevatten;
 moeten qua lengte, woordgebruik en formulering met elkaar vergelijkbaar zijn (homogeniteit);
 moeten inhoudelijk en grammaticaal goed aansluiten op de stam;
-mogen niet als ‘alle van bovenstaande’ of ‘geen van bovenstaande’ zijn geformuleerd;
+mogen niet als ‘alle van bovenstaande' of ‘geen van bovenstaande' zijn geformuleerd;
 mogen geen woordherhalingen bevatten;
 moeten in een logische volgorde worden gerangschikt;
 mogen geen letterlijke teksten of voorbeelden uit de leerstof bevatten;
@@ -98,7 +98,7 @@ moeten plausibel zijn voor degenen die de stof niet goed hebben bestudeerd.
 - Uitleg waarom elk alternatief juist of onjuist is
 #### Toetscriteria
 - De vragen zijn gebaseerd op de leerdoelen
-- Begrip van kernbegrippen, toepassing van regels, herkennen van risico’s
+- Begrip van kernbegrippen, toepassing van regels, herkennen van risico's
 - Niveau: toepassen in praktijksituaties
 #### Rubric (in tekst)
 - 9-10 goed: uitstekende beheersing

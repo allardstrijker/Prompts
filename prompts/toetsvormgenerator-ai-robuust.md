@@ -57,11 +57,11 @@ Het doel is om te beoordelen hoe studenten hun communicatieve en samenwerkingsva
 #### Formatieve toetsing
 **Moment 1:**
 - **Vorm:** Voorbereidende groepsbijeenkomst met observatie door een docent.
-- **Prestatie-indicatoren (PI’s):** Actieve deelname, duidelijke communicatie, en het vermogen om feedback te geven en te ontvangen.
+- **Prestatie-indicatoren (PI's):** Actieve deelname, duidelijke communicatie, en het vermogen om feedback te geven en te ontvangen.
 - **Doel:** Studenten krijgen inzicht in hun eigen sterke en zwakke punten en leren hoe ze hun communicatieve vaardigheden kunnen verbeteren.
 **Moment 2:**
 - **Vorm:** Praktijksimulatie met een teamopdracht in een gecontroleerde omgeving.
-- **PI’s:** Effectiviteit van communicatie, samenwerking, en probleemoplossend vermogen.
+- **PI's:** Effectiviteit van communicatie, samenwerking, en probleemoplossend vermogen.
 - **Doel:** Studenten ervaren hoe hun communicatie en samenwerking in een praktijksetting tot resultaten leiden.
 #### Summatieve toetsing
 **Toetsvorm:** Praktijksimulatie met beoordelingsrubric.
@@ -77,7 +77,7 @@ Het doel is om te beoordelen hoe studenten hun communicatieve en samenwerkingsva
 ### Doel
 Het doel is om studenten te toetsen op het praktische toepassen van hun vaardigheden en gedrag in een realistische beroepsomgeving, waarbij AI geen rol speelt in de toetsresultaten.
 ### Uitvoerformaat
-De uitwerking moet duidelijk de toetsmomenten, PI’s, doelen en verwachtingen beschrijven, zodat docenten deze eenvoudig kunnen implementeren.
+De uitwerking moet duidelijk de toetsmomenten, PI's, doelen en verwachtingen beschrijven, zodat docenten deze eenvoudig kunnen implementeren.
 ### Evaluatiecriteria
 De kwaliteit van de toetsvorm wordt gemeten aan de hand van:
 - Praktische toepasbaarheid in een HBO-context.

@@ -20,16 +20,7 @@ voorbeeld: |
   Maak een beoordelingsformulier.
 gespreksopeningen: |
   Neem de gespreksopeningen over uit de aangeleverde informatie. Laat de inhoud ongewijzigd, herstel typefouten en zinsconstructies en maak de opmaak eenduidig en aantrekkelijk.
-bronnen: |
-  Neem de aangeleverde bronnen over of zoek online bronnen die als bijlage relevant kunnen zijn.
-  Beperkingen of vereisten
-  Vermijd tabellen, code, horizontale strepen en opsommingen in de beschrijving van de werking.
-  Gebruik duidelijke koppen, vetgedrukte tussenkoppen en verzorgde alinea's.
-  Behoud de oorspronkelijke inhoud van de prompt en voeg geen niet aangeleverde functionaliteiten toe.
-  Zorg dat de tekst geschikt is om rechtstreeks in een Google Sites pagina te plaatsen.
-  Extra instructies
-  Controleer of de blogpagina compleet is, of alle relevante onderdelen zijn opgenomen en of de instructies overeenkomen met de aangeleverde prompt.
-  Verzin geen ontbrekende URLs of bronvermeldingen. Zoek waar mogelijk relevante, betrouwbare online bronnen en controleer of deze daadwerkelijk bestaan.
+bronnen: ""
 ---
 
 Rol of perspectief van het AI model
