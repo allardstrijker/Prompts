@@ -3,7 +3,8 @@ title: "Lessenserie ontwikkelaar"
 model: gpt-4o
 image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhI20hVVxANgldDjEXMgefIZUCWwCAypho7JQD-NCbc6WuaZ7hIlFvWMQELFFEVKYSLv2p5uiE-klAzH_SWX4NaaZNfA1Usjiq3EYWG_rg1_22BDQLTX3fqbVbqe93xqVXOgR6EeiT_RSU6s0gCQ7Y4GleUmsrSbWTlAw6BUgy5K6f7k8ygz9CTxash7h4/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png"
 tags:
-  - "Onderwijs"
+  - "Onderwijsontwikkeling"
+  - "Cursus"
 wat_doet_het: |
   De prompt "Lessenserie ontwikkelaar" is speciaal ontworpen voor onderwijsprofessionals die snel en effectief een complete lessenserie willen ontwerpen. De doelgroep bestaat uit docenten, curriculumontwikkelaars en onderwijskundig adviseurs in het mbo, hbo of vo. Het doel is om op basis van opgegeven onderwerpen en algemene leerdoelen vijf goed doordachte lessen samen te stellen, met elke les bestaande uit drie onderdelen: voorbereiding, bijeenkomst en verwerking. Voor elk onderdeel worden passende werkvormen, leeractiviteiten en feedbackvormen gesuggereerd, volledig afgestemd op drie specifieke leerdoelen per les. Alles is gericht op haalbaarheid binnen reguliere lestijden en op maximale leeropbrengst. Er is alleen een goed geformuleerde input van onderwerpen en doelen nodig; de prompt doet de rest. Het resultaat is een compleet en overzichtelijk schema dat direct gebruikt kan worden in de onderwijspraktijk.
 voorbeeld: ""
