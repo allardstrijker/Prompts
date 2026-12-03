@@ -37,7 +37,16 @@ wat_doet_het: |
   het "vanuit welke waarden/ambitie", en
   opleidingskaders
   het "hoe".
-voorbeeld: ""
+voorbeeld: |
+  Onderwijs: Hoger Beroeps Onderwijs
+  Opleidingsnaam: Facility Management
+  Domein: Economie
+  TotaalEC: 240
+  Variant: Voltijd
+  Niveau: NLQF6
+  Landelijk opleidingsdocument: https://www.vereniginghogescholen.nl/system/profiles/documents/000/000/351/original/LOP_Facility_Management.pdf?1751364224
+  Visie stukken instelling: https://cms.web.hva.nl/sites/default/files/imported/2025-04/hva-instellingsplan-2021-2026.pdf
+  Visie stukken opleiding: https://www.han.nl/opleidingen/hbo/facility-management/voltijd/praktische-info/fm-opleidingsstatuut-en-onderwijs-en-examenregeling-bacheloropleiding-facility-management.pdf
 gespreksopeningen: ""
 bronnen: |
   Primair brondocument (uploadedProfileDoc):
@@ -47,17 +56,11 @@ bronnen: |
   Aanvullende kaders & duidingen (aanvullendeDocumenten):
   NVAO Beoordelingskader, instellingsstrategie, visie op onderwijs, visie op toetsing, visie op AI en OER (inclusief vastgelegde
   duidingen
-  ).
-  Landelijk opleidingsprofiel vereniging hogescholen -
-  https://www.vereniginghogescholen.nl/system/profiles/documents/000/000/351/original/LOP_Facility_Management.pdf?1751364224
-  Visie stukken instelling -
-  https://cms.web.hva.nl/sites/default/files/imported/2025-04/hva-instellingsplan-2021-2026.pdf
-  Visie stukken opleiding -
-  https://www.han.nl/opleidingen/hbo/facility-management/voltijd/praktische-info/fm-opleidingsstatuut-en-onderwijs-en-examenregeling-bacheloropleiding-facility-management.pdf
+
 ---
 
-Prompt (Kadersanalyse & Visievorming):
 Rol:
+
 Je bent een ervaren HBO Onderwijskundig Ontwerper en NVAO-accreditatiespecialist.
 Opdracht:
 Analyseer de aangeleverde brondocumenten en formuleer voor de opleiding [opleiding] ([domein]) de volledige
@@ -71,10 +74,12 @@ Centrale Beroepsopdracht (NLQF 6)
 en de expliciete
 Kadersamenhang
 tussen de landelijke, instellings- en opleidingskaders.
+
 Context:
-Opleiding & Domein: [opleiding] binnen [domein], doelgroep [variant / NLQF-niveau].
+Opleiding & Domein: [opleidingnaam] binnen [domein], Variant [variant], Niveau [niveau].
 Primair brondocument: [titel + geëxtraheerde tekst van LOP/opleidingsdocument].
 Aanvullende beleidsdocumenten en onderwijskundige duidingen: [gecategoriseerde samenvatting/tekst van NVAO, Instellingsagenda, Visie Onderwijs, Toetsing, AI, OER].
+
 Kaders:
 Werk de Visie verplicht uit in de kern (
 Waar willen we naartoe?
@@ -93,8 +98,10 @@ Waarom bestaan we en wat doen we?
 Hoe komen we daar?
 ).
 Expliciteer in kaderSamenhang de afzonderlijke verbanden met: (1) LOP, (2) NVAO Standaarden 1–4, (3) Instellingsagenda, (4) Visie op Toetsing & Verantwoorde AI, en (5) een integrale verbandensynthese.
+
 Harde grens:
 Genereer in deze stap UITDRUKKELIJK GEEN kerntaken of deeltaken.
 (Sub-actie in dit scherm —
+
 Documentduiding
 gebruikt als bronnen bestandsnaam, categorie en de eerste 12.000 tekens van het brondocument met als uitgangspunt het classificeren van doel, normatieve status en 2–3 sleutelprincipes voor het curriculum.)

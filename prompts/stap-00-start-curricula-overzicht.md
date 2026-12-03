@@ -7,10 +7,9 @@ tags:
 wat_doet_het: |
   Analyse van curriculumdocumenten op landelijk, instelling en opleidingsniveau
   Volledige bronverzameling over 3 kaderlagen (landelijk, instelling, opleiding) voordat Stap 1 wordt uitgevoerd.
-  Nog
-  geen
-  uitwerking van kerntaken, deeltaken of cursussen in deze oriëntatiefase.
+  Nog geen uitwerking van kerntaken, deeltaken of cursussen in deze oriëntatiefase.
 voorbeeld: |
+  Onderwijs: Hoger Beroeps Onderwijs
   Opleiding: Facility Management
   Domein: Economie
   TotaalEC: 240
