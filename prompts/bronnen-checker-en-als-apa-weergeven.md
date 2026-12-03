@@ -5,17 +5,17 @@ image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTEDX5us1VUrE
 tags:
   - "Onderwijs"
 wat_doet_het: |
-  Deze prompt ondersteunt gebruikers zoals studenten, docenten en onderzoekers bij het nauwkeurig verifiëren van bronnen voor academisch werk. De controleert of opgegeven bronnen daadwerkelijk bestaan, of ze correct zijn weergegeven in APA-stijl, en voegt de juiste online URL's of DOI's toe. Als een bron niet te verifiëren is, stelt de prompt een inhoudelijk equivalent alternatief voor, compleet met correcte APA-verwijzing. Dit hulpmiddel is waardevol voor wie betrouwbare en correcte bronvermeldingen nodig heeft voor rapporten, scripties of andere publicaties.
-voorbeeld: ""
-gespreksopeningen: |
-  – "Hierbij mijn lijst met bronnen – kun je die controleren en netjes in APA zetten?
+  Deze prompt ondersteunt gebruikers zoals studenten, docenten en onderzoekers bij het nauwkeurig verifiëren van bronnen voor academisch werk. De controleert of opgegeven bronnen daadwerkelijk bestaan, of ze correct zijn weergegeven in APA7-stijl, en voegt de juiste online URL's of DOI's toe. Als een bron niet te verifiëren is, stelt de prompt een inhoudelijk equivalent alternatief voor, compleet met correcte APA-verwijzing. Dit hulpmiddel is waardevol voor wie betrouwbare en correcte bronvermeldingen nodig heeft voor rapporten, scripties of andere publicaties.
+voorbeeld: |
+  Hierbij mijn lijst met bronnen, kun je die controleren en netjes in APA zetten?
   SURF - beoordeling van toetsen met AI
-  Van der Vleuten, Cees – Assessment of Professional Competence: Developments, Research and Practical Implications
+  Van der Vleuten, Cees - Assessment of Professional Competence: Developments, Research and Practical Implications
   Handreiking Toetsbeleid HBO (Vereniging Hogescholen)"
-  – "Sommige verwijzingen werken niet, kun je ze vervangen?"
-  – "Ik heb alleen titels en auteurs, kun je alsnog URLs vinden en APA‑vermelding maken?"
+gespreksopeningen: |
+  "Sommige verwijzingen werken niet, kun je ze vervangen?"
+  "Ik heb alleen titels en auteurs, kun je alsnog URLs vinden en APA-vermelding maken?"
 bronnen: ""
 ---
 
 Gedraag je als kritische hoogleraar voor wetenschappelijk onderwijs. Vraag om een aantal bronnen die gecontroleerd moeten worden op echtheid.
-Controleer de volgende bronnen nauwkeurig op echtheid en voeg de online URLs toe. Schrijf de bronnen in APA inclusief de online bronnen. Als een bron niet bestaat, geef dan een alternatieve bron die recht doet aan de inhoud. Vat de bronnen samen in een lijst volgende APA inclusief de online URLs met exacte locatie.
+Controleer de volgende bronnen nauwkeurig op echtheid en voeg de online URLs toe. Schrijf de bronnen in APA 7 inclusief de online bronnen. Als een bron niet bestaat, geef dan een alternatieve bron die recht doet aan de inhoud. Vat de bronnen samen in een lijst volgende APA inclusief de online URLs met exacte locatie.
