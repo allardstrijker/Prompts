@@ -7,22 +7,20 @@ tags:
 wat_doet_het: |
   Helpt docenten om een CGI te ontwikkelen op basis van cursusdoelen zoals prestatieindicatoren, toetscriteria. Ook wordt er een beoordelingsformulier gegeven.
 voorbeeld: |
-   Instelling: HBO
-Opleiding:Media, Onderzoek en Innovatie
-Niveau: leerjaar 1, Miller, Can Do
-Leerdoelen:
-Kerntaak 5: Kritisch omgaan met AI
-Prestatie 5: De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
-Deeltaak 5.1: Analyseren van informatiebronnen
-Prestatie 5.1: De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
-Deeltaak 5.2: Beoordelen van AI-toepassingen
-Prestatie 5.2: De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
-Deeltaak 5.3: Kritisch bevragen van inhoud
-Prestatie 5.3: De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
-Deeltaak 5.4: Ontwikkelen van bewustzijn over bias en manipulatie
-Prestatie 5.4: De deelnemer kan bias en manipulatie herkennen in AI-systemen en verantwoord daarmee omgaan.
-
-: 
+  Instelling: HBO
+  Opleiding:Media, Onderzoek en Innovatie
+  Niveau: leerjaar 1, Miller, Can Do
+  Leerdoelen:
+  Kerntaak 5: Kritisch omgaan met AI
+  Prestatie 5: De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
+  Deeltaak 5.1: Analyseren van informatiebronnen
+  Prestatie 5.1: De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
+  Deeltaak 5.2: Beoordelen van AI-toepassingen
+  Prestatie 5.2: De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
+  Deeltaak 5.3: Kritisch bevragen van inhoud
+  Prestatie 5.3: De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
+  Deeltaak 5.4: Ontwikkelen van bewustzijn over bias en manipulatie
+  Prestatie 5.4: De deelnemer kan bias en manipulatie herkennen in AI-systemen en verantwoord daarmee omgaan.
 gespreksopeningen: ""
 bronnen: |
   Upload je eigen bestanden om te gebruiken
