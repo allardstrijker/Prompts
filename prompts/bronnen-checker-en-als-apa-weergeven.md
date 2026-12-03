@@ -5,7 +5,7 @@ image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTEDX5us1VUrE
 tags:
   - "Onderwijs"
 wat_doet_het: |
-  Deze GPT ondersteunt gebruikers zoals studenten, docenten en onderzoekers bij het nauwkeurig verifiëren van bronnen voor academisch werk. De controleert of opgegeven bronnen daadwerkelijk bestaan, of ze correct zijn weergegeven in APA-stijl, en voegt de juiste online URL’s of DOI’s toe. Als een bron niet te verifiëren is, stelt de GPT een inhoudelijk equivalent alternatief voor, compleet met correcte APA-verwijzing. Dit hulpmiddel is waardevol voor wie betrouwbare en correcte bronvermeldingen nodig heeft voor rapporten, scripties of andere publicaties.
+  Deze prompt ondersteunt gebruikers zoals studenten, docenten en onderzoekers bij het nauwkeurig verifiëren van bronnen voor academisch werk. De controleert of opgegeven bronnen daadwerkelijk bestaan, of ze correct zijn weergegeven in APA-stijl, en voegt de juiste online URL’s of DOI’s toe. Als een bron niet te verifiëren is, stelt de prompt een inhoudelijk equivalent alternatief voor, compleet met correcte APA-verwijzing. Dit hulpmiddel is waardevol voor wie betrouwbare en correcte bronvermeldingen nodig heeft voor rapporten, scripties of andere publicaties.
 voorbeeld: ""
 gespreksopeningen: |
   – “Hierbij mijn lijst met bronnen – kun je die controleren en netjes in APA zetten?

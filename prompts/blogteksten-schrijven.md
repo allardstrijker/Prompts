@@ -13,7 +13,7 @@ wat_doet_het: |
 voorbeeld: ""
 gespreksopeningen: |
   [neem over van de gegeven informatie, laat de inhoud ongewijzigd, herstel typefouten en zinsconstructies, maak opmaak eenduidig en aantrekkelijk]
-  Om welke GPT gaat het
+  Om welke prompt gaat het
 bronnen: |
   [Neem over of zoek online bronnen die als bijlage relevant kunnen zijn]
 ---

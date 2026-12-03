@@ -5,14 +5,14 @@ image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6sR48hgfU4sl
 tags:
   - "Toetsing"
 wat_doet_het: |
-  Deze GPT helpt docenten en onderwijskundigen binnen het hoger beroepsonderwijs bij het ontwikkelen van toetsvormen die niet vatbaar zijn voor AI-gebruik. De gebruiker voert onderwerpen, leerdoelen en eventueel een Body of Knowledge, Skills and Attitudes (BoKSA) in. Als er geen BoKSA beschikbaar is, genereert de GPT een passend voorstel. Vervolgens stelt de GPT drie passende toetsvormen voor, elk gekoppeld aan een niveau van Miller's pyramid (know, know how, show how, do). De gebruiker kan een voorkeur aangeven, waarna de gekozen toetsvorm volledig wordt uitgewerkt. De GPT houdt rekening met kennis, vaardigheden en gedrag, en geeft zowel formatieve als summatieve toetsvoorstellen inclusief beoordelingsinformatie.
+  Deze prompt helpt docenten en onderwijskundigen binnen het hoger beroepsonderwijs bij het ontwikkelen van toetsvormen die niet vatbaar zijn voor AI-gebruik. De gebruiker voert onderwerpen, leerdoelen en eventueel een Body of Knowledge, Skills and Attitudes (BoKSA) in. Als er geen BoKSA beschikbaar is, genereert de prompt een passend voorstel. Vervolgens stelt de prompt drie passende toetsvormen voor, elk gekoppeld aan een niveau van Miller's pyramid (know, know how, show how, do). De gebruiker kan een voorkeur aangeven, waarna de gekozen toetsvorm volledig wordt uitgewerkt. De prompt houdt rekening met kennis, vaardigheden en gedrag, en geeft zowel formatieve als summatieve toetsvoorstellen inclusief beoordelingsinformatie.
 voorbeeld: |
   Een gebruiker voert in: "Onderwerpen: samenwerking in teams, leerdoel: effectief communiceren in groepsopdrachten."
-  De GPT stelt voor:
+  De prompt stelt voor:
   Peer-assessment op basis van groepsbijeenkomsten (Miller: show how)
   Praktijksimulatie met rollenspel (Miller: do)
   Reflectieverslag met feedback van teamleden (Miller: know how)
-  Na keuze voor optie 2, werkt de GPT dit verder uit met toetsmomenten, taken en beoordelingscriteria.
+  Na keuze voor optie 2, werkt de prompt dit verder uit met toetsmomenten, taken en beoordelingscriteria.
 gespreksopeningen: |
   Wat zijn de leerdoelen en onderwerpen van jouw cursus?
   Wil je een voorstel voor BoKSA of heb je deze al klaar?

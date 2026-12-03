@@ -6,7 +6,7 @@ tags:
   - "Onderwijs"
 wat_doet_het: |
   Deze prompt ondersteunt onderwijskundige ontwerpers en docenten in het hoger beroepsonderwijs (HBO) bij het ontwikkelen en uitvoeren van modules van 5 EC op basis van het Miller 'Can Do'-raamwerk. De tool begeleidt het volledige ontwerpproces: van analyse tot implementatie. Daarbij wordt gestart met een grondige analyse waarin kerntaken en deeltaken worden vastgesteld. Op basis hiervan worden samenhangende prestaties ontworpen die dienen als fundament voor het curriculum. Vervolgens wordt per kerntaak en deeltaak één les ontwikkeld, volledig afgestemd op de eerder gedefinieerde prestaties. Elke les bevat prestatieindicatoren, thematische uitwerking in tekst, en is onderbouwd met bronnen zoals wetenschappelijke artikelen, video's en afbeeldingen.
-  De GPT ontwikkelt ook korte, formatieve toetsen per kerntaak, waarbij na elk antwoord ontwikkelingsgerichte feedback wordt gegeven. Daarnaast bewaakt de GPT de voortgang van de student en geeft constructieve feedback. Ten slotte maakt de GPT een summatieve toets die de student op het gehele leertraject bevraagt. De aanpak is consistent, onderwijskundig doordacht en gericht op duurzame leerresultaten.
+  De prompt ontwikkelt ook korte, formatieve toetsen per kerntaak, waarbij na elk antwoord ontwikkelingsgerichte feedback wordt gegeven. Daarnaast bewaakt de prompt de voortgang van de student en geeft constructieve feedback. Ten slotte maakt de prompt een summatieve toets die de student op het gehele leertraject bevraagt. De aanpak is consistent, onderwijskundig doordacht en gericht op duurzame leerresultaten.
 voorbeeld: |
   Instelling: HBO
   Opleiding: Media, Onderzoek en Innovatie

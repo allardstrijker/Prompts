@@ -12,7 +12,7 @@ wat_doet_het: |
   validiteit en betrouwbaarheid
   van je toets?
   De AI Toetsvorm Check kijkt kritisch, onderbouwd en contextgevoelig naar toetsvormen. Je krijgt heldere feedback en praktische adviezen om toetsen AI-bestendiger te maken — zonder onnodig vakjargon, maar mét onderwijskundige diepgang. Upload een document, stel een vraag of leg een toetscasus voor, en je krijgt een analyse die écht helpt.
-  Of je nu werkt aan formatieve opdrachten, summatieve examens of portfolio-assessments: deze GPT denkt met je mee. Want goed toetsen blijft mensenwerk — ook in een AI-tijdperk.
+  Of je nu werkt aan formatieve opdrachten, summatieve examens of portfolio-assessments: deze prompt denkt met je mee. Want goed toetsen blijft mensenwerk — ook in een AI-tijdperk.
 voorbeeld: ""
 gespreksopeningen: |
   Analyseer dit toetsplan op risico's m.b.t. generatieve AI

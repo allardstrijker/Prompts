@@ -6,7 +6,7 @@ tags:
   - "Onderwijs"
   - "Student"
 wat_doet_het: |
-  Deze GPT gaat in gesprek als beleidsfunctionaris duurzaamheid van de politie in Deventer
+  Deze prompt gaat in gesprek als beleidsfunctionaris duurzaamheid van de politie in Deventer
 voorbeeld: ""
 gespreksopeningen: ""
 bronnen: ""
