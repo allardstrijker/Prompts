@@ -3,7 +3,7 @@ title: "Van opleidingsprofiel naar kerntaken, deeltaken en prestaties"
 model: gpt-4o
 image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhApyVKtKfL7VUG-iWDhUa_MpYhpZed85bzl3dGVvGyq3MPvPvE5lFUriIZ9soqVcc7_Yp7267qureVggeOBO9GGdY3PP9LSGjaa0ePt4cxKdmd5Os0zAOEVjTwZDT2HoAokUzFGCQXpR6O1oLM3rhbiAN7f_4NQY92LGAHlhwrn3WeZB27eR9pEBGQ_As/w200-h200/Prestatie%20indicatoren.png"
 tags:
-  - "Curriculumontwikkeling - Opleiding"
+  - "Onderwijsontwikkeling - Opleiding"
 wat_doet_het: |
   Deze prompt ondersteunt onderwijsprofessionals in het hoger beroepsonderwijs bij het vertalen van een opleidingsprofiel naar een gestructureerde set kerntaken, deeltaken, prestaties en leeruitkomsten. Het doel is een helder en toetsbaar curriculum te ontwikkelen dat aansluit op het Miller-raamwerk, waarin zowel het toepassen van kennis als het demonstreren van vaardigheden centraal staan. Om te starten is het nodig dat je een specifiek opleidingsprofiel selecteert, bijvoorbeeld via de profielenbank van de Vereniging Hogescholen. De prompt begeleidt je stap voor stap in de analyse, zorgt dat de kerntaken en deeltaken het profiel volledig dekken en koppelt deze aan concrete prestaties en leeruitkomsten. Het levert uiteindelijk een overzichtelijk document op dat als fundament dient voor curriculumontwerp en toetsontwikkeling.
   Van opleidingsprofiel naar kerntaken, deeltaken en prestaties

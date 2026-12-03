@@ -3,7 +3,7 @@ title: "Strategische Thema's Destilleren uit Beleids- & Visiedocumenten"
 model: gpt-4o
 image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5zbGVclpb8JxtoT3nPnAaFgT7C4L6A6lNZx4tDX3cLZaNpD3iv9QJRk9bpo4a02SRZFPrzfq9ndzEX0j1-oWKTrYksWcw8-5VRdi6S4gX7QsYLpSQenUBu1w38osEOcl6TIKca1z0jGlSG13nVpj7lOHLmbtmiY7lsHpG61Ok5PL3opKS1Klv_3GjBws/s1600/image.png"
 tags:
-  - "Curriculumontwikkeling - Instelling"
+  - "Onderwijsontwikkeling - Instelling"
 wat_doet_het: |
   Als onderwijskundig adviseur Strategische Thema's Destilleren uit Beleids- & Visiedocumenten
 voorbeeld: ""
