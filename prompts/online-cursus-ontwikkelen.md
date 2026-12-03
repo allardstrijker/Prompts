@@ -3,7 +3,7 @@ title: "Online cursus ontwikkelen"
 model: gpt-4o
 image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjd1hE15t80bkGMATlAEc53PbFMfnDHYmujgam8leN-9q-7QilJSMhos_wdGiNYMhGBMXW-Bmoheat6RtpY0RR3XKlEh0y5JD2hUmHuFnis2vKo-V7Tq01SM-iKmd0feATu037zrNRwUodkT5_kKa0mEPUpkjWYTHha_Kui6AIAZZlbdTyF0ZO0VGavQOk/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_37_31.png"
 tags:
-  - "Onderwijs"
+  - "Onderwijsontwikkeling - Cursus"
 wat_doet_het: |
   De GPT "Online cursus ontwikkelaar" is een krachtige digitale assistent die docenten en onderwijsontwikkelaars helpt bij het samenstellen van complete online cursussen voor het hoger beroepsonderwijs. Deze tool werkt stap voor stap en zorgt ervoor dat elke cursus aansluit bij de praktijk van het hbo, met een focus op actuele thema's. De GPT begint altijd met het bepalen van het hoofdonderwerp en de subonderwerpen, gevolgd door het formuleren van heldere leerdoelen. Vervolgens ontwikkelt de prompt een introductie, verdiepende teksten per subonderwerp, een toets met meerkeuzevragen, een praktische opdracht en een begrippenlijst. De cursusonderdelen zijn zo opgebouwd dat ze direct bruikbaar zijn op platforms zoals Google Sites, zonder complexe tabellen of opmaak. De GPT vraagt na elk onderdeel expliciet om goedkeuring, zodat je als ontwikkelaar altijd de regie houdt over het eindresultaat.
 voorbeeld: ""

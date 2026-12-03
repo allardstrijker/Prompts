@@ -3,7 +3,7 @@ title: "Prestatieindicatoren ontwikkelen"
 model: gpt-4o
 image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvhHPT_LQWZFt3LC35NKxt77ZpbQZb5wIv2sZzY8Fx0VRB7yS4372S-M3NvknjqLQxPxSomB_xBZ244Aqt41snHQqDXryXrsy9K1-pLLsxePle3Q2qfHOAeG1lJxF1aP0rUmKxQg_GeFiYx0TeCVNdfUcDwn9C8iV_BjbCL6xa3g76bpXLPta-Bsl_9j4/w200-h200/Kritisch%20omgaan%20met%20AI.png"
 tags:
-  - "Curriculumontwikkeling"
+  - "Onderwijsontwikkeling - Cursus"
 wat_doet_het: |
   Deze prompt is bedoeld voor onderwijsprofessionals, toetsontwikkelaars en onderwijskundig ontwerpers die betrokken zijn bij het formuleren en beoordelen van leerdoelen in het hoger onderwijs. De tool helpt bij het ontwikkelen van prestatieindicatoren, die gebruikt worden om prestaties van studenten concreet en toetsbaar te maken. Door vooraf te vragen naar de kerntaken, deeltaken en de onderwijsmodule, zorgt de prompt ervoor dat de indicatoren aansluiten bij het curriculum. De gebruiker wordt ook gevraagd om de context van de opleiding te beschrijven aan de hand van BOKSA (Body of Knowledge, Skills, Attitude), zodat de indicatoren passend zijn bij het beoogde niveau en beroepsprofiel. De prompt levert vervolgens per deeltaak een prestatie en prestatie-indicatoren volgens de niveaus van Miller: Knows, Knows how, Shows, Does. Dit maakt het instrument uitermate geschikt voor toetsontwikkeling, curriculumherziening en het trainen van docenten in het formuleren van valide beoordelingscriteria.
 voorbeeld: |

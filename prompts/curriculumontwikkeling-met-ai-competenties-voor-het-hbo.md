@@ -3,7 +3,7 @@ title: "Curriculumontwikkeling met AI-competenties voor het HBO"
 model: gpt-4o
 image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqaPUa-bckqDWZstNlg_5mUF2VvfTAji-XJIIFbmFM4-qY_1UoH1ulLH03k-sV250EHdH1kV88bj98NWjKxfbV2YIgwP-QXiEhHrTI8PpQT_0hiashwYjQPJVHnSlwBY4QKCKkGwRzbhh8zC8iGXk5vYNe80vh6V8Cju4N22D2ll1LxUqhbqbyFoLqF70/w200-h200/93BE939B-BF76-4A8A-99AF-EB56DF35AF6E.png"
 tags:
-  - "Curriculumontwikkeling"
+  - "Onderwijsontwikkeling - Opleiding"
 wat_doet_het: |
   Deze prompt ondersteunt onderwijsprofessionals in het Hoger Beroepsonderwijs bij het herontwerpen en verrijken van opleidingsdoelen, lessen of cursussen, door deze te koppelen aan actuele AI-competenties. Door het uploaden of invoeren van bestaande opleidingsdocumenten, curriculumteksten of leeruitkomsten, analyseert de prompt welke AI-kerntaken en -deelcompetenties relevant zijn. Vervolgens genereert de prompt suggesties voor herformuleringen of uitbreidingen van de onderwijsinhoud. Deze suggesties zijn onderwijskundig onderbouwd, afgestemd op het betreffende beroepsdomein en toegespitst op het opleidingsniveau. De prompt werkt in drie heldere stappen: analyse, koppeling en suggesties. Zo wordt het onderwijs toekomstbestendig, met expliciete aandacht voor ethiek, technologie en maatschappelijke impact van AI in de beroepspraktijk.
 voorbeeld: |
