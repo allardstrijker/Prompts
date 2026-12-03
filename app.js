@@ -158,6 +158,17 @@ function renderOverzicht(lijst) {
     grid.appendChild(groupDiv);
   });
 }
+function pasHoogteAan(el) {
+  el.style.height = 'auto';
+  el.style.height = (el.scrollHeight + 8) + 'px';
+}
+
+function bewerkInGithubDev(slug) {
+  const url = 'https://' + 'github.dev' + '/allardstrijker/Prompts/blob/main/prompts/' + slug + '.md';
+  window.open(url, '_blank', 'noopener');
+}
+
+
 async function openPrompt(slug) {
   const meta = allePrompts.find(p => p.slug === slug);
   const res = await fetch('prompts/' + slug + '.md');
@@ -215,13 +226,23 @@ async function openPrompt(slug) {
     tagsContainer.appendChild(badge);
   });
 
+   const iconWrap = document.getElementById('detail-icon-wrap');
+  iconWrap.onclick = () => bewerkInGithubDev(slug);
   const imgEl = document.getElementById('detail-image');
+  const fallbackEl = document.getElementById('detail-fallback-icon');
   if (meta.image) {
     imgEl.src = meta.image;
     imgEl.classList.remove('hidden');
+    fallbackEl.classList.add('hidden');
   } else {
     imgEl.classList.add('hidden');
+    fallbackEl.classList.remove('hidden');
   }
+
+  document.getElementById('detail-uitleg').innerHTML = renderMd(uitleg);
+  const editorEl = document.getElementById('prompt-editor');
+  editorEl.value = sjabloon;
+
 
   document.getElementById('detail-uitleg').innerHTML = renderMd(uitleg);
   document.getElementById('prompt-editor').value = sjabloon;
@@ -256,6 +277,7 @@ async function openPrompt(slug) {
 
   document.getElementById('overzicht-view').classList.add('hidden');
   document.getElementById('detail-view').classList.remove('hidden');
+  pasHoogteAan(editorEl);
   window.scrollTo(0, 0);
 }
 
