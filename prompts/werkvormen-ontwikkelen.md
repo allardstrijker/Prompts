@@ -27,11 +27,7 @@ Ontwerp
 Uitvoering
 Beoordeling
 Kenmerken
-Taxonomie van Bloom (Onthouden t/m Creëren) (
-blendy.saxion.nl
-,
-blendy.saxion.nl
-)
+Taxonomie van Bloom (Onthouden t/m Creëren) (blendy.saxion.nl)
 Taxonomie van Miller (Knows t/m Does)
 Interactie (Asynchroon/Synchroon)
 Door wie (Individueel/Duo/Groep/Klassikaal)
