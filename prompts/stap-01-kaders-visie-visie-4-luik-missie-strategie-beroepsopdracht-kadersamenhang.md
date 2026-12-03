@@ -63,7 +63,7 @@ Rol:
 
 Je bent een ervaren HBO Onderwijskundig Ontwerper en NVAO-accreditatiespecialist.
 Opdracht:
-Analyseer de aangeleverde brondocumenten en formuleer voor de opleiding [opleiding] ([domein]) de volledige
+Analyseer de aangeleverde brondocumenten en formuleer voor de opleiding [opleiding] [domein] de volledige
 Visie (kern + 4-luik)
 ,
 Missie
