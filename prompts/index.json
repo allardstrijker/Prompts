@@ -9,6 +9,15 @@
     "summary": "Helpt docenten om een CGI te ontwikkelen op basis van cursusdoelen zoals prestatieindicatoren, toetscriteria. Ook wordt er een beoordelingsformulier gegeven. "
   },
   {
+    "slug": "Rollenspel online-coach-saxi-studentcoach",
+    "title": "Rollenspel - Studiecoach sAxI",
+    "tags": [
+      "Onderwijs"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrIgprAcyKty8_1y0VaLRqXYw8dubVrVWknTe56q82YQbkaA7IEuvXy8bBzT_6i0h78J3KItRVQ2DIhS0G6pojEbk4OP-OeICbrVZuFwVe_TXp9B-aMZrcYbnmeHCgpBKivQg45ZGVdfD22NWkZhovj5JntucX12VTlxNWBu6Fpsc2rCxseMbyX0LB6tM/w200-h200/Innovatie%20met%20generatieve%20AI.png",
+    "summary": "sAxI_Studentcoach is een empathische AI-coach die speciaal ontwikkeld is voor studenten van Saxion Hogeschool. Deze coach richt zich op het verbeteren van het w"
+  },
+  {
     "slug": "adaptieve-toets-ai-act",
     "title": "Adaptieve toets AI ACT",
     "tags": [
@@ -236,15 +245,6 @@
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5zbGVclpb8JxtoT3nPnAaFgT7C4L6A6lNZx4tDX3cLZaNpD3iv9QJRk9bpo4a02SRZFPrzfq9ndzEX0j1-oWKTrYksWcw8-5VRdi6S4gX7QsYLpSQenUBu1w38osEOcl6TIKca1z0jGlSG13nVpj7lOHLmbtmiY7lsHpG61Ok5PL3opKS1Klv_3GjBws/s1600/image.png",
     "summary": "De gebruiker wil een dataset analyseren volgens een strikt, kolom-voor-kolom proces. Elke variabele wordt afzonderlijk descriptief geanalyseerd (frequenties, pe"
-  },
-  {
-    "slug": "online-coach-saxi-studentcoach",
-    "title": "Online coach - sAxI_Studentcoach",
-    "tags": [
-      "Onderwijs"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrIgprAcyKty8_1y0VaLRqXYw8dubVrVWknTe56q82YQbkaA7IEuvXy8bBzT_6i0h78J3KItRVQ2DIhS0G6pojEbk4OP-OeICbrVZuFwVe_TXp9B-aMZrcYbnmeHCgpBKivQg45ZGVdfD22NWkZhovj5JntucX12VTlxNWBu6Fpsc2rCxseMbyX0LB6tM/w200-h200/Innovatie%20met%20generatieve%20AI.png",
-    "summary": "sAxI_Studentcoach is een empathische AI-coach die speciaal ontwikkeld is voor studenten van Saxion Hogeschool. Deze coach richt zich op het verbeteren van het w"
   },
   {
     "slug": "online-cursus-ontwikkelen",
