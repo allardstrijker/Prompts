@@ -81,7 +81,7 @@
     "summary": "Deze GPT ondersteunt gebruikers zoals studenten, docenten en onderzoekers bij het nauwkeurig verifiëren van bronnen voor academisch werk. De controleert of opge"
   },
   {
-    "slug": "controleer-een-Toetsplan-op-consistentie",
+    "slug": "controleer-een-toetsdossier-op-consistentie",
     "title": "Controleer een Toetsplan op consistentie",
     "tags": [
       "Toetsing"
@@ -220,15 +220,6 @@
     "summary": "Deze prompt ondersteunt onderwijskundige ontwerpers en docenten in het hoger beroepsonderwijs (HBO) bij het ontwikkelen en uitvoeren van modules van 5 EC op bas"
   },
   {
-    "slug": "onderzoeksgegevens-analyseren-2",
-    "title": "Onderzoeksgegevens analyseren",
-    "tags": [
-      "Onderzoek"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Analyseer de resultaten van een onderzoek en kwantificeer de aantallen. "
-  },
-  {
     "slug": "onderzoeksgegevens-analyseren",
     "title": "Onderzoeksgegevens analyseren",
     "tags": [
@@ -245,16 +236,6 @@
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrIgprAcyKty8_1y0VaLRqXYw8dubVrVWknTe56q82YQbkaA7IEuvXy8bBzT_6i0h78J3KItRVQ2DIhS0G6pojEbk4OP-OeICbrVZuFwVe_TXp9B-aMZrcYbnmeHCgpBKivQg45ZGVdfD22NWkZhovj5JntucX12VTlxNWBu6Fpsc2rCxseMbyX0LB6tM/w200-h200/Innovatie%20met%20generatieve%20AI.png",
     "summary": "sAxI_Studentcoach is een empathische AI-coach die speciaal ontwikkeld is voor studenten van Saxion Hogeschool. Deze coach richt zich op het verbeteren van het w"
-  },
-  {
-    "slug": "online-cursus-ontwikkelaar",
-    "title": "Online cursus ontwikkelaar",
-    "tags": [
-      "Onderwijs",
-      "Toetsing"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh22OULn5ChcD0NCi7HJRrvkJbFQZjLTK7oNzOPIcV8dRyOdhE3HIybiFpnzL1tpQDugz1vE8sQnaJ5NlnMyhwznJhfYXdYearfl-pJLn37ibdYmdMEbaFJPLUSERqrgTe6gn18BwvnFGGQHc2SbWQVbwRVNtv8QIH7xn5OcEeMbsmmBLUZgec_kmOufw8/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_28_52.png",
-    "summary": "Cursus ontwikkelaar ondersteunt docenten en studenten in het hoger beroepsonderwijs bij het creëren van complete lesseries. Deze GPT helpt gebruikers zonder voo"
   },
   {
     "slug": "online-cursus-ontwikkelen",
@@ -412,7 +393,7 @@
     "summary": "Cursus BOKSA & Prestatie-indicatoren genereren op basis van een landelijk opleidingsprofiel. "
   },
   {
-    "slug": "stap-08-Toetsplan-toetsplan-vereniging-hogescholen",
+    "slug": "stap-08-toetsdossier-toetsplan-vereniging-hogescholen",
     "title": "Stap 08: Toetsplan & Toetsplan (Vereniging Hogescholen)",
     "tags": [
       "Onderwijsontwikkeling"
@@ -466,13 +447,13 @@
     "summary": "Deze prompt helpt docenten in het hoger beroepsonderwijs om gesloten toetsvragen te maken op basis van aangeleverde leerdoelen, inhoud en niveau. De gebruiker l"
   },
   {
-    "slug": "Toetsplan-ontwikkelaar",
+    "slug": "toetsdossier-ontwikkelaar",
     "title": "Toetsplan ontwikkelaar",
     "tags": [
       "Toetsing"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Deze prompt ondersteunt onderwijsprofessionals in het HBO stap voor stap bij het opstellen van een volledig Toetsplan. Het proces is zorgvuldig opgebouwd, me"
+    "summary": "Deze prompt ondersteunt onderwijsprofessionals in het HBO stap voor stap bij het opstellen van een volledig Toetsplan. Het proces is zorgvuldig opgebouwd, met d"
   },
   {
     "slug": "toetsontwikkelaar",
