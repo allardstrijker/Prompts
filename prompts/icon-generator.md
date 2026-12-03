@@ -3,7 +3,7 @@ title: "Icon generator"
 model: gpt-4o
 image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4tYfljmihIlhbIJ7lZrpfaibKlXu6zjgvAp1weqt5mWnPU8jtQzpVPjRZcgY_CYTtcG8UGabNqkrcGBKjSYC1laG_4p-TEAJ694TnLqClZV3QrdlRg6sIYD3hCW08VfnHl24IJYFAlm0isthnV_dCMLEckWtgS8beRe3QfElRH9h4aEQtNw9OknKDuRQ/w200-h200/Designer.png"
 tags:
-  - "Contentontwikkeling"
+  - "Voorbeeld"
 wat_doet_het: |
   Een icon genreren volgens een strak patroon
 voorbeeld: ""
