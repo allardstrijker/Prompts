@@ -7,7 +7,28 @@ tags:
 wat_doet_het: |
   De prompt "Meerkeuzevragen ontwikkelen" ondersteunt docenten in het hoger beroepsonderwijs bij het maken van kwalitatieve gesloten toetsvragen. Deze prompt werkt op basis van leerdoelen en onderwerpen die door de gebruiker worden aangedragen, en gebruikt het Miller-niveau als richtlijn voor het cognitieve niveau van de vraag. Dit resulteert in toetsvragen die nauw aansluiten op de beoogde leerresultaten en geschikt zijn voor summatieve toetsing binnen het HBO.
   De werking is eenvoudig: de gebruiker geeft het onderwerp, het niveau (volgens Miller), en het leerdoel. De prompt genereert vervolgens een toetsvraag met een correcte stam en goed opgebouwde antwoordopties, inclusief een juiste sleutel en plausibele afleiders. Dit gebeurt volledig volgens de richtlijnen voor professionele toetsconstructie, zodat bias, vaagheid of dubbele formuleringen worden vermeden. Het resultaat is een toetsvraag die direct inzetbaar is en voldoet aan kwaliteitscriteria van toetscommissies en accreditatie-eisen.
-voorbeeld: ""
+voorbeeld: |
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  Begrip van basisprincipes en technologieën van AI -Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.
+  Ontwikkelen van digitale vaardigheden en AI - Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.
+  Toepassen van generatieve AI in beroep -AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.
+  Begrip van ethiek, wetgeving en maatschappelijke impact van AI - Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.
+  Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  Innovatie met generatieve AI - AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.
+  Ontwikkelen en uitvoeren van visie en beleid - AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing.
 gespreksopeningen: ""
 bronnen: ""
 ---

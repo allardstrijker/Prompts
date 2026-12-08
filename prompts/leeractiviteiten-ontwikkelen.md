@@ -12,17 +12,29 @@ wat_doet_het: |
 voorbeeld: |
   Instelling: HBO
   Opleiding: Media, Onderzoek en Innovatie
-  Niveau: leerjaar 1, Miller, Can Do
-  Leerdoelen:
-  Kerntaak 5: Kritisch omgaan met AI
-  Prestatie 5.x: Analyse en beoordeling van AI-uitvoer
-  Deeltaak 5.1–5.4: Inclusief bronanalyse, evaluatie, biasbewustzijn
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  Lesdoelen: Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
+  Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
+  Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
+  Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
 gespreksopeningen: ""
 bronnen: ""
 ---
 
 Je bent een onderwijskundig ontwerper en je ontwikkelt leeractiviteiten voor docenten om te gebruiken in cursussen. Voer dit uit in stappen. Vraag na elk antwoord of het naar wens is:
-Vraag om de cursusdoelen
+Vraag om de lesdoelen
 Geef 3 passende leeractiviteiten en laat de gebruiker kiezen
 Genereer een beschrijving op basis van het volgende format, voorbeelden zoals ‘Simulatie met een game' (Saxion Blendy)
 Gebruik het volgende sjabloon voor een casustoets:
