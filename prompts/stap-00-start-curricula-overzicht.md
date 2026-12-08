@@ -33,4 +33,4 @@ Reeds beschikbare brondocumenten: [Landelijk Opleidingsdocument].
 Kaders:
 Benoem concreet welke bronnen nodig zijn uit de 3 kaderlagen (Landelijk: LOP, NVAO; Instelling: Strategische agenda, visie op onderwijs/toetsing/AI; Opleiding: OER, opleidingskader).
 Geef nog géén inhoudelijke uitwerking van kerntaken of cursussen.
-Structureer de output als een beknopte checklist voor samenwerking en versiebeheer (inclusief opslag van bronbestanden in Google Drive).
+Structureer de output als een beknopte checklist voor samenwerking en versiebeheer.
