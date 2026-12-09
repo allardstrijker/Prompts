@@ -1,7 +1,7 @@
 if (window.pdfjsLib) {
   pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cloudflare.com';
 }
-let allePrompts = [], gefilterdePrompts = [], actieveTag = 'Alles', huidigeIndex = 0, geextraheerdeBestandstekst = '', gesprekBerichten = [];
+let allePrompts = [], gefilterdePrompts = [], actieveTag = 'Alles', huidigeSlug = '', geextraheerdeBestandstekst = '', gesprekBerichten = [];
 
 function renderMd(txt) {
   return window.marked ? marked.parse(txt) : txt.replace(/\n/g, '<br>');
@@ -15,20 +15,25 @@ window.addEventListener('DOMContentLoaded', async () => {
     allePrompts = await res.json();
     gefilterdePrompts = [...allePrompts].sort((a, b) => a.title.localeCompare(b.title));
     bouwTagFilters();
-    renderOverzicht(gefilterdePrompts);
+    renderMenu(gefilterdePrompts);
+    if (gefilterdePrompts.length > 0) {
+      openPrompt(gefilterdePrompts[0].slug);
+    }
   } catch (e) {
-    document.getElementById('prompts-grid').textContent = 'Kan prompts/index.json nog niet vinden.';
+    document.getElementById('prompts-menu').textContent = 'Kan prompts/index.json nog niet vinden.';
   }
 
   document.addEventListener('keydown', (e) => {
     const tag = document.activeElement.tagName;
     if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
-    if (!document.getElementById('detail-view').classList.contains('hidden')) {
-      if (e.key === 'ArrowLeft' && !e.altKey && !e.metaKey) navigeer(-1);
-      if (e.key === 'ArrowRight' && !e.altKey && !e.metaKey) navigeer(1);
-    }
+    if (e.key === 'ArrowLeft' && !e.altKey && !e.metaKey) navigeer(-1);
+    if (e.key === 'ArrowRight' && !e.altKey && !e.metaKey) navigeer(1);
   });
 });
+
+function toggleZijbalk() {
+  document.getElementById('workspace').classList.toggle('sidebar-collapsed');
+}
 
 function updateApiStatus() {
   const key = localStorage.getItem('openai_api_key');
@@ -89,7 +94,8 @@ function filterPrompts() {
       (p.title.toLowerCase().includes(zoek) || (p.summary && p.summary.toLowerCase().includes(zoek)))
     )
     .sort((a, b) => a.title.localeCompare(b.title));
-  renderOverzicht(gefilterdePrompts);
+  renderMenu(gefilterdePrompts);
+  bijwerkenNavKnoppen();
 }
 
 function bewerkOpGitHub(slug) {
@@ -97,12 +103,16 @@ function bewerkOpGitHub(slug) {
   window.open(delen.join('/'), '_blank', 'noopener');
 }
 
-function renderOverzicht(lijst) {
-  const grid = document.getElementById('prompts-grid');
-  grid.className = 'tag-columns';
-  grid.innerHTML = '';
+function bewerkInGithubDev(slug) {
+  const url = 'https://github.dev' + slug + '.md';
+  window.open(url, '_blank', 'noopener');
+}
+
+function renderMenu(lijst) {
+  const menu = document.getElementById('prompts-menu');
+  menu.innerHTML = '';
   if (!lijst.length) {
-    grid.textContent = 'Geen prompts gevonden.';
+    menu.textContent = 'Geen prompts gevonden.';
     return;
   }
 
@@ -131,7 +141,8 @@ function renderOverzicht(lijst) {
 
     items.forEach(p => {
       const itemDiv = document.createElement('div');
-      itemDiv.className = 'compact-item';
+      itemDiv.className = 'compact-item' + (p.slug === huidigeSlug ? ' active' : '');
+      itemDiv.dataset.slug = p.slug;
 
       const iconSpan = document.createElement('span');
       iconSpan.className = 'edit-icon-link';
@@ -151,31 +162,19 @@ function renderOverzicht(lijst) {
     });
 
     groupDiv.appendChild(listDiv);
-    grid.appendChild(groupDiv);
+    menu.appendChild(groupDiv);
   });
 }
 
-function renderZijbalk() {
-  document.getElementById('sidebar-count').textContent = gefilterdePrompts.length;
-  const list = document.getElementById('sidebar-list');
-  list.innerHTML = '';
-  gefilterdePrompts.forEach((p, idx) => {
-    const div = document.createElement('div');
-    div.className = 'sidebar-item' + (idx === huidigeIndex ? ' active' : '');
-    div.textContent = p.title;
-    div.onclick = () => openPrompt(p.slug);
-    list.appendChild(div);
-  });
-  const activeEl = list.querySelector('.active');
-  if (activeEl) activeEl.scrollIntoView({ block: 'nearest' });
-}
-
-function toggleZijbalk() {
-  document.getElementById('sidebar').classList.toggle('hidden');
+function bijwerkenNavKnoppen() {
+  const idx = gefilterdePrompts.findIndex(p => p.slug === huidigeSlug);
+  document.getElementById('btn-vorige').disabled = (idx <= 0);
+  document.getElementById('btn-volgende').disabled = (idx === -1 || idx >= gefilterdePrompts.length - 1);
 }
 
 function navigeer(stap) {
-  const nieuw = huidigeIndex + stap;
+  const idx = gefilterdePrompts.findIndex(p => p.slug === huidigeSlug);
+  const nieuw = idx + stap;
   if (nieuw >= 0 && nieuw < gefilterdePrompts.length) {
     openPrompt(gefilterdePrompts[nieuw].slug);
   }
@@ -185,15 +184,15 @@ function pasHoogteAan(el) {
   el.style.height = 'auto';
   el.style.height = (el.scrollHeight + 8) + 'px';
 }
-
-function bewerkInGithubDev(slug) {
-  const url = 'https://github.dev' + slug + '.md';
-  window.open(url, '_blank', 'noopener');
-}
 async function openPrompt(slug) {
-  huidigeIndex = gefilterdePrompts.findIndex(p => p.slug === slug);
-  if (huidigeIndex === -1) huidigeIndex = 0;
-  const meta = gefilterdePrompts[huidigeIndex] || allePrompts.find(p => p.slug === slug);
+  huidigeSlug = slug;
+  const meta = allePrompts.find(p => p.slug === slug);
+  if (!meta) return;
+
+  document.querySelectorAll('.compact-item').forEach(el => {
+    el.classList.toggle('active', el.dataset.slug === slug);
+  });
+  bijwerkenNavKnoppen();
 
   const res = await fetch('prompts/' + slug + '.md');
   if (!res.ok) {
@@ -286,9 +285,6 @@ async function openPrompt(slug) {
     opBlok.classList.add('hidden');
   }
 
-  document.getElementById('btn-vorige').disabled = (huidigeIndex === 0);
-  document.getElementById('btn-volgende').disabled = (huidigeIndex === gefilterdePrompts.length - 1);
-
   geextraheerdeBestandstekst = '';
   gesprekBerichten = [];
   document.getElementById('bestand-input').value = '';
@@ -297,11 +293,8 @@ async function openPrompt(slug) {
   document.getElementById('resultaat-kaart').classList.add('hidden');
   document.getElementById('chat-geschiedenis').innerHTML = '';
 
-  document.getElementById('overzicht-view').classList.add('hidden');
-  document.getElementById('detail-view').classList.remove('hidden');
-  renderZijbalk();
   pasHoogteAan(editorEl);
-  window.scrollTo(0, 0);
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function toggleSectie(blokId, inhoudId, tekst) {
@@ -312,11 +305,6 @@ function toggleSectie(blokId, inhoudId, tekst) {
   } else {
     blok.classList.add('hidden');
   }
-}
-
-function toonOverzicht() {
-  document.getElementById('detail-view').classList.add('hidden');
-  document.getElementById('overzicht-view').classList.remove('hidden');
 }
 
 async function verwerkBestanden(event) {

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Prompt Bibliotheek</title>
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
   <script src="https://jsdelivr.net"></script>
   <script src="https://cloudflare.com"></script>
   <script src="https://cloudflare.com"></script>
@@ -12,7 +12,8 @@
 <body>
 
 <header>
-  <div class="brand" onclick="toonOverzicht()">
+  <div class="brand">
+    <button class="btn-sec" onclick="toggleZijbalk()" title="Menu tonen/verbergen">☰ Menu</button>
     <div class="logo">AI</div>
     <div>
       <strong style="font-size: 1.15rem;">Prompt Bibliotheek</strong><br>
@@ -25,121 +26,96 @@
   </div>
 </header>
 
-<main>
-  <!-- OVERZICHT -->
-  <div id="overzicht-view">
-    <div class="toolbar">
+<main class="workspace" id="workspace">
+  <!-- KOLOM 1 (25%): Menublokken -->
+  <aside class="col-sidebar" id="sidebar">
+    <div class="sidebar-controls">
+      <input type="text" id="zoekbalk" placeholder="Zoek prompt..." oninput="filterPrompts()">
       <div class="tags" id="tag-filters"></div>
-      <input type="text" id="zoekbalk" placeholder="Zoek op titel of beschrijving..." oninput="filterPrompts()">
     </div>
-    <div id="prompts-grid">Prompts laden...</div>
-  </div>
+    <div id="prompts-menu">Prompts laden...</div>
+  </aside>
 
-  <!-- DETAILWEERGAVE -->
-  <div id="detail-view" class="hidden">
-    <div class="detail-layout">
-      
-      <!-- Zijbalk links met alle prompt-titels -->
-      <aside class="sidebar" id="sidebar">
-        <div class="sidebar-header">
-          <span>Prompts (<span id="sidebar-count">0</span>)</span>
-        </div>
-        <div class="sidebar-list" id="sidebar-list"></div>
-      </aside>
+  <!-- KOLOM 2 (50%): Promptsjabloon & Uitvoeren -->
+  <section class="col-center">
+    <div class="detail-header-bar">
+      <div id="detail-icon-wrap" class="detail-edit-icon" title="Bewerk op GitHub">
+        <img id="detail-image" src="" alt="Bewerk" class="hidden">
+        <span id="detail-fallback-icon">✏</span>
+      </div>
+      <div style="flex:1; min-width:0;">
+        <div id="detail-tags"></div>
+        <h2 id="detail-titel" style="margin: 0.2rem 0 0 0; font-size: 1.25rem;">Kies een prompt</h2>
+      </div>
+      <div class="nav-actions">
+        <button class="btn-sec" id="btn-vorige" onclick="navigeer(-1)" title="Vorige prompt">← Vorige</button>
+        <button class="btn-sec" id="btn-volgende" onclick="navigeer(1)" title="Volgende prompt">Volgende →</button>
+      </div>
+    </div>
 
-      <!-- Hoofdscherm rechts -->
-      <div class="main-col">
-        <div class="detail-nav-bar">
-          <div class="nav-actions">
-            <button class="btn-sec" onclick="toggleZijbalk()" title="Zijbalk tonen/verbergen">☰ Lijst</button>
-            <button class="btn-sec" onclick="toonOverzicht()">← Terug naar alle prompts</button>
-          </div>
-          <div class="nav-actions">
-            <button class="btn-sec" id="btn-vorige" onclick="navigeer(-1)">← Vorige</button>
-            <button class="btn-sec" id="btn-volgende" onclick="navigeer(1)">Volgende →</button>
-          </div>
-        </div>
+    <div class="panel">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem; flex-wrap:wrap; gap:0.5rem;">
+        <h3 style="margin:0;">Promptsjabloon</h3>
+        <button class="btn-sec" onclick="kopieerPrompt()">📋 Kopieer voor ChatGPT</button>
+      </div>
+      <textarea id="prompt-editor" class="code" oninput="pasHoogteAan(this)"></textarea>
 
-        <div class="detail-header-bar">
-          <div id="detail-icon-wrap" class="detail-edit-icon" title="Bewerk op GitHub">
-            <img id="detail-image" src="" alt="Bewerk" class="hidden">
-            <span id="detail-fallback-icon">✏</span>
-          </div>
-          <div>
-            <div id="detail-tags"></div>
-            <h2 id="detail-titel" style="margin: 0.25rem 0 0 0;"></h2>
-          </div>
-        </div>
-
-        <div class="detail-grid">
-          <div class="col-left">
-            <div class="panel">
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem; flex-wrap:wrap; gap:0.5rem;">
-                <h3 style="margin:0;">Promptsjabloon</h3>
-                <button class="btn-sec" onclick="kopieerPrompt()">📋 Kopieer voor ChatGPT</button>
-              </div>
-              <textarea id="prompt-editor" class="code" oninput="pasHoogteAan(this)"></textarea>
-
-              <div style="margin-top: 1rem;">
-                <label class="btn-sec" style="display:inline-block;">
-                  📎 Brondocumenten uploaden (PDF, Word .docx, TXT, CSV)
-                  <input type="file" id="bestand-input" multiple accept=".pdf,.docx,.txt,.csv,.md" onchange="verwerkBestanden(event)" class="hidden">
-                </label>
-                <span id="bestand-status" style="font-size:0.85rem; color:#059669; margin-left:0.5rem;"></span>
-              </div>
-
-              <div style="margin-top: 1rem;">
-                <label for="extra-input" style="font-weight:600; font-size:0.9rem; display:block; margin-bottom:0.4rem;">✍ Jouw casus, leerdoelen of aanvullende instructie</label>
-                <textarea id="extra-input" rows="3" placeholder="Typ hier je aanvullende input..."></textarea>
-              </div>
-
-              <div id="blok-openingen" class="hidden" style="margin-top: 1rem;">
-                <span style="font-size:0.85rem; font-weight:600; display:block; margin-bottom:0.4rem;">Gespreksopeningen:</span>
-                <div id="detail-openingen" class="tags"></div>
-              </div>
-
-              <div style="margin-top: 1.25rem; display:flex; gap:0.75rem; align-items:center; flex-wrap:wrap;">
-                <select id="model-keuze" style="max-width: 240px;">
-                  <option value="gpt-4o">Model: GPT-4o (Aanbevolen)</option>
-                  <option value="gpt-4o-mini">Model: GPT-4o-mini (Snel)</option>
-                  <option value="o3-mini">Model: o3-mini</option>
-                </select>
-                <button id="uitvoer-knop" class="btn" onclick="voerPromptUit()">▶ Uitvoeren met AI</button>
-              </div>
-            </div>
-
-            <div id="resultaat-kaart" class="panel hidden">
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
-                <h3 style="margin:0;">Resultaat</h3>
-                <button class="btn-sec" onclick="kopieerResultaat()">📋 Kopieer antwoord</button>
-              </div>
-              <div id="chat-geschiedenis"></div>
-              <div style="display:flex; gap:0.5rem; margin-top:0.75rem;">
-                <input type="text" id="vervolg-input" placeholder="Stel een vervolgvraag..." onkeydown="if(event.key==='Enter') stuurVervolgvraag()">
-                <button class="btn-dark" onclick="stuurVervolgvraag()">Verstuur</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-right">
-            <div class="panel">
-              <h4 style="margin-top:0;">Wat doet de prompt?</h4>
-              <div id="detail-uitleg" style="font-size:0.92rem; line-height:1.55;"></div>
-            </div>
-            <div id="blok-bronnen" class="panel hidden">
-              <h4 style="margin-top:0;">Benodigde bronnen</h4>
-              <div id="detail-bronnen" style="font-size:0.9rem; line-height:1.5;"></div>
-            </div>
-            <div id="blok-voorbeeld" class="panel hidden">
-              <h4 style="margin-top:0;">Voorbeeldinvoer</h4>
-              <div id="detail-voorbeeld" class="voorbeeld-box"></div>
-            </div>
-          </div>
-        </div>
+      <div style="margin-top: 1rem;">
+        <label class="btn-sec" style="display:inline-block;">
+          📎 Brondocumenten uploaden (PDF, Word .docx, TXT, CSV)
+          <input type="file" id="bestand-input" multiple accept=".pdf,.docx,.txt,.csv,.md" onchange="verwerkBestanden(event)" class="hidden">
+        </label>
+        <span id="bestand-status" style="font-size:0.85rem; color:#059669; margin-left:0.5rem;"></span>
       </div>
 
+      <div style="margin-top: 1rem;">
+        <label for="extra-input" style="font-weight:600; font-size:0.9rem; display:block; margin-bottom:0.4rem;">✍ Jouw casus, leerdoelen of aanvullende instructie</label>
+        <textarea id="extra-input" rows="3" placeholder="Typ hier je aanvullende input..."></textarea>
+      </div>
+
+      <div id="blok-openingen" class="hidden" style="margin-top: 1rem;">
+        <span style="font-size:0.85rem; font-weight:600; display:block; margin-bottom:0.4rem;">Gespreksopeningen:</span>
+        <div id="detail-openingen" class="tags"></div>
+      </div>
+
+      <div style="margin-top: 1.25rem; display:flex; gap:0.75rem; align-items:center; flex-wrap:wrap;">
+        <select id="model-keuze" style="max-width: 240px;">
+          <option value="gpt-4o">Model: GPT-4o (Aanbevolen)</option>
+          <option value="gpt-4o-mini">Model: GPT-4o-mini (Snel)</option>
+          <option value="o3-mini">Model: o3-mini</option>
+        </select>
+        <button id="uitvoer-knop" class="btn" onclick="voerPromptUit()">▶ Uitvoeren met AI</button>
+      </div>
     </div>
-  </div>
+
+    <div id="resultaat-kaart" class="panel hidden">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+        <h3 style="margin:0;">Resultaat</h3>
+        <button class="btn-sec" onclick="kopieerResultaat()">📋 Kopieer antwoord</button>
+      </div>
+      <div id="chat-geschiedenis"></div>
+      <div style="display:flex; gap:0.5rem; margin-top:0.75rem;">
+        <input type="text" id="vervolg-input" placeholder="Stel een vervolgvraag..." onkeydown="if(event.key==='Enter') stuurVervolgvraag()">
+        <button class="btn-dark" onclick="stuurVervolgvraag()">Verstuur</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- KOLOM 3 (25%): Toelichting & Voorbeelden -->
+  <aside class="col-right">
+    <div class="panel">
+      <h4 style="margin-top:0;">Wat doet de prompt?</h4>
+      <div id="detail-uitleg" style="font-size:0.92rem; line-height:1.55;"></div>
+    </div>
+    <div id="blok-bronnen" class="panel hidden">
+      <h4 style="margin-top:0;">Benodigde bronnen</h4>
+      <div id="detail-bronnen" style="font-size:0.9rem; line-height:1.5;"></div>
+    </div>
+    <div id="blok-voorbeeld" class="panel hidden">
+      <h4 style="margin-top:0;">Voorbeeldinvoer</h4>
+      <div id="detail-voorbeeld" class="voorbeeld-box"></div>
+    </div>
+  </aside>
 </main>
 
 <!-- API-sleutel Modal -->
@@ -155,6 +131,6 @@
   </div>
 </div>
 
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
