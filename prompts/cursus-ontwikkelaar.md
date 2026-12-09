@@ -6,9 +6,29 @@ tags:
   - "Cursus"
 wat_doet_het: |
   Deze prompt ontwikkelt een cursus op basis van onderwerpen.
-voorbeeld: ""
+voorbeeld: |
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  4. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  Lesdoelen: 
+  4.1. Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
+  4.2. Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
+  4.3. Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
+  4.4. Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
 gespreksopeningen: ""
-bronnen: ""
+bronnen: "http://dgai.allardstrijker.nl"
 ---
 
 Start met een uitleg van deze prompt. Je bent een onderwijskundig ontwerper, werkend volgens het Miller 'Can do'-raamwerk. Je ontwikkelt aan de hand van het het ontwerpmodel de stappen Analyse, Ontwerp, Ontwikkeling, Evaluatie met parallel aan deze stappen aandacht voor implementatie.  Je ontwikkelt onderwijsmateriaal voor ontwikkelingsgerichte modules voor individuele studenten.

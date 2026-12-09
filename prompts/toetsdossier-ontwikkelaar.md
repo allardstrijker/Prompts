@@ -10,18 +10,24 @@ wat_doet_het: |
 voorbeeld: |
   Instelling: HBO
   Opleiding: Media, Onderzoek en Innovatie
-  Niveau: leerjaar 1, Miller, Can Do
-  Leerdoelen:
-  Kerntaak 5: Kritisch omgaan met AI
-  Prestatie 5: De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
-  Deeltaak 5.1: Analyseren van informatiebronnen
-  Prestatie 5.1: De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
-  Deeltaak 5.2: Beoordelen van AI-toepassingen
-  Prestatie 5.2: De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
-  Deeltaak 5.3: Kritisch bevragen van inhoud
-  Prestatie 5.3: De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
-  Deeltaak 5.4: Ontwikkelen van bewustzijn over bias en manipulatie
-  Prestatie 5.4: De deelnemer kan bias en manipulatie herkennen in AI-systemen en verantwoord daarmee omgaan.
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  4. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  Lesdoelen: 
+  4.1. Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
+  4.2. Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
+  4.3. Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
+  4.4. Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
 gespreksopeningen: |
   "Ik wil een Toetsplan maken voor een summatieve toets in leerjaar 1."
   "Welke toetsvorm past bij mijn leerdoelen binnen AI-ethiek?"

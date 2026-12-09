@@ -7,16 +7,26 @@ tags:
 wat_doet_het: |
   De prompt Toetsontwikkelaar helpt docenten en onderwijsprofessionals bij het ontwikkelen van toetsen voor het hoger beroepsonderwijs, specifiek op het niveau van Miller "shows how". Dit betekent dat studenten niet alleen kennis moeten onthouden, maar ook kunnen laten zien hoe ze deze kennis toepassen in praktijkgerichte situaties. De prompt start altijd met het in kaart brengen van het onderwerp en de leerdoelen, zodat de toets goed aansluit bij de beoogde leeruitkomsten. Vervolgens maakt de prompt op basis van de gekozen onderwerpen en doelen concrete toetsvragen, zoals meerkeuzevragen, casustoetsen of open vragen. Bij meerkeuzevragen worden vier alternatieven gegeven met een duidelijke uitleg waarom een antwoord juist of onjuist is. Bij een casustoets wordt één casus uitgewerkt met vijf meerkeuzevragen, en bij open vragen worden vijf vragen gesteld met een onderbouwd juist antwoord. Door deze gestructureerde aanpak wordt het voor docenten eenvoudig om toetsen te ontwikkelen die effectief meten of studenten de leerstof kunnen toepassen in hun toekomstige beroepspraktijk.
 voorbeeld: |
-  Naam opleiding: MOI – Digitale Geletterdheid en AI
-  Module/vak: Digitale Geletterdheid en AI
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
   Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
   Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
   Toetscode: 2025DGAI
-  Kritische informatievaardigheden
-  Je kunt AI inzetten om informatie te zoeken, beoordelen en verwerken.
-  Je kunt AI-output kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
-  Je kunt de inhoud van AI-uitvoer kritisch bevragen en verifiëren.
-  Je kunt informatiebronnen, ook van AI, analyseren op inhoud, herkomst en waarde.
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  4. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  Lesdoelen: 
+  4.1. Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
+  4.2. Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
+  4.3. Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
+  4.4. Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
 gespreksopeningen: |
   Maak een meerkeuze toets
   Maak een casustoets

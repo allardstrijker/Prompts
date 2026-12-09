@@ -13,7 +13,27 @@ wat_doet_het: |
   van je toets?
   De AI Toetsvorm Check kijkt kritisch, onderbouwd en contextgevoelig naar toetsvormen. Je krijgt heldere feedback en praktische adviezen om toetsen AI-bestendiger te maken — zonder onnodig vakjargon, maar mét onderwijskundige diepgang. Upload een document, stel een vraag of leg een toetscasus voor, en je krijgt een analyse die écht helpt.
   Of je nu werkt aan formatieve opdrachten, summatieve examens of portfolio-assessments: deze prompt denkt met je mee. Want goed toetsen blijft mensenwerk — ook in een AI-tijdperk.
-voorbeeld: ""
+voorbeeld: |
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  4. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  Lesdoelen: 
+  4.1. Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
+  4.2. Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
+  4.3. Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
+  4.4. Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
 gespreksopeningen: |
   Analyseer dit toetsplan op risico's m.b.t. generatieve AI
   In hoeverre is deze toets nog valide in het AI-tijdperk?

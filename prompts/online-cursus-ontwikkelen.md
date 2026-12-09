@@ -6,7 +6,27 @@ tags:
   - "Cursus"
 wat_doet_het: |
   De GPT "Online cursus ontwikkelaar" is een krachtige digitale assistent die docenten en onderwijsontwikkelaars helpt bij het samenstellen van complete online cursussen voor het hoger beroepsonderwijs. Deze tool werkt stap voor stap en zorgt ervoor dat elke cursus aansluit bij de praktijk van het hbo, met een focus op actuele thema's. De GPT begint altijd met het bepalen van het hoofdonderwerp en de subonderwerpen, gevolgd door het formuleren van heldere leerdoelen. Vervolgens ontwikkelt de prompt een introductie, verdiepende teksten per subonderwerp, een toets met meerkeuzevragen, een praktische opdracht en een begrippenlijst. De cursusonderdelen zijn zo opgebouwd dat ze direct bruikbaar zijn op platforms zoals Google Sites, zonder complexe tabellen of opmaak. De GPT vraagt na elk onderdeel expliciet om goedkeuring, zodat je als ontwikkelaar altijd de regie houdt over het eindresultaat.
-voorbeeld: ""
+voorbeeld: |
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  - Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  Lesdoelen: 
+  - Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
+  - Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
+  - Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
+  - Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
 gespreksopeningen: |
   Maak een lessenserie
   Geef een voorbeeld van en les
