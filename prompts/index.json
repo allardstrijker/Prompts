@@ -18,6 +18,15 @@
     "summary": "sAxI_Studentcoach is een empathische AI-coach die speciaal ontwikkeld is voor studenten van Saxion Hogeschool. Deze coach richt zich op het verbeteren van het w"
   },
   {
+    "slug": "Visie en Missie ontwikkelen",
+    "title": "Visie en Missie ontwikkelen",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "images/Opleiding.png",
+    "summary": "Analyse van curriculumdocumenten op landelijk, instelling en opleidingsniveau Volledige bronverzameling over 3 kaderlagen (landelijk, instelling, opleiding) voo"
+  },
+  {
     "slug": "adaptieve-toets-ai-act",
     "title": "Adaptieve toets AI ACT",
     "tags": [
@@ -321,15 +330,6 @@
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFFNUrV1ytmdNLwd3JGpT1hwqTOv69vhyC5KaoOryGzYe_i8JXZ-9K7xwRdmhAqWfHrLKLauOqfuq6N0hhqYMKIgnTML7zDDhrcfTZkieOaumdDvyus2HUHVdFJYjwb2vepBAL-BhDV0YqZEtxCdcwg6qvi_hUV_RH0Dm_bkaaZDeYBqsn5HG85Lg3oWM/w200-h200/Beren.png",
     "summary": "Probeer de beren te vangen "
-  },
-  {
-    "slug": "stap-00-start-curricula-overzicht",
-    "title": "Stap 00. Start & Curricula Overzicht",
-    "tags": [
-      "Opleiding"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Analyse van curriculumdocumenten op landelijk, instelling en opleidingsniveau Volledige bronverzameling over 3 kaderlagen (landelijk, instelling, opleiding) voo"
   },
   {
     "slug": "stap-01-kaders-visie-visie-4-luik-missie-strategie-beroepsopdracht-kadersamenhang",
