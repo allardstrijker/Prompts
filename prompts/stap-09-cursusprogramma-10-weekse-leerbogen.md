@@ -1,7 +1,7 @@
 ---
-title: "Stap 09: Cursusprogramma & 10-Weekse Leerbogen"
+title: "Cursusprogramma ontwikkelen"
 model: gpt-4o
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png"
+image: "Cursus.png"
 tags:
   - "Cursus"
 wat_doet_het: |
@@ -13,10 +13,13 @@ bronnen: ""
 
 Rol:
 Onderwijsontwerper en Specialist Activerende Didactiek.
+
 Opdracht:
 Vertaal de prestatie-indicatoren en BOKSA van een cursus naar een sluitende 10-weekse leerboog (voor een 5 EC cursus / 140 SBU) met ingebouwde formatieve feedbackmomenten.
+
 Context:
 Om studievertraging en toetsschok te voorkomen, moet de onderwijsperiode studenten stapsgewijs begeleiden naar het summatieve eindproduct via formatief handelen.
+
 Kaders:
 Structureer de 10 weken: Weken 1 t/m 9 collegeweken/bijeenkomsten, Week 10 afronding, toetsing en evaluatie.
 Harde didactische eis:
