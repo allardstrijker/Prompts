@@ -1,3 +1,40 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prompt Bibliotheek</title>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="https://jsdelivr.net"></script>
+  <script src="https://cloudflare.com"></script>
+  <script src="https://cloudflare.com"></script>
+</head>
+<body>
+
+<header>
+  <div class="brand" onclick="toonOverzicht()">
+    <div class="logo">AI</div>
+    <div>
+      <strong style="font-size: 1.15rem;">Prompt Bibliotheek</strong><br>
+      <span style="font-size: 0.82rem; color: #64748b;">Onderwijs, Toetsing & Curriculumontwikkeling</span>
+    </div>
+  </div>
+  <div style="display:flex; align-items:center; gap:0.6rem;">
+    <span id="api-status" class="badge">Geen API-key</span>
+    <button class="btn-sec" onclick="openApiModal()">🔑 OpenAI Sleutel</button>
+  </div>
+</header>
+
+<main>
+  <!-- OVERZICHT -->
+  <div id="overzicht-view">
+    <div class="toolbar">
+      <div class="tags" id="tag-filters"></div>
+      <input type="text" id="zoekbalk" placeholder="Zoek op titel of beschrijving..." oninput="filterPrompts()">
+    </div>
+    <div id="prompts-grid">Prompts laden...</div>
+  </div>
+
   <!-- DETAILWEERGAVE -->
   <div id="detail-view" class="hidden">
     <div class="detail-layout">
@@ -103,3 +140,21 @@
 
     </div>
   </div>
+</main>
+
+<!-- API-sleutel Modal -->
+<div id="api-modal" class="modal-bg hidden">
+  <div class="modal">
+    <h3 style="margin-top:0;">OpenAI API-sleutel instellen</h3>
+    <p style="font-size:0.88rem; color:#64748b;">Wordt alleen lokaal in je eigen browser opgeslagen.</p>
+    <input type="password" id="api-key-veld" placeholder="sk-...">
+    <div style="display:flex; justify-content:flex-end; gap:0.5rem; margin-top:1rem;">
+      <button class="btn-sec" onclick="sluitApiModal()">Annuleren</button>
+      <button class="btn" onclick="slaApiKeyOp()">Opslaan</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js?v=2"></script>
+</body>
+</html>
