@@ -1,7 +1,7 @@
 ---
 title: "Leeractiviteiten ontwikkelen"
 model: gpt-4o
-image: "Les.png"
+image: "images/Les.png"
 tags:
   - "Les"
 wat_doet_het: |

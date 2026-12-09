@@ -1,7 +1,7 @@
 ---
 title: "Werkvormen ontwikkelen"
 model: gpt-4o
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWmd3tiW2Pqx5r6Tqja0JV_nw2AuitW_lbDAAnPIj4ywxIs5uvEpSQJ88i38o8HVMpsW0tnlVmGKkcpJlAIzgEegTFXuUE_TZR0gLWmkXEKiPn1IVOUVq63Vvlw4EOzBgWYuSR-NRLihr-cNXVay5-CVGUWFofeaOqqVawpfPD5oKJFDPEyf0IlUz3JnQ/w200-h200/Documenten%20en%20Innovatie%20Idee%C3%ABn.png"
+image: "images/Les.png"
 tags:
   - "Les"
 wat_doet_het: |

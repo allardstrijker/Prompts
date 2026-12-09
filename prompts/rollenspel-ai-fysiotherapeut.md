@@ -1,7 +1,7 @@
 ---
 title: "Rollenspel - AI Fysiotherapeut"
 model: gpt-4o
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0FXRNwHn7N_B7FS4jfKY4bdi2XMumRTawOF9AMYf-LUMkk9WdgSExl6VD-amLNyQvBbvsb1W8iokdgdz26DIYEDs3A7XHqG70jZ4p_tZoDEW44nqXfgqJB89dWB4CkfCKxEjLqXW_jmU1UpvgD1RZEoN_XE-GH8jp9T9EFQLeNfy-EwfSFf0yhV0v5cw/w200-h200/Ontwikkelen%20en%20uitvoeren%20van%20visie%20en%20beleid.png"
+image: "images/Les.png"
 tags:
   - "Les"
   - "Student"
