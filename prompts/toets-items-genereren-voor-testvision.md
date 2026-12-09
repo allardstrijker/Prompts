@@ -8,7 +8,27 @@ wat_doet_het: |
   Deze prompt helpt docenten in het hoger beroepsonderwijs om gesloten toetsvragen te maken op basis van aangeleverde leerdoelen, inhoud en niveau. De gebruiker levert teksten, leerdoelen, toetsniveau en eventueel een toetsmatrijs aan. De prompt maakt vervolgens tien meerkeuzevragen die passen bij HBO Bachelor leerjaar 1 en EQF niveau 6. Daarbij wordt het niveau van de vraag gekoppeld aan Miller, zodat duidelijk is of de vraag vooral kennis, toepassing, demonstratie of beroepsmatig handelen toetst. De prompt bewaakt toetskwaliteit door eisen te stellen aan de vraag, de stam, de antwoordalternatieven, de sleutel en de afleiders. Na het maken controleert de prompt expliciet of de CSV regels zijn gevolgd en geeft hij een aanwijzing om de gegevens om te zetten naar een Excelblad.
   Een prompt voor het ontwerpen van ontwikkelingsgerichte gesloten toetsvragen voor het hoger beroepsonderwijs. De prompt zet aangeleverde leerdoelen en inhoud om naar tien toetsvragen in CSV formaat, geschikt voor import in een toetsomgeving.
 voorbeeld: |
-  Maak tien gesloten toetsvragen over risicoclassificatie van toepassingen met kunstmatige intelligentie in het onderwijs. Gebruik HBO Bachelor leerjaar 1, EQF niveau 6. Het leerdoel is: de student kan uitleggen hoe een onderwijsprofessional op basis van doel, context en risico bepaalt welke randvoorwaarden gelden voor verantwoord gebruik van kunstmatige intelligentie in een onderwijssetting.
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  1. Begrip van basisprincipes en technologieën van AI -Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.
+  2. Ontwikkelen van digitale vaardigheden en AI - Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.
+  3. Toepassen van generatieve AI in beroep -AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.
+  4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI - Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.
+  5. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  6. Innovatie met generatieve AI - AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.
+  7. Ontwikkelen en uitvoeren van visie en beleid - AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing.
 gespreksopeningen: |
   Maak tien meerkeuzevragen op basis van deze leerdoelen.
   Zet deze leerstof om naar toetsvragen in CSV formaat.

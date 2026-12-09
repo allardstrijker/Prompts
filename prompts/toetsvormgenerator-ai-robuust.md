@@ -6,7 +6,28 @@ tags:
   - "Toetsing"
 wat_doet_het: |
   Ontwikkel alternatieve toetsvormen niet vatbaar voor generatieve AI
-voorbeeld: ""
+voorbeeld: |
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  1. Begrip van basisprincipes en technologieën van AI -Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.
+  2. Ontwikkelen van digitale vaardigheden en AI - Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.
+  3. Toepassen van generatieve AI in beroep -AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.
+  4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI - Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.
+  5. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  6. Innovatie met generatieve AI - AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.
+  7. Ontwikkelen en uitvoeren van visie en beleid - AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing.
 gespreksopeningen: |
   Kerntaak 1: Gepersonaliseerde zorg en de deeltaken (screenen, onderzoeken, diagnosticeren, plannen, behandelen, evalueren en bijstellen).
 bronnen: ""

@@ -21,12 +21,13 @@ voorbeeld: |
   Herkansingsvorm: Casus
   Beoordeling: Individueel, op basis van rubric
   Cursusdoelen: 
-  - Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
-  Lesdoelen: 
-  - Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
-  - Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
-  - Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
-  - Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
+  1. Begrip van basisprincipes en technologieën van AI -Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.
+  2. Ontwikkelen van digitale vaardigheden en AI - Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.
+  3. Toepassen van generatieve AI in beroep -AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.
+  4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI - Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.
+  5. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  6. Innovatie met generatieve AI - AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.
+  7. Ontwikkelen en uitvoeren van visie en beleid - AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing.
 gespreksopeningen: |
   Maak een lessenserie
   Geef een voorbeeld van en les
