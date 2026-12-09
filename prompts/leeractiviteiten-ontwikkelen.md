@@ -1,12 +1,11 @@
 ---
 title: "Leeractiviteiten ontwikkelen"
 model: gpt-4o
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWmd3tiW2Pqx5r6Tqja0JV_nw2AuitW_lbDAAnPIj4ywxIs5uvEpSQJ88i38o8HVMpsW0tnlVmGKkcpJlAIzgEegTFXuUE_TZR0gLWmkXEKiPn1IVOUVq63Vvlw4EOzBgWYuSR-NRLihr-cNXVay5-CVGUWFofeaOqqVawpfPD5oKJFDPEyf0IlUz3JnQ/w200-h200/Documenten%20en%20Innovatie%20Idee%C3%ABn.png"
+image: "Les.png"
 tags:
   - "Les"
 wat_doet_het: |
-  De GPT
-  Leeractiviteiten ontwikkelen
+  De prompt Leeractiviteiten ontwikkelen
   ondersteunt docenten en onderwijskundigen in het ontwerpen van didactisch onderbouwde leeractiviteiten—gebaseerd op vooraf vastgestelde doelstellingen. De gebruiker wordt stap voor stap begeleid: eerst worden cursus- of leerdoelen opgevraagd, vervolgens worden drie passende werkvormen aangeboden. Na een keuze genereert de prompt een uitvoerige beschrijving volgens een vastgesteld sjabloon. De werkvorm wordt beschreven voor zowel fysiek als online gebruik, inclusief ontwerp, uitvoering en beoordeling. Ook worden kenmerken gepresenteerd volgens de taxonomie van Bloom (revised) en Miller, interactievormen, groepsformaties, timing, categorieën van leeractiviteiten en toepasselijke applicaties. Tot slot worden aandachtspunten over het verantwoord gebruik van AI meegegeven. Deze aanpak leidt tot direct inzetbare, doelgerichte onderwijsactiviteiten, zorgvuldig ontworpen op maat van de cursuscontext.
   Deze prompt ontwikkelt leeractiviteiten op basis van leerdoelen, geschikt voor zowel klassikale als online omgevingen.
 voorbeeld: |
@@ -24,15 +23,15 @@ voorbeeld: |
   Herkansingsvorm: Casus
   Beoordeling: Individueel, op basis van rubric
   Cursusdoelen: 
-  Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
-  Lesdoelen: Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
-  Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
-  Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
-  Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
+  - Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  Lesdoelen: 
+  - Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
+  - Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
+  - Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
+  - Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
 gespreksopeningen: ""
-bronnen: ""
+bronnen: "http://dgai.allardstrijker.nl"
 ---
-
 
 
 ## Context

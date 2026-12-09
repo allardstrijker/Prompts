@@ -1,7 +1,7 @@
 ---
 title: "Toetsontwikkelaar"
 model: gpt-4o
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwkLNLVfrv5YUcvNAjblEoxTXxcZvW9HVTSMJNJz7jdar2xrVgV0xDKoyr5RZlPFvdrRDok4LWuvwEQSPdnTmFzpUc2LvATiTtCuUFijBVq1LlwGO3xHqeksnB6OTEKiW3I3ZiVbUSB2RoHhU6Ncmq9cV2_sqJGuDSODfQmvVNfTQ9-MtcCjqx8_VjG7g/w200-h200/d91bb2f5-d232-4d88-9436-4cbfe8769681.png"
+image: "images/Toetsing.png"
 tags:
   - "Toetsing"
 wat_doet_het: |
