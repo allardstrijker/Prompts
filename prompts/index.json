@@ -9,6 +9,87 @@
     "summary": "Helpt docenten om een CGI te ontwikkelen op basis van cursusdoelen zoals prestatieindicatoren, toetscriteria. Ook wordt er een beoordelingsformulier gegeven. "
   },
   {
+    "slug": "CursusBOKSA",
+    "title": "Cursus BOKSA & Prestatie-indicatoren",
+    "tags": [
+      "Cursus"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Cursus BOKSA & Prestatie-indicatoren genereren op basis van een landelijk opleidingsprofiel. "
+  },
+  {
+    "slug": "CursusprogrammaOntwikkelen",
+    "title": "Cursusprogramma ontwikkelen",
+    "tags": [
+      "Cursus"
+    ],
+    "image": "images/Cursus.png",
+    "summary": "Structureer de 10 weken: Weken 1 t/m 9 collegeweken/bijeenkomsten, "
+  },
+  {
+    "slug": "DeeltakenOntwikkelen",
+    "title": "Deeltaken per Kerntaak ontwikkelen",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": ""
+  },
+  {
+    "slug": "KadersVisieMissie",
+    "title": "Kaders & Visie",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Strikte scheiding: In Stap 1 worden uitdrukkelijk géén kerntaken geformuleerd; kerntaken volgen pas in Stap 3. Visie conform het 4-luik: (1) Kernwaarden (waarvo"
+  },
+  {
+    "slug": "KerntakenBeroepstaken",
+    "title": "Kerntaken & Beroepstaken ontwikkelen",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Formuleer elke kerntaak als een overkoepelende, betekenisvolle beroepsrol "
+  },
+  {
+    "slug": "LeeractiviteitenOntwikkelen",
+    "title": "Leeractiviteiten ontwikkelen",
+    "tags": [
+      "Les"
+    ],
+    "image": "images/Les.png",
+    "summary": "Specificeer bij de leeractiviteiten: docentrol, actierol van de student en de gekoppelde prestatie-indicator(en). "
+  },
+  {
+    "slug": "NVAOControle",
+    "title": "Stap 11: NVAO Accreditatie & Kwaliteitsborging",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Geef per standaard: een beargumenteerd oordeel ( Goed / Voldoende ), sterke punten (good practices), ontwikkelpunten en de lijst met concrete bewijsstukken. "
+  },
+  {
+    "slug": "Opleidingsprogramma",
+    "title": "Opleidingsprogramma & Toetsprogramma",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Geef per cursus aan: cursuscode, titel, kwartiel/semester, EC-omvang, gekoppelde deeltaken en strategische thema's. "
+  },
+  {
+    "slug": "PrestatiesOntwikkelen",
+    "title": "Prestaties & Toetscriteria ontwikkelen",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Formuleer gedragsmatige, observeerbare criteria die kwaliteit, methodische verantwoording en zelfstandigheid expliciteren. "
+  },
+  {
     "slug": "Rollenspel online-coach-saxi-studentcoach",
     "title": "Rollenspel - Studiecoach sAxI",
     "tags": [
@@ -16,6 +97,24 @@
     ],
     "image": "images/Les.png",
     "summary": "sAxI_Studentcoach is een empathische AI-coach die speciaal ontwikkeld is voor studenten van Saxion Hogeschool. Deze coach richt zich op het verbeteren van het w"
+  },
+  {
+    "slug": "StrategischeThemas",
+    "title": "Strategische Thema's & Visiekaders",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Minimaal 2 (richtlijn 2 tot 5) herkenbare Strategische Thema's (ST 1, ST 2, ...) die het curriculum profileren (zoals Duurzaamheid/ESG, Digitalisering & Verantw"
+  },
+  {
+    "slug": "ToetsplanEnInstructie",
+    "title": "Toetsplan & toetsinstructie ontwikkelen",
+    "tags": [
+      "Cursus"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": ""
   },
   {
     "slug": "Visie en Missie ontwikkelen",
@@ -280,7 +379,7 @@
     "tags": [
       "Cursus"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvhHPT_LQWZFt3LC35NKxt77ZpbQZb5wIv2sZzY8Fx0VRB7yS4372S-M3NvknjqLQxPxSomB_xBZ244Aqt41snHQqDXryXrsy9K1-pLLsxePle3Q2qfHOAeG1lJxF1aP0rUmKxQg_GeFiYx0TeCVNdfUcDwn9C8iV_BjbCL6xa3g76bpXLPta-Bsl_9j4/w200-h200/Kritisch%20omgaan%20met%20AI.png",
+    "image": "images/Cursus.png",
     "summary": "Deze prompt is bedoeld voor onderwijsprofessionals, toetsontwikkelaars en onderwijskundig ontwerpers die betrokken zijn bij het formuleren en beoordelen van lee"
   },
   {
@@ -330,105 +429,6 @@
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFFNUrV1ytmdNLwd3JGpT1hwqTOv69vhyC5KaoOryGzYe_i8JXZ-9K7xwRdmhAqWfHrLKLauOqfuq6N0hhqYMKIgnTML7zDDhrcfTZkieOaumdDvyus2HUHVdFJYjwb2vepBAL-BhDV0YqZEtxCdcwg6qvi_hUV_RH0Dm_bkaaZDeYBqsn5HG85Lg3oWM/w200-h200/Beren.png",
     "summary": "Probeer de beren te vangen "
-  },
-  {
-    "slug": "stap-01-kaders-visie-visie-4-luik-missie-strategie-beroepsopdracht-kadersamenhang",
-    "title": "Stap 01. Kaders & Visie (Visie 4-luik, Missie, Strategie, Beroepsopdracht & Kadersamenhang)",
-    "tags": [
-      "Opleiding"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Strikte scheiding: In Stap 1 worden uitdrukkelijk géén kerntaken geformuleerd; kerntaken volgen pas in Stap 3. Visie conform het 4-luik: (1) Kernwaarden (waarvo"
-  },
-  {
-    "slug": "stap-02-strategische-thema-s-visiekaders-2",
-    "title": "Stap 02. Strategische Thema's & Visiekaders",
-    "tags": [
-      "Opleiding"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Minimaal 2 (richtlijn 2 tot 5) herkenbare Strategische Thema's (ST 1, ST 2, ...) die het curriculum profileren (zoals Duurzaamheid/ESG, Digitalisering & Verantw"
-  },
-  {
-    "slug": "stap-03-kerntaken-beroepstaken",
-    "title": "Stap 03: Kerntaken & Beroepstaken",
-    "tags": [
-      "Opleiding"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Formuleer elke kerntaak als een overkoepelende, betekenisvolle beroepsrol "
-  },
-  {
-    "slug": "stap-04-deeltaken-per-kerntaak",
-    "title": "Stap 04: Deeltaken per Kerntaak",
-    "tags": [
-      "Opleiding"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "stap-05-prestaties-toetscriteria-op-eindniveau",
-    "title": "Stap 05: Prestaties & Toetscriteria op Eindniveau",
-    "tags": [
-      "Opleiding"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Formuleer gedragsmatige, observeerbare criteria die kwaliteit, methodische verantwoording en zelfstandigheid expliciteren. "
-  },
-  {
-    "slug": "stap-06-opleidingsprogramma-toetsprogramma",
-    "title": "Stap 06: Opleidingsprogramma & Toetsprogramma",
-    "tags": [
-      "Opleiding"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Geef per cursus aan: cursuscode, titel, kwartiel/semester, EC-omvang, gekoppelde deeltaken en strategische thema's. "
-  },
-  {
-    "slug": "stap-07-cursus-boksa-prestatie-indicatoren",
-    "title": "Stap 07: Cursus BOKSA & Prestatie-indicatoren",
-    "tags": [
-      "Cursus"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Cursus BOKSA & Prestatie-indicatoren genereren op basis van een landelijk opleidingsprofiel. "
-  },
-  {
-    "slug": "stap-08-toetsdossier-toetsplan-vereniging-hogescholen",
-    "title": "Stap 08: Toetsplan & toetsinstructie",
-    "tags": [
-      "Cursus"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "stap-09-cursusprogramma-10-weekse-leerbogen",
-    "title": "Cursusprogramma ontwikkelen",
-    "tags": [
-      "Cursus"
-    ],
-    "image": "images/Cursus.png",
-    "summary": "Structureer de 10 weken: Weken 1 t/m 9 collegeweken/bijeenkomsten, "
-  },
-  {
-    "slug": "stap-10-les-leeractiviteiten-5-fasen-didactiek",
-    "title": "Leeractiviteiten ontwikkelen",
-    "tags": [
-      "Les"
-    ],
-    "image": "images/Les.png",
-    "summary": "Specificeer bij de leeractiviteiten: docentrol, actierol van de student en de gekoppelde prestatie-indicator(en). "
-  },
-  {
-    "slug": "stap-11-nvao-accreditatie-kwaliteitsborging",
-    "title": "Stap 11: NVAO Accreditatie & Kwaliteitsborging",
-    "tags": [
-      "Opleiding"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Geef per standaard: een beargumenteerd oordeel ( Goed / Voldoende ), sterke punten (good practices), ontwikkelpunten en de lijst met concrete bewijsstukken. "
   },
   {
     "slug": "strategische-thema-s-destilleren-uit-beleids-visiedocumenten",
