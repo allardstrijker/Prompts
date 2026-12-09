@@ -4,7 +4,7 @@ model: gpt-4o
 image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png"
 tags:
   - "Toetsing"
-  - "Onderwijsontwikkeling - Opleiding"
+  - "Opleiding"
 wat_doet_het: |
   Deze prompt ondersteunt onderwijsprofessionals in het HBO stap voor stap bij het opstellen van een volledig Toetsplan. Het proces is zorgvuldig opgebouwd, met duidelijke uitleg in begrijpelijke taal die geschikt is voor zowel docenten als studenten. De tool houdt rekening met de invloed van AI in het onderwijs en stelt daarom alleen toetsvormen voor die betrouwbaar en valide zijn, met name bij summatieve beoordelingen. Bij iedere stap wordt de gebruiker actief betrokken: er wordt om bevestiging gevraagd of om een keuze uit passende alternatieven. Dit zorgt voor een transparant en bewust toetsproces waarin kwaliteitsborging centraal staat. De prompt biedt begeleiding bij het formuleren van leerdoelen, het selecteren van toetsvormen, het maken van een toetsmatrijs tot aan het opstellen van feedback en herkansingsbeleid. Zo ontstaat een volledig Toetsplan dat aansluit bij actuele uitdagingen in het onderwijs.
 voorbeeld: |

@@ -3,7 +3,7 @@ title: "Opdracht ontwikkelen"
 model: gpt-4o
 image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9eiwLvZ2hMzxR0AhmXDi4RBpif351FH4t_CwpC1V4e8O12DJZj1DewcHUeih1c_iMJk6sU6Jjon_RIBPlhMd5hWPZgDcw4AvSoEWsY02foca7C87CE5Kh5yuOsFBOKPci-lAVq8ygHW1zPg_0iyePRIG4CfFlMPIvLQJjBsXs4PdXQWJyxqNpNCq901g/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png"
 tags:
-  - "Onderwijsontwikkeling - Cursus"
+  - "Cursus"
 wat_doet_het: |
   De prompt "Opdracht ontwikkelen" ondersteunt cursusontwikkelaars, docenten en onderwijsontwerpers bij het maken van didactisch verantwoorde opdrachten voor het hoger beroepsonderwijs. Deze prompt is speciaal ontworpen voor deelnemers (studenten) die geen voorkennis hebben van het onderwerp. Door het vermijden van jargon en het helder uitleggen van eventuele afkortingen, zorgt de prompt ervoor dat de opdracht voor iedereen toegankelijk en begrijpelijk is.
   De opdrachtontwikkeling gebeurt in vijf duidelijke stappen: het ontwerpen van een opdracht passend bij leerdoelen en onderwerp, het formuleren van toetscriteria, het opstellen van een antwoordmodel met feedback, het maken van een single point rubric, en tot slot het aanleveren van een beoordelingsformulier. De prompt werkt op basis van het Miller "Can Do"-niveau, waarbij de nadruk ligt op het toepassen van kennis in de praktijk. Elke stap wordt afzonderlijk uitgewerkt en ter beoordeling voorgelegd aan de gebruiker, zodat de kwaliteit en bruikbaarheid gewaarborgd blijven. Dit resulteert in opdrachten die activerend, toetsbaar en bruikbaar zijn in het HBO.

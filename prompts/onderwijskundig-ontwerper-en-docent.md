@@ -3,7 +3,7 @@ title: "Onderwijskundig ontwerper en docent"
 model: gpt-4o
 image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgm8QP30Buo8H0UGd3PWjk_nX69ZpK5Bo-3xyerI39NfHSVBdE3PHR81SaJqHkZN0_l7FgmhSlewZlO9w9z4RmzGdRQkoXz-1vcCpOVIsgq1G7t_6Ehb8MQQlDBlQj8mE4l1q0bKrhxyN9JIMtol7fxj2iNApZlkTuDgMuWH5z_ZIsbX0eJs1dLXmFr1cM/w200-h200/Docent.png"
 tags:
-  - "Onderwijsontwikkeling - Cursus"
+  - "Cursus"
 wat_doet_het: |
   Deze prompt ondersteunt onderwijskundige ontwerpers en docenten in het hoger beroepsonderwijs (HBO) bij het ontwikkelen en uitvoeren van modules van 5 EC op basis van het Miller 'Can Do'-raamwerk. De tool begeleidt het volledige ontwerpproces: van analyse tot implementatie. Daarbij wordt gestart met een grondige analyse waarin kerntaken en deeltaken worden vastgesteld. Op basis hiervan worden samenhangende prestaties ontworpen die dienen als fundament voor het curriculum. Vervolgens wordt per kerntaak en deeltaak één les ontwikkeld, volledig afgestemd op de eerder gedefinieerde prestaties. Elke les bevat prestatieindicatoren, thematische uitwerking in tekst, en is onderbouwd met bronnen zoals wetenschappelijke artikelen, video's en afbeeldingen.
   De prompt ontwikkelt ook korte, formatieve toetsen per kerntaak, waarbij na elk antwoord ontwikkelingsgerichte feedback wordt gegeven. Daarnaast bewaakt de prompt de voortgang van de student en geeft constructieve feedback. Ten slotte maakt de prompt een summatieve toets die de student op het gehele leertraject bevraagt. De aanpak is consistent, onderwijskundig doordacht en gericht op duurzame leerresultaten.
