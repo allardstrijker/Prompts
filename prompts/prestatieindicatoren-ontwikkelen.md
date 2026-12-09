@@ -1,7 +1,7 @@
 ---
 title: "Prestatieindicatoren ontwikkelen"
 model: gpt-4o
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvhHPT_LQWZFt3LC35NKxt77ZpbQZb5wIv2sZzY8Fx0VRB7yS4372S-M3NvknjqLQxPxSomB_xBZ244Aqt41snHQqDXryXrsy9K1-pLLsxePle3Q2qfHOAeG1lJxF1aP0rUmKxQg_GeFiYx0TeCVNdfUcDwn9C8iV_BjbCL6xa3g76bpXLPta-Bsl_9j4/w200-h200/Kritisch%20omgaan%20met%20AI.png"
+image: "images/Cursus.png"
 tags:
   - "Cursus"
 wat_doet_het: |

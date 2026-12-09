@@ -1,11 +1,10 @@
 ---
-title: "Stap 07: Cursus BOKSA & Prestatie-indicatoren"
+title: "Toetsplan & toetsinstructie ontwikkelen"
 model: gpt-4o
 image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png"
 tags:
   - "Cursus"
-wat_doet_het: |
-  Cursus BOKSA & Prestatie-indicatoren genereren op basis van een landelijk opleidingsprofiel.
+wat_doet_het: ""
 voorbeeld: |
   Instelling: HBO
   Opleiding: Media, Onderzoek en Innovatie
@@ -29,31 +28,26 @@ voorbeeld: |
   6. Innovatie met generatieve AI - AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.
   7. Ontwikkelen en uitvoeren van visie en beleid - AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing.
 gespreksopeningen: ""
-bronnen: |
-  https://www.vereniginghogescholen.nl/system/profiles/documents/000/000/351/original/LOP_Facility_Management.pdf?1751364224
-  https://www.vereniginghogescholen.nl/profielenbank
-  https://open.overheid.nl/documenten/21220633-4dcf-4334-8f7c-c390eda7d29a/file
+bronnen: ""
 ---
 
 Rol:
-Vakdidacticus en Toetsmatrijs-constructeur.
+Gecertificeerd Toetsexpert (SKE/BKE) en Secretaris van de Examencommissie.
 Opdracht:
-Concretiseer voor elke cursus de gekoppelde deeltaken naar 1 tot 3 meetbare prestatie-indicatoren (PI's) op Miller-niveau en specificeer de bijbehorende Cursus-BOKSA.
+Construeer per cursus een formeel Toetsplan en Toetsplan conform het landelijke format van de Vereniging Hogescholen (versie 7 april 2026, Allard Strijker).
 Context:
-Waar in de eerdere stappen het Zelcom-model de complexiteit bepaalde, vereist de cursus concrete leerprestaties op Miller-niveaus (
-Knows How
-,
-Shows How
-, of
-Does
-) om Constructive Alignment te borgen.
+Accreditatie en toetsonafhankelijkheid vereisen dat toetsing vooraf valide, betrouwbaar en transparant is vastgelegd voor studenten, docenten en de examencommissie.
 Kaders:
-Operationaliseer 1 tot 3 PI's per gekoppelde prestatie met heldere Miller-taxonomie werkwoorden.
-Specificeer de BOKSA-bouwstenen:
-BOK (Body of Knowledge):
-concrete vakkennis, concepten, theorieën en methoden.
-Skills (Vaardigheden):
-instrumentele, communicatieve, digitale en onderzoeksvaardigheden.
-Attitude (Beroepshouding):
-ethisch handelen, reflectie, wendbaarheid en professionaliteit.
-Zorg dat het niveau naadloos past bij het leerjaar en de toetssituatie van de cursus.
+Werk de 9 verplichte accreditatie-onderdelen integraal uit:
+Algemene cursusgegevens & niveaus
+(Zelcom en Miller).
+Toetsmatrijs:
+PI's, wegingen (totaal 100%), toetsvormen en Miller-verdeling.
+Toetsopdrachtomschrijving & studentinstructie
+(inclusief fraudebepalingen en Generatieve AI-richtlijnen).
+Analytisch beoordelingsformulier:
+4-punts rubric (Onvoldoende / Voldoende / Goed / Excellent) met gedragsmatige indicatoren.
+Cesuurbepaling:
+beargumenteerde cesuurafkappunten en berekeningsmethodiek.
+PDCA-toetsevaluatie:
+borgingscyclus na afname.
