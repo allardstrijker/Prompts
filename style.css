@@ -1,198 +1,305 @@
-* { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-body { margin: 0; background: #f8fafc; color: #1e293b; }
-header { background: #fff; border-bottom: 1px solid #e2e8f0; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; position: sticky; top: 0; z-index: 10; }
-.brand { display: flex; align-items: center; gap: 0.75rem; cursor: pointer; }
-.logo { background: #4f46e5; color: #fff; font-weight: bold; padding: 0.5rem 0.75rem; border-radius: 8px; }
-main { max-width: 1200px; margin: 2rem auto; padding: 0 1.5rem; }
-.hidden { display: none !important; }
-.toolbar { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; margin-bottom: 1.5rem; }
-input[type="text"], input[type="password"], textarea, select { width: 100%; padding: 0.65rem; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.95rem; }
-#zoekbalk { max-width: 350px; background: #fff; }
-.tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-.tag-btn { padding: 0.4rem 0.85rem; border-radius: 99px; border: 1px solid #cbd5e1; background: #fff; cursor: pointer; font-size: 0.85rem; }
-.tag-btn.active { background: #4f46e5; color: #fff; border-color: #4f46e5; }
-.badge { display: inline-block; background: #eef2ff; color: #4338ca; font-size: 0.75rem; font-weight: 600; padding: 0.2rem 0.55rem; border-radius: 6px; margin-right: 0.25rem; margin-bottom: 0.25rem; }
+if (window.pdfjsLib) {
+  pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cloudflare.com';
+}
+let allePrompts = [], gefilterdePrompts = [], actieveTag = 'Alles', huidigeIndex = 0, geextraheerdeBestandstekst = '', gesprekBerichten = [];
 
-/* Compacte gegroepeerde kolommen-weergave */
-.tag-columns { column-count: 3; column-gap: 1.25rem; }
-@media (max-width: 950px) { .tag-columns { column-count: 2; } }
-@media (max-width: 600px) { .tag-columns { column-count: 1; } }
-
-.tag-group {
-  break-inside: avoid;
-  background: #fff;
-  border: 1px solid #e2e8f0;
-  border-radius: 12px;
-  padding: 1rem 1.25rem;
-  margin-bottom: 1.25rem;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
-}
-.tag-group-title {
-  margin: 0 0 0.75rem 0;
-  padding-bottom: 0.5rem;
-  border-bottom: 2px solid #eef2ff;
-  font-size: 1rem;
-  font-weight: 700;
-  color: #4338ca;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.tag-count {
-  background: #eef2ff;
-  color: #4f46e5;
-  font-size: 0.75rem;
-  padding: 0.15rem 0.5rem;
-  border-radius: 99px;
-}
-.compact-list {
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
-}
-.compact-item {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.25rem 0.4rem;
-  border-radius: 6px;
-  transition: background 0.15s;
-}
-.compact-item:hover {
-  background: #f1f5f9;
-}
-.edit-icon-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 1.15em;
-  height: 1.15em;
-  min-width: 1.15em;
-  border-radius: 4px;
-  overflow: hidden;
-  background: #eef2ff;
-  color: #4f46e5;
-  text-decoration: none;
-  font-size: 0.85rem;
-  border: 1px solid transparent;
-}
-.edit-icon-link:hover {
-  border-color: #4f46e5;
-  transform: scale(1.08);
-}
-.edit-icon-link img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-.compact-title {
-  font-size: 0.92rem;
-  font-weight: 500;
-  color: #1e293b;
-  cursor: pointer;
-  line-height: 1.3;
-  flex-grow: 1;
-}
-.compact-title:hover {
-  color: #4f46e5;
-  text-decoration: underline;
+function renderMd(txt) {
+  return window.marked ? marked.parse(txt) : txt.replace(/\n/g, '<br>');
 }
 
-/* Detailpagina & Werkblad */
-main { max-width: 1380px; }
-.detail-header-bar {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  background: #fff;
-  border: 1px solid #e2e8f0;
-  border-radius: 12px;
-  padding: 1rem 1.5rem;
-  margin-bottom: 1.25rem;
-}
-.detail-edit-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 52px;
-  height: 52px;
-  min-width: 52px;
-  border-radius: 10px;
-  overflow: hidden;
-  background: #eef2ff;
-  color: #4f46e5;
-  font-size: 1.4rem;
-  cursor: pointer;
-  border: 2px solid transparent;
-  transition: 0.15s;
-}
-.detail-edit-icon:hover {
-  border-color: #4f46e5;
-  transform: scale(1.05);
-}
-.detail-edit-icon img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.detail-grid {
-  display: grid;
-  grid-template-columns: 1.85fr 1fr;
-  gap: 1.5rem;
-  align-items: start;
-}
-@media (max-width: 950px) { .detail-grid { grid-template-columns: 1fr; } }
-
-.panel { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.5rem; margin-bottom: 1.25rem; }
-.btn { background: #4f46e5; color: #fff; border: none; padding: 0.65rem 1.2rem; border-radius: 8px; font-weight: 600; cursor: pointer; }
-.btn:hover { background: #4338ca; }
-.btn-sec { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; padding: 0.45rem 0.85rem; border-radius: 8px; cursor: pointer; font-size: 0.85rem; }
-.btn-dark { background: #1e293b; color: #fff; border: none; padding: 0.55rem 1rem; border-radius: 8px; cursor: pointer; }
-
-textarea.code {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  background: #f8fafc;
-  line-height: 1.55;
-  font-size: 0.9rem;
-  min-height: 280px;
-  resize: vertical;
-  overflow-y: hidden;
-}
-.voorbeeld-box {
-  background: #f8fafc;
-  padding: 0.85rem;
-  border-radius: 8px;
-  font-size: 0.88rem;
-  line-height: 1.55;
-  white-space: pre-line;
-  border: 1px solid #e2e8f0;
-}
-.modal-bg { position: fixed; inset: 0; background: rgba(15,23,42,0.55); display: flex; align-items: center; justify-content: center; z-index: 50; }
-.modal { background: #fff; padding: 1.5rem; border-radius: 12px; max-width: 420px; width: 90%; }
-.chat-user { background: #eef2ff; padding: 0.85rem; border-radius: 8px; margin-bottom: 0.75rem; margin-left: 2rem; font-size: 0.9rem; }
-.chat-ai { background: #f8fafc; border: 1px solid #e2e8f0; padding: 1rem; border-radius: 8px; margin-bottom: 0.75rem; line-height: 1.6; }
-/* Forceer 65% breedte voor Promptsjabloon en 35% voor rechterkolom */
-.detail-grid {
-  display: grid !important;
-  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr) !important;
-  gap: 1.5rem;
-  align-items: start;
-}
-
-.col-left, .col-right {
-  min-width: 0;
-  width: 100%;
-}
-
-/* Zorg dat lange URL's in de rechterkolom netjes afbreken en de kolom niet oprekken */
-.col-right a, .col-right p, .voorbeeld-box {
-  overflow-wrap: anywhere;
-  word-break: break-word;
-}
-
-@media (max-width: 900px) {
-  .detail-grid {
-    grid-template-columns: 1fr !important;
+window.addEventListener('DOMContentLoaded', async () => {
+  updateApiStatus();
+  try {
+    const res = await fetch('prompts/index.json');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    allePrompts = await res.json();
+    gefilterdePrompts = [...allePrompts].sort((a, b) => a.title.localeCompare(b.title));
+    bouwTagFilters();
+    renderOverzicht(gefilterdePrompts);
+  } catch (e) {
+    document.getElementById('prompts-grid').textContent = 'Kan prompts/index.json nog niet vinden.';
   }
+
+  document.addEventListener('keydown', (e) => {
+    const tag = document.activeElement.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+    if (!document.getElementById('detail-view').classList.contains('hidden')) {
+      if (e.key === 'ArrowLeft' && !e.altKey && !e.metaKey) navigeer(-1);
+      if (e.key === 'ArrowRight' && !e.altKey && !e.metaKey) navigeer(1);
+    }
+  });
+});
+
+function updateApiStatus() {
+  const key = localStorage.getItem('openai_api_key');
+  const badge = document.getElementById('api-status');
+  if (key && key.startsWith('sk-')) {
+    badge.textContent = '✓ API-key actief';
+    badge.style.background = '#d1fae5';
+    badge.style.color = '#065f46';
+  } else {
+    badge.textContent = 'Geen API-key';
+    badge.style.background = '#fef3c7';
+    badge.style.color = '#92400e';
+  }
+}
+
+function openApiModal() {
+  document.getElementById('api-key-veld').value = localStorage.getItem('openai_api_key') || '';
+  document.getElementById('api-modal').classList.remove('hidden');
+}
+
+function sluitApiModal() {
+  document.getElementById('api-modal').classList.add('hidden');
+}
+
+function slaApiKeyOp() {
+  const val = document.getElementById('api-key-veld').value.trim();
+  if (val) localStorage.setItem('openai_api_key', val);
+  else localStorage.removeItem('openai_api_key');
+  updateApiStatus();
+  sluitApiModal();
+}
+
+function bouwTagFilters() {
+  const tagSet = new Set(['Alles']);
+  allePrompts.forEach(p => (p.tags || []).forEach(t => tagSet.add(t)));
+  const container = document.getElementById('tag-filters');
+  container.innerHTML = '';
+  [...tagSet].forEach(tag => {
+    const btn = document.createElement('button');
+    btn.className = 'tag-btn' + (tag === actieveTag ? ' active' : '');
+    btn.textContent = tag;
+    btn.onclick = () => kiesTag(tag);
+    container.appendChild(btn);
+  });
+}
+
+function kiesTag(tag) {
+  actieveTag = tag;
+  bouwTagFilters();
+  filterPrompts();
+}
+
+function filterPrompts() {
+  const zoek = document.getElementById('zoekbalk').value.toLowerCase();
+  gefilterdePrompts = allePrompts
+    .filter(p =>
+      (actieveTag === 'Alles' || (p.tags && p.tags.includes(actieveTag))) &&
+      (p.title.toLowerCase().includes(zoek) || (p.summary && p.summary.toLowerCase().includes(zoek)))
+    )
+    .sort((a, b) => a.title.localeCompare(b.title));
+  renderOverzicht(gefilterdePrompts);
+}
+
+function bewerkOpGitHub(slug) {
+  const delen = ['https://github.com', 'allardstrijker', 'Prompts', 'edit', 'main', 'prompts', slug + '.md'];
+  window.open(delen.join('/'), '_blank', 'noopener');
+}
+
+function renderOverzicht(lijst) {
+  const grid = document.getElementById('prompts-grid');
+  grid.className = 'tag-columns';
+  grid.innerHTML = '';
+  if (!lijst.length) {
+    grid.textContent = 'Geen prompts gevonden.';
+    return;
+  }
+
+  const groepen = {};
+  lijst.forEach(p => {
+    const tags = (p.tags && p.tags.length) ? p.tags : ['Algemeen'];
+    tags.forEach(tag => {
+      if (actieveTag !== 'Alles' && tag !== actieveTag) return;
+      if (!groepen[tag]) groepen[tag] = [];
+      groepen[tag].push(p);
+    });
+  });
+
+  Object.keys(groepen).sort((a, b) => a.localeCompare(b)).forEach(tag => {
+    const items = groepen[tag].sort((a, b) => a.title.localeCompare(b.title));
+    const groupDiv = document.createElement('div');
+    groupDiv.className = 'tag-group';
+
+    const titleH3 = document.createElement('h3');
+    titleH3.className = 'tag-group-title';
+    titleH3.innerHTML = `<span>${tag}</span><span class="tag-count">${items.length}</span>`;
+    groupDiv.appendChild(titleH3);
+
+    const listDiv = document.createElement('div');
+    listDiv.className = 'compact-list';
+
+    items.forEach(p => {
+      const itemDiv = document.createElement('div');
+      itemDiv.className = 'compact-item';
+
+      const iconSpan = document.createElement('span');
+      iconSpan.className = 'edit-icon-link';
+      iconSpan.style.cursor = 'pointer';
+      iconSpan.title = 'Bewerk bronbestand op GitHub';
+      iconSpan.onclick = () => bewerkOpGitHub(p.slug);
+      iconSpan.innerHTML = p.image ? `<img src="${p.image}" alt="Bewerk">` : '✏️';
+
+      const titleText = document.createElement('span');
+      titleText.className = 'compact-title';
+      titleText.textContent = p.title;
+      titleText.onclick = () => openPrompt(p.slug);
+
+      itemDiv.appendChild(iconSpan);
+      itemDiv.appendChild(titleText);
+      listDiv.appendChild(itemDiv);
+    });
+
+    groupDiv.appendChild(listDiv);
+    grid.appendChild(groupDiv);
+  });
+}
+
+function renderZijbalk() {
+  document.getElementById('sidebar-count').textContent = gefilterdePrompts.length;
+  const list = document.getElementById('sidebar-list');
+  list.innerHTML = '';
+  gefilterdePrompts.forEach((p, idx) => {
+    const div = document.createElement('div');
+    div.className = 'sidebar-item' + (idx === huidigeIndex ? ' active' : '');
+    div.textContent = p.title;
+    div.onclick = () => openPrompt(p.slug);
+    list.appendChild(div);
+  });
+  const activeEl = list.querySelector('.active');
+  if (activeEl) activeEl.scrollIntoView({ block: 'nearest' });
+}
+
+function toggleZijbalk() {
+  document.getElementById('sidebar').classList.toggle('hidden');
+}
+
+function navigeer(stap) {
+  const nieuw = huidigeIndex + stap;
+  if (nieuw >= 0 && nieuw < gefilterdePrompts.length) {
+    openPrompt(gefilterdePrompts[nieuw].slug);
+  }
+}
+
+function pasHoogteAan(el) {
+  el.style.height = 'auto';
+  el.style.height = (el.scrollHeight + 8) + 'px';
+}
+
+function bewerkInGithubDev(slug) {
+  const url = 'https://github.dev' + slug + '.md';
+  window.open(url, '_blank', 'noopener');
+}
+async function openPrompt(slug) {
+  huidigeIndex = gefilterdePrompts.findIndex(p => p.slug === slug);
+  if (huidigeIndex === -1) huidigeIndex = 0;
+  const meta = gefilterdePrompts[huidigeIndex] || allePrompts.find(p => p.slug === slug);
+
+  const res = await fetch('prompts/' + slug + '.md');
+  if (!res.ok) {
+    alert('Bestand prompts/' + slug + '.md is nog niet beschikbaar.');
+    return;
+  }
+  const mdTekst = await res.text().then(t => t.replace(/\r\n/g, '\n'));
+  
+  let fm = '';
+  let body = mdTekst;
+  if (mdTekst.startsWith('---\n')) {
+    const eindIndex = mdTekst.indexOf('\n---\n', 4);
+    if (eindIndex !== -1) {
+      fm = mdTekst.slice(4, eindIndex);
+      body = mdTekst.slice(eindIndex + 5).trim();
+    }
+  }
+
+  function leesYamlVeld(naam) {
+    const regex = new RegExp('^' + naam + ':\\s*\\|\\s*\\n((?:  .*\\n?)*)', 'm');
+    const m = fm.match(regex);
+    if (m && m[1]) return m[1].replace(/^  /gm, '').trim();
+    const enkel = fm.match(new RegExp('^' + naam + ':\\s*"?(.*?)"?$', 'm'));
+    return (enkel && enkel[1] && enkel[1] !== '""') ? enkel[1].trim() : '';
+  }
+
+  let uitleg = leesYamlVeld('wat_doet_het') || meta.summary || 'Geen beschrijving.';
+  let sjabloon = body;
+  let bronnen = leesYamlVeld('bronnen');
+  let voorbeeld = leesYamlVeld('voorbeeld');
+  let openingen = leesYamlVeld('gespreksopeningen');
+
+  if (body.includes('## Promptsjabloon')) {
+    const secties = {};
+    body.split(/^## /m).forEach(deel => {
+      if (!deel.trim()) return;
+      const regels = deel.split('\n');
+      secties[regels[0].trim().toLowerCase()] = regels.slice(1).join('\n').trim();
+    });
+    if (secties['wat doet de prompt?']) uitleg = secties['wat doet de prompt?'];
+    if (secties['promptsjabloon']) sjabloon = secties['promptsjabloon'];
+    if (secties['bronnen']) bronnen = secties['bronnen'];
+    if (secties['voorbeeld']) voorbeeld = secties['voorbeeld'];
+    if (secties['gespreksopeningen']) openingen = secties['gespreksopeningen'];
+  }
+
+  document.getElementById('detail-titel').textContent = meta.title;
+  const tagsContainer = document.getElementById('detail-tags');
+  tagsContainer.innerHTML = '';
+  (meta.tags || []).forEach(t => {
+    const badge = document.createElement('span');
+    badge.className = 'badge';
+    badge.textContent = t;
+    tagsContainer.appendChild(badge);
+  });
+
+  document.getElementById('detail-icon-wrap').onclick = () => bewerkInGithubDev(slug);
+  const imgEl = document.getElementById('detail-image');
+  const fallbackEl = document.getElementById('detail-fallback-icon');
+  if (meta.image) {
+    imgEl.src = meta.image;
+    imgEl.classList.remove('hidden');
+    fallbackEl.classList.add('hidden');
+  } else {
+    imgEl.classList.add('hidden');
+    fallbackEl.classList.remove('hidden');
+  }
+
+  document.getElementById('detail-uitleg').innerHTML = renderMd(uitleg);
+  const editorEl = document.getElementById('prompt-editor');
+  editorEl.value = sjabloon;
+
+  toggleSectie('blok-bronnen', 'detail-bronnen', bronnen);
+  toggleSectie('blok-voorbeeld', 'detail-voorbeeld', voorbeeld);
+
+  const opBlok = document.getElementById('blok-openingen');
+  const opContainer = document.getElementById('detail-openingen');
+  opContainer.innerHTML = '';
+  if (openingen) {
+    const regels = openingen.split('\n').map(r => r.replace(/^[-*•–]\s*/, '').replace(/^[“"]|[”"]$/g, '').trim()).filter(Boolean);
+    regels.forEach(r => {
+      const btn = document.createElement('button');
+      btn.className = 'tag-btn';
+      btn.textContent = r;
+      btn.onclick = () => { document.getElementById('extra-input').value = r; };
+      opContainer.appendChild(btn);
+    });
+    opBlok.classList.remove('hidden');
+  } else {
+    opBlok.classList.add('hidden');
+  }
+
+  document.getElementById('btn-vorige').disabled = (huidigeIndex === 0);
+  document.getElementById('btn-volgende').disabled = (huidigeIndex === gefilterdePrompts.length - 1);
+
+  geextraheerdeBestandstekst = '';
+  gesprekBerichten = [];
+  document.getElementById('bestand-input').value = '';
+  document.getElementById('bestand-status').textContent = '';
+  document.getElementById('extra-input').value = '';
+  document.getElementById('resultaat-kaart').classList.add('hidden');
+  document.getElementById('chat-geschiedenis').innerHTML = '';
+
+  document.getElementById('overzicht-view').classList.add('hidden');
+  document.getElementById('detail-view').classList.remove('hidden');
+  renderZijbalk();
+  pasHoogteAan(editorEl);
+  window.scrollTo(0, 0);
 }
