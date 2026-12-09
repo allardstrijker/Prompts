@@ -99,14 +99,15 @@ function filterPrompts() {
 }
 
 function bewerkOpGitHub(slug) {
-  const delen = ['https://github.com', 'allardstrijker', 'Prompts', 'edit', 'main', 'prompts', slug + '.md'];
+  const delen = ['https:/', 'github.com', 'allardstrijker', 'Prompts', 'edit', 'main', 'prompts', slug + '.md'];
   window.open(delen.join('/'), '_blank', 'noopener');
 }
 
 function bewerkInGithubDev(slug) {
-  const url = 'https://github.dev' + slug + '.md';
-  window.open(url, '_blank', 'noopener');
+  const delen = ['https:/', 'github.dev', 'allardstrijker', 'Prompts', 'blob', 'main', 'prompts', slug + '.md'];
+  window.open(delen.join('/'), '_blank', 'noopener');
 }
+
 
 function renderMenu(lijst) {
   const menu = document.getElementById('prompts-menu');
