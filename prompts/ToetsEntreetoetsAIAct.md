@@ -1,7 +1,7 @@
 ---
 title: "Entreetoets AI‑ACT"
 model: gpt-4o
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHP3tJq-kE8BP26cxDXSKXSmPvexYWLO1cC0v8sznqKVdaesq9Ua4QfTtGAjFqc-R1t2TdowU4-uTw8Qq0EfuAtYXJciFw65TTdINVDrYKDQfv3DWDkPdZf-fgvUP1bV82TBoIPAfod9trg5eF3hQCAbtmPj-2i_OE2UD2oAgbcnxY1o89oAKoR-WuYSI/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png"
+image: "images/Toetsing.png"
 tags:
   - "Toetsing"
 wat_doet_het: |

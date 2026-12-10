@@ -1,7 +1,7 @@
 ---
 title: "Opdracht ontwikkelen"
 model: gpt-4o
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9eiwLvZ2hMzxR0AhmXDi4RBpif351FH4t_CwpC1V4e8O12DJZj1DewcHUeih1c_iMJk6sU6Jjon_RIBPlhMd5hWPZgDcw4AvSoEWsY02foca7C87CE5Kh5yuOsFBOKPci-lAVq8ygHW1zPg_0iyePRIG4CfFlMPIvLQJjBsXs4PdXQWJyxqNpNCq901g/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png"
+image: "images/Les.png"
 tags:
   - "Toetsing"
 wat_doet_het: |

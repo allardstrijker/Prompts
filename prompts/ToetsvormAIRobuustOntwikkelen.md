@@ -1,7 +1,7 @@
 ---
 title: "Toetsvormgenerator AI Robuust"
 model: gpt-4o
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiDz-dAx-9F1DasBw_1xnpsLW2ux1FO8Th0-4LfJj1i1EKvk2UKu9zC275ElOqLCjZVXyXjTV-DiIPHdbtZ9xuocaGkPEO7VU2weBO7YJlYARgJcrbyH9sA_4TKK9g00bP8y4nZr6b-dbBFRcJAmtgzw6xVm1Eeot9eWA8qxBSfRyWekiiQmf7zOjwMbA/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_40_22.png"
+image: "images/Toetsing.png"
 tags:
   - "Toetsing"
 wat_doet_het: |

@@ -1,7 +1,7 @@
 ---
 title: "Toets items genereren voor Testvision"
 model: gpt-4o
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCuMQd5D9bQSjWgrAaq_Wy8JbiMHdJdr_23aVDHZCJaew55cGzNtXr6Y47HA7mlyvvlgZiB80iIT9E0bBhWAJVdgMyGU-gmoAH5unLw0N4aYOHYSzMc5hLKzLoP-1BpQGOPwlsipiG8MPLSP3Ugl2z-g_Qg56T0ZDGZk-MHOcpx_skvGklSv7YOdwSPIE/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_38_05.png"
+image: "images/Toetsing.png"
 tags:
   - "Toetsing"
 wat_doet_het: |
@@ -36,45 +36,22 @@ gespreksopeningen: |
   Maak vragen op HBO Bachelor leerjaar 1 en koppel ze aan Miller.
 bronnen: |
   De Europese verordening voor kunstmatige intelligentie is relevant omdat de prompt expliciet vraagt om een verwijzing naar de AI Act. De officiële tekst staat bij EUR Lex en is daarmee de primaire juridische bron voor definities, risicocategorieën en verplichtingen.
-  Het Nederlandse raamwerk voor geletterdheid rond kunstmatige intelligentie is relevant omdat het onderwijsprofessionals helpt om kennis, vaardigheden, houding en ethisch bewustzijn te verbinden aan onderwijspraktijken in mbo, hbo en wo. De publicatie is terug te vinden bij Npuls en in het onderzoeksportaal van de Open Universiteit, met auteurs, uitgever en publicatiestatus. (
-  Npuls
-  )
-  EQF niveau 6 is relevant omdat de prompt werkt voor HBO Bachelor leerjaar 1. De officiële Europese beschrijving noemt bij niveau 6 gevorderde kennis, kritisch begrip van theorieën en principes, gevorderde vaardigheden en verantwoordelijkheid voor besluitvorming in onvoorspelbare studie of werkcontexten. (
-  europass.europa.eu
-  )
-  Miller is relevant omdat de prompt vraagt om toetsvragen op basis van het niveau van bekwaamheid. De oorspronkelijke publicatie van Miller uit 1990 introduceert een ordening voor het beoordelen van kennis, toepassing, demonstratie en handelen. (
-  PubMed
-  )
-  Constructive alignment is relevant omdat toetsvragen moeten aansluiten bij leerdoelen, leeractiviteiten en beoordeling. Radboud University beschrijft dit als het doelgericht verbinden van leerdoelen, leeractiviteiten en toetsing. (
-  Radboud Universiteit
-  )
-  Brame en Gottlieb zijn relevant voor de kwaliteit van meerkeuzevragen. Zij benadrukken onder meer het belang van plausibele afleiders, duidelijke stammen en alternatieven die inhoudelijk vergelijkbaar zijn. (
-  cmua.nl
-  )
+  Het Nederlandse raamwerk voor geletterdheid rond kunstmatige intelligentie is relevant omdat het onderwijsprofessionals helpt om kennis, vaardigheden, houding en ethisch bewustzijn te verbinden aan onderwijspraktijken in mbo, hbo en wo. De publicatie is terug te vinden bij Npuls en in het onderzoeksportaal van de Open Universiteit, met auteurs, uitgever en publicatiestatus. (Npuls)
+  EQF niveau 6 is relevant omdat de prompt werkt voor HBO Bachelor leerjaar 1. De officiële Europese beschrijving noemt bij niveau 6 gevorderde kennis, kritisch begrip van theorieën en principes, gevorderde vaardigheden en verantwoordelijkheid voor besluitvorming in onvoorspelbare studie of werkcontexten. (europass.europa.eu)
+  Miller is relevant omdat de prompt vraagt om toetsvragen op basis van het niveau van bekwaamheid. De oorspronkelijke publicatie van Miller uit 1990 introduceert een ordening voor het beoordelen van kennis, toepassing, demonstratie en handelen. (PubMed)
+  Constructive alignment is relevant omdat toetsvragen moeten aansluiten bij leerdoelen, leeractiviteiten en beoordeling. Radboud University beschrijft dit als het doelgericht verbinden van leerdoelen, leeractiviteiten en toetsing. (Radboud Universiteit)
+  Brame en Gottlieb zijn relevant voor de kwaliteit van meerkeuzevragen. Zij benadrukken onder meer het belang van plausibele afleiders, duidelijke stammen en alternatieven die inhoudelijk vergelijkbaar zijn. (cmua.nl)
+  
   APA bronnen
   Europass. (z.d.).
-  Description of the eight EQF levels
-  . Europese Unie. Geraadpleegd via Europass. (
-  europass.europa.eu
-  )
+  Description of the eight EQF levels. Europese Unie. Geraadpleegd via Europass. (europass.europa.eu)
   Europese Unie. (2024).
-  Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence
-  . EUR Lex.
+  Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence. EUR Lex.
   Miller, G. E. (1990). The assessment of clinical skills, competence and performance.
-  Academic Medicine, 65
-  (9 Suppl), S63 tot S67. (
-  PubMed
-  )
+  Academic Medicine, 65 (9 Suppl), S63 tot S67. (PubMed)
   Radboud University. (z.d.).
-  Using constructive alignment in your education
-  . Geraadpleegd via Radboud University. (
-  Radboud Universiteit
-  )
-  Van den Boom Muilenburg, E., Friso van den Bos, I., Renkema, M., Schildkamp, K., Theelen, H., Wopereis, I., van As, M., Dijk, Q., Goudeau, M. L., Hölzken, A., Saçan, E., Thompson, J., & van Zomeren, P. (2025).
-  AI GO! Een raamwerk voor AI geletterdheid in het onderwijs
-  . Npuls. (
-  Open Universiteit research portal
-  )
+  Using constructive alignment in your education. Geraadpleegd via Radboud University. (Radboud Universiteit)
+   Van den Boom Muilenburg, E., Friso van den Bos, I., Renkema, M., Schildkamp, K., Theelen, H., Wopereis, I., van As, M., Dijk, Q., Goudeau, M. L., Hölzken, A., Saçan, E., Thompson, J., & van Zomeren, P. (2025).  AI GO! Een raamwerk voor AI geletterdheid in het onderwijs. Npuls. (Open Universiteit research portal)
 ---
 
 Geef eerst een uitleg wat deze prompt doet.

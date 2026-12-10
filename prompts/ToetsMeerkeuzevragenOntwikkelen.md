@@ -1,7 +1,7 @@
 ---
 title: "Meerkeuzevragen ontwikkelen"
 model: gpt-4o
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtkI3frOujE2O6-xYIIWHfUHk6wP3pkaq1HyNJecWL5LnhT-9jrT9guO31BMRagXo0Zu2LStyHk_1tlhgf3inG6AHTHdze7pcUjxItmWM_8gqr4d3OtzmBUpC7_Xo89_4yV56fRtvgBHVm4Sk8KQH31puZEfYHfnwKDTE0NKYSUoYPdlwojnPo6nFGDxw/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_38_05.png"
+image: "images/Toetsing.png"
 tags:
   - "Toetsing"
 wat_doet_het: |

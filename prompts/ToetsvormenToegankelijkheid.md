@@ -1,7 +1,7 @@
 ---
 title: "Toetsvormen toegankelijkheid"
 model: gpt-4o
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOuyR9L-PSDuZ1T8cIocM4BUhfjhbUah3fI5fFlREdlRD3oh7GxN2xp175mn9N2EiC22IKDgRfBfqmHs2LlDCwYAqEPTQhtU_wCGPOPYSsiPpHhxl43SFiBNVqRqB6WlAexTCYAYmLOll5fYX4YdWt1uv8-16hSKQHR-sV9SW-RmriBMlNDiTKrm4d9i8/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_37_55.png"
+image: "images/Toetsing.png"
 tags:
   - "Toetsing"
 wat_doet_het: |

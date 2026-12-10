@@ -1,7 +1,7 @@
 ---
 title: "Toetsvormen ontwikkelen"
 model: gpt-4o
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTtYZK3tzrKDQiqDz5A8Z3sfUU63aZAGfcJVQygTsVY5yzj4yt1tjiOwHQZAse9ywT4JPsQ4NnnsGAQDDfOYVhd6Rb_P7p78sqOswMP95uCEl7wzlgbWY-Pv_-9TIhqjD4G_QjygSkhFpcoGojkUEIvPx5oZn00H_PwdtZpjBhQPXAitptkL-kW4VVRzA/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_36_45.png"
+image: "images/Toetsing.png"
 tags:
   - "Toetsing"
 wat_doet_het: |

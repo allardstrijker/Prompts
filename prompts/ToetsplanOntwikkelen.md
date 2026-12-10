@@ -1,7 +1,7 @@
 ---
 title: "Toetsplan ontwikkelen"
 model: gpt-4o
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRK58Koj_R2jNyQZNbYRKfp89s8Qriwf_LThgBh8bH1fNSsq3LMXTIP2F5A3diOvoYAFz5UWp3rP6e_tDJFsll7hgwnszJUZaPLKdVPBCg0Y4tfNl8mlyWJEwNqWh1oHfLHL-juEVYxfdvJkbTCgHWOM9KiObLN4ghYv0bDGE-tBRquwWiP7JZnMZuxwc/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_36_18.png"
+image: "images/Toetsing.png"
 tags:
   - "Toetsing"
   - "Cursus"
