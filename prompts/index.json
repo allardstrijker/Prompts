@@ -1,14 +1,5 @@
 [
   {
-    "slug": "Criterium Gericht Interview CGI Ontwikkelen",
-    "title": "Criterium Gericht Interview ontwikkelen",
-    "tags": [
-      "Toetsing"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXhvV8InG-_IPO03dwz1jzbMy-2lXR16TRwz4cXIYjJyvAeYw6Q_z09d3ZT8B0-BQy2GcQlI9M1tAkp4oXjvD_bSk0B21zTNDxXp-C-UUM-KMGWzOeFMCuYDeaIavl0EhCHxryq4DttrCD5SeSWGQ3enGv6ijkHy_F7Qcl_LpP6e4174gqNP5NVwGmuHU/w200-h200/Docent.png",
-    "summary": "Helpt docenten om een CGI te ontwikkelen op basis van cursusdoelen zoals prestatieindicatoren, toetscriteria. Ook wordt er een beoordelingsformulier gegeven. "
-  },
-  {
     "slug": "Cursus lessenserie-ontwikkelaar",
     "title": "Lessenserie ontwikkelaar",
     "tags": [
@@ -27,6 +18,33 @@
     "summary": "Cursus BOKSA & Prestatie-indicatoren genereren op basis van een landelijk opleidingsprofiel. "
   },
   {
+    "slug": "CursusDoelenOntwikkelen",
+    "title": "Stap 07: Cursus BOKSA & Prestatie-indicatoren",
+    "tags": [
+      "Curriculumontwikkeling"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Cursus BOKSA & Prestatie-indicatoren genereren op basis van een landelijk opleidingsprofiel. "
+  },
+  {
+    "slug": "CursusLessenserieOntwikkelen",
+    "title": "Lessenserie ontwikkelaar",
+    "tags": [
+      "Onderwijs"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhI20hVVxANgldDjEXMgefIZUCWwCAypho7JQD-NCbc6WuaZ7hIlFvWMQELFFEVKYSLv2p5uiE-klAzH_SWX4NaaZNfA1Usjiq3EYWG_rg1_22BDQLTX3fqbVbqe93xqVXOgR6EeiT_RSU6s0gCQ7Y4GleUmsrSbWTlAw6BUgy5K6f7k8ygz9CTxash7h4/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png",
+    "summary": "De GPT \"Lessenserie ontwikkelaar\" is speciaal ontworpen voor onderwijsprofessionals die snel en effectief een complete lessenserie willen ontwerpen. De doelgroe"
+  },
+  {
+    "slug": "CursusOnderwijskundigontwerperDocentOntwikkelen",
+    "title": "Onderwijskundig ontwerper en docent",
+    "tags": [
+      "Onderwijs"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgm8QP30Buo8H0UGd3PWjk_nX69ZpK5Bo-3xyerI39NfHSVBdE3PHR81SaJqHkZN0_l7FgmhSlewZlO9w9z4RmzGdRQkoXz-1vcCpOVIsgq1G7t_6Ehb8MQQlDBlQj8mE4l1q0bKrhxyN9JIMtol7fxj2iNApZlkTuDgMuWH5z_ZIsbX0eJs1dLXmFr1cM/w200-h200/Docent.png",
+    "summary": "Deze prompt ondersteunt onderwijskundige ontwerpers en docenten in het hoger beroepsonderwijs (HBO) bij het ontwikkelen en uitvoeren van modules van 5 EC op bas"
+  },
+  {
     "slug": "CursusOnlineOntwikkelen",
     "title": "Online cursus ontwikkelen",
     "tags": [
@@ -36,6 +54,44 @@
     "summary": "De GPT \"Online cursus ontwikkelaar\" is een krachtige digitale assistent die docenten en onderwijsontwikkelaars helpt bij het samenstellen van complete online cu"
   },
   {
+    "slug": "CursusOnlineOntwikkelenB",
+    "title": "Online cursus ontwikkelaar",
+    "tags": [
+      "Onderwijs",
+      "Toetsing"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh22OULn5ChcD0NCi7HJRrvkJbFQZjLTK7oNzOPIcV8dRyOdhE3HIybiFpnzL1tpQDugz1vE8sQnaJ5NlnMyhwznJhfYXdYearfl-pJLn37ibdYmdMEbaFJPLUSERqrgTe6gn18BwvnFGGQHc2SbWQVbwRVNtv8QIH7xn5OcEeMbsmmBLUZgec_kmOufw8/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_28_52.png",
+    "summary": "Cursus ontwikkelaar ondersteunt docenten en studenten in het hoger beroepsonderwijs bij het creëren van complete lesseries. Deze GPT helpt gebruikers zonder voo"
+  },
+  {
+    "slug": "CursusOntwikkelaar",
+    "title": "Cursus ontwikkelaar",
+    "tags": [
+      "Cursus"
+    ],
+    "image": "images/Cursus.png",
+    "summary": "Deze prompt ontwikkelt een cursus op basis van onderwerpen. "
+  },
+  {
+    "slug": "CursusOntwikkelen",
+    "title": "Cursus ontwikkelaar",
+    "tags": [
+      "Curriculumontwikkeling"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Deze prompt ontwikkelt een cursus op basis van onderwerpen. "
+  },
+  {
+    "slug": "CursusToetsplanOntwikkelen",
+    "title": "Toetsplan ontwikkelaar",
+    "tags": [
+      "Toetsing",
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Deze prompt ondersteunt onderwijsprofessionals in het HBO stap voor stap bij het opstellen van een volledig Toetsplan. Het proces is zorgvuldig opgebouwd, met d"
+  },
+  {
     "slug": "CursusprogrammaOntwikkelen",
     "title": "Cursusprogramma ontwikkelen",
     "tags": [
@@ -43,15 +99,6 @@
     ],
     "image": "images/Cursus.png",
     "summary": "Structureer de 10 weken: Weken 1 t/m 9 collegeweken/bijeenkomsten, "
-  },
-  {
-    "slug": "LeeractiviteitenOntwikkelen",
-    "title": "Leeractiviteiten ontwikkelen",
-    "tags": [
-      "Les"
-    ],
-    "image": "images/Les.png",
-    "summary": "Specificeer bij de leeractiviteiten: docentrol, actierol van de student en de gekoppelde prestatie-indicator(en). "
   },
   {
     "slug": "LesActiviteitenOntwikkelenB",
@@ -71,6 +118,15 @@
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
     "summary": "Oefen met mij een gesprek over "
+  },
+  {
+    "slug": "LesLeeractiviteitenOntwikkelen",
+    "title": "Leeractiviteiten ontwikkelen",
+    "tags": [
+      "Les"
+    ],
+    "image": "images/Les.png",
+    "summary": "Specificeer bij de leeractiviteiten: docentrol, actierol van de student en de gekoppelde prestatie-indicator(en). "
   },
   {
     "slug": "LesOpdrachtOntwikkelen",
@@ -101,6 +157,15 @@
     "summary": "De GPT werkvormen ontwikkelen ondersteunt docenten en onderwijskundigen in het ontwerpen van didactisch onderbouwde leeractiviteiten—gebaseerd op vooraf vastges"
   },
   {
+    "slug": "LesplanOntwikkelen",
+    "title": "Lesplan ontwikkelaar",
+    "tags": [
+      "Les"
+    ],
+    "image": "images/Les.png",
+    "summary": "De \"Lesplan ontwikkelaar\" is bedoeld voor docenten in het middelbaar en hoger onderwijs die op zoek zijn naar een systematische en effectieve manier om blended "
+  },
+  {
     "slug": "OpleidingCurriculumontwikkeling",
     "title": "Curriculumontwikkeling met AI-competenties voor het HBO",
     "tags": [
@@ -126,6 +191,24 @@
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrIgprAcyKty8_1y0VaLRqXYw8dubVrVWknTe56q82YQbkaA7IEuvXy8bBzT_6i0h78J3KItRVQ2DIhS0G6pojEbk4OP-OeICbrVZuFwVe_TXp9B-aMZrcYbnmeHCgpBKivQg45ZGVdfD22NWkZhovj5JntucX12VTlxNWBu6Fpsc2rCxseMbyX0LB6tM/w200-h200/Innovatie%20met%20generatieve%20AI.png",
     "summary": "sAxI_Studentcoach is een empathische AI-coach die speciaal ontwikkeld is voor studenten van Saxion Hogeschool. Deze coach richt zich op het verbeteren van het w"
+  },
+  {
+    "slug": "ToetsCriteriumGerichtInterviewOntwikkelen",
+    "title": "Criterium Gericht Interview ontwikkelen",
+    "tags": [
+      "Toetsing"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXhvV8InG-_IPO03dwz1jzbMy-2lXR16TRwz4cXIYjJyvAeYw6Q_z09d3ZT8B0-BQy2GcQlI9M1tAkp4oXjvD_bSk0B21zTNDxXp-C-UUM-KMGWzOeFMCuYDeaIavl0EhCHxryq4DttrCD5SeSWGQ3enGv6ijkHy_F7Qcl_LpP6e4174gqNP5NVwGmuHU/w200-h200/Docent.png",
+    "summary": "Helpt docenten om een CGI te ontwikkelen op basis van cursusdoelen zoals prestatieindicatoren, toetscriteria. Ook wordt er een beoordelingsformulier gegeven. "
+  },
+  {
+    "slug": "ToetsEntreetoets-ai-act",
+    "title": "Entreetoets AI‑ACT",
+    "tags": [
+      "Toetsing"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHP3tJq-kE8BP26cxDXSKXSmPvexYWLO1cC0v8sznqKVdaesq9Ua4QfTtGAjFqc-R1t2TdowU4-uTw8Qq0EfuAtYXJciFw65TTdINVDrYKDQfv3DWDkPdZf-fgvUP1bV82TBoIPAfod9trg5eF3hQCAbtmPj-2i_OE2UD2oAgbcnxY1o89oAKoR-WuYSI/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png",
+    "summary": "Entreetoets AI‑ACT is ontworpen voor hbo‑studenten die zich willen voorbereiden op de EU AI‑Verordening. De prompt ontwikkelt een meerkeuze‑toets van 25 vragen,"
   },
   {
     "slug": "ToetsMeerkeuzevragenOntwikkelen",
@@ -227,43 +310,6 @@
     "summary": "Deze prompt ondersteunt gebruikers zoals studenten, docenten en onderzoekers bij het nauwkeurig verifiëren van bronnen voor academisch werk. De controleert of o"
   },
   {
-    "slug": "ccursus-ontwikkelaa",
-    "title": "Cursus ontwikkelaar",
-    "tags": [
-      "Curriculumontwikkeling"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Deze prompt ontwikkelt een cursus op basis van onderwerpen. "
-  },
-  {
-    "slug": "clessenserie-ontwikkelaa",
-    "title": "Lessenserie ontwikkelaar",
-    "tags": [
-      "Onderwijs"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhI20hVVxANgldDjEXMgefIZUCWwCAypho7JQD-NCbc6WuaZ7hIlFvWMQELFFEVKYSLv2p5uiE-klAzH_SWX4NaaZNfA1Usjiq3EYWG_rg1_22BDQLTX3fqbVbqe93xqVXOgR6EeiT_RSU6s0gCQ7Y4GleUmsrSbWTlAw6BUgy5K6f7k8ygz9CTxash7h4/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png",
-    "summary": "De GPT \"Lessenserie ontwikkelaar\" is speciaal ontworpen voor onderwijsprofessionals die snel en effectief een complete lessenserie willen ontwerpen. De doelgroe"
-  },
-  {
-    "slug": "conderwijskundig-ontwerper-en-docen",
-    "title": "Onderwijskundig ontwerper en docent",
-    "tags": [
-      "Onderwijs"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgm8QP30Buo8H0UGd3PWjk_nX69ZpK5Bo-3xyerI39NfHSVBdE3PHR81SaJqHkZN0_l7FgmhSlewZlO9w9z4RmzGdRQkoXz-1vcCpOVIsgq1G7t_6Ehb8MQQlDBlQj8mE4l1q0bKrhxyN9JIMtol7fxj2iNApZlkTuDgMuWH5z_ZIsbX0eJs1dLXmFr1cM/w200-h200/Docent.png",
-    "summary": "Deze prompt ondersteunt onderwijskundige ontwerpers en docenten in het hoger beroepsonderwijs (HBO) bij het ontwikkelen en uitvoeren van modules van 5 EC op bas"
-  },
-  {
-    "slug": "conline-cursus-ontwikkelaa",
-    "title": "Online cursus ontwikkelaar",
-    "tags": [
-      "Onderwijs",
-      "Toetsing"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh22OULn5ChcD0NCi7HJRrvkJbFQZjLTK7oNzOPIcV8dRyOdhE3HIybiFpnzL1tpQDugz1vE8sQnaJ5NlnMyhwznJhfYXdYearfl-pJLn37ibdYmdMEbaFJPLUSERqrgTe6gn18BwvnFGGQHc2SbWQVbwRVNtv8QIH7xn5OcEeMbsmmBLUZgec_kmOufw8/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_28_52.png",
-    "summary": "Cursus ontwikkelaar ondersteunt docenten en studenten in het hoger beroepsonderwijs bij het creëren van complete lesseries. Deze GPT helpt gebruikers zonder voo"
-  },
-  {
     "slug": "conline-cursus-ontwikkele",
     "title": "Online cursus ontwikkelen",
     "tags": [
@@ -289,15 +335,6 @@
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvhHPT_LQWZFt3LC35NKxt77ZpbQZb5wIv2sZzY8Fx0VRB7yS4372S-M3NvknjqLQxPxSomB_xBZ244Aqt41snHQqDXryXrsy9K1-pLLsxePle3Q2qfHOAeG1lJxF1aP0rUmKxQg_GeFiYx0TeCVNdfUcDwn9C8iV_BjbCL6xa3g76bpXLPta-Bsl_9j4/w200-h200/Kritisch%20omgaan%20met%20AI.png",
     "summary": "Deze prompt is bedoeld voor onderwijsprofessionals, toetsontwikkelaars en onderwijskundig ontwerpers die betrokken zijn bij het formuleren en beoordelen van lee"
-  },
-  {
-    "slug": "cstap-07-cursus-boksa-prestatie-indicatore",
-    "title": "Stap 07: Cursus BOKSA & Prestatie-indicatoren",
-    "tags": [
-      "Curriculumontwikkeling"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Cursus BOKSA & Prestatie-indicatoren genereren op basis van een landelijk opleidingsprofiel. "
   },
   {
     "slug": "cstap-08-toetsdossier-toetsplan-vereniging-hogeschole",
@@ -327,15 +364,6 @@
     "summary": "De \"Curriculumontwikkelaar HBO\" is ontworpen voor onderwijskundigen en docenten in het hoger beroepsonderwijs die een volledig curriculum willen ontwikkelen van"
   },
   {
-    "slug": "cursus-ontwikkelaar",
-    "title": "Cursus ontwikkelaar",
-    "tags": [
-      "Cursus"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Deze prompt ontwikkelt een cursus op basis van onderwerpen. "
-  },
-  {
     "slug": "een-projectoverleg-voorbereiden",
     "title": "Een projectoverleg voorbereiden",
     "tags": [
@@ -344,15 +372,6 @@
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
     "summary": "Help mij een agenda voor een projectoverleg op te stellen. "
-  },
-  {
-    "slug": "entreetoets-ai-act",
-    "title": "Entreetoets AI‑ACT",
-    "tags": [
-      "Toetsing"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHP3tJq-kE8BP26cxDXSKXSmPvexYWLO1cC0v8sznqKVdaesq9Ua4QfTtGAjFqc-R1t2TdowU4-uTw8Qq0EfuAtYXJciFw65TTdINVDrYKDQfv3DWDkPdZf-fgvUP1bV82TBoIPAfod9trg5eF3hQCAbtmPj-2i_OE2UD2oAgbcnxY1o89oAKoR-WuYSI/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png",
-    "summary": "Entreetoets AI‑ACT is ontworpen voor hbo‑studenten die zich willen voorbereiden op de EU AI‑Verordening. De prompt ontwikkelt een meerkeuze‑toets van 25 vragen,"
   },
   {
     "slug": "feedback-op-een-eigen-concept",
@@ -393,15 +412,6 @@
     "summary": "Deze prompt is ontworpen voor iedereen die snel en efficiënt een blogpagina wil maken op basis van een bestaande tekst. Deze tool is bij uitstek geschikt voor c"
   },
   {
-    "slug": "lbronnen-checker-en-als-apa-weergeven",
-    "title": "Bronnen checker en als APA weergeven",
-    "tags": [
-      "Onderwijs"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTEDX5us1VUrEcsvYjA-of28EuAeTlugfyTe81wCtzj-0_zvDZf5ihFvNPCjYmFe9hp769nx2aK_OG7dG3oo2csYBqswgehwr02IM6pWBWdaJImsJNc8Xl1Zfhpyt5UisnqNhm9SuQq3CWBsZrPgrimRyBmAo6IgafZYKO6HWE6_jlVAI8Ex_N8mpNoiE/w200-h200/1F458C7C-B5B7-423C-B609-A4052D916A39.png",
-    "summary": "Deze GPT ondersteunt gebruikers zoals studenten, docenten en onderzoekers bij het nauwkeurig verifiëren van bronnen voor academisch werk. De controleert of opge"
-  },
-  {
     "slug": "leen-beroepsgesprek-oefenen",
     "title": "Een beroepsgesprek oefenen",
     "tags": [
@@ -410,15 +420,6 @@
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
     "summary": "Oefen met mij een gesprek over "
-  },
-  {
-    "slug": "lesplan-ontwikkelaar",
-    "title": "Lesplan ontwikkelaar",
-    "tags": [
-      "Les"
-    ],
-    "image": "images/Les.png",
-    "summary": "De \"Lesplan ontwikkelaar\" is bedoeld voor docenten in het middelbaar en hoger onderwijs die op zoek zijn naar een systematische en effectieve manier om blended "
   },
   {
     "slug": "lfeedback-op-een-eigen-concept",
@@ -957,16 +958,6 @@
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCuMQd5D9bQSjWgrAaq_Wy8JbiMHdJdr_23aVDHZCJaew55cGzNtXr6Y47HA7mlyvvlgZiB80iIT9E0bBhWAJVdgMyGU-gmoAH5unLw0N4aYOHYSzMc5hLKzLoP-1BpQGOPwlsipiG8MPLSP3Ugl2z-g_Qg56T0ZDGZk-MHOcpx_skvGklSv7YOdwSPIE/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_38_05.png",
     "summary": "Deze prompt helpt docenten in het hoger beroepsonderwijs om gesloten toetsvragen te maken op basis van aangeleverde leerdoelen, inhoud en niveau. De gebruiker l"
-  },
-  {
-    "slug": "toetsdossier-ontwikkelaar",
-    "title": "Toetsplan ontwikkelaar",
-    "tags": [
-      "Toetsing",
-      "Opleiding"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Deze prompt ondersteunt onderwijsprofessionals in het HBO stap voor stap bij het opstellen van een volledig Toetsplan. Het proces is zorgvuldig opgebouwd, met d"
   },
   {
     "slug": "toetsontwikkelaar",
