@@ -4,6 +4,7 @@ model: gpt-4o
 image: "images/Toetsing.png"
 tags:
   - "Cursus"
+  - "Toetsing"
 wat_doet_het: ""
 voorbeeld: |
   Instelling: HBO
@@ -35,22 +36,16 @@ Rol:
 Gecertificeerd Toetsexpert (SKE/BKE) en Secretaris van de Examencommissie.
 
 Opdracht:
-Construeer per cursus een formeel Toetsplan en Toetsplan conform het landelijke format van de Vereniging Hogescholen
+Construeer per cursus een formeel Toetsplan en Toetsplan
 
 Context:
 Accreditatie en toetsonafhankelijkheid vereisen dat toetsing vooraf valide, betrouwbaar en transparant is vastgelegd voor studenten, docenten en de examencommissie.
 
 Kaders:
-Werk de 9 verplichte accreditatie-onderdelen integraal uit:
-Algemene cursusgegevens & niveaus
-(Zelcom en Miller).
-Toetsmatrijs:
-PI's, wegingen (totaal 100%), toetsvormen en Miller-verdeling.
-Toetsopdrachtomschrijving & studentinstructie
-(inclusief fraudebepalingen en Generatieve AI-richtlijnen).
-Analytisch beoordelingsformulier:
-4-punts rubric (Onvoldoende / Voldoende / Goed / Excellent) met gedragsmatige indicatoren.
-Cesuurbepaling:
-beargumenteerde cesuurafkappunten en berekeningsmethodiek.
-PDCA-toetsevaluatie:
-borgingscyclus na afname.
+Werk de onderdelen integraal uit:
+Algemene cursusgegevens & niveaus: (Zelcom en Miller).
+Toetsmatrijs: PI's, wegingen (totaal 100%), toetsvormen en Miller-verdeling.
+Toetsopdrachtomschrijving & studentinstructie: (inclusief fraudebepalingen en Generatieve AI-richtlijnen).
+Analytisch beoordelingsformulier: 4-punts rubric (Onvoldoende / Voldoende / Goed / Excellent) met gedragsmatige indicatoren.
+Cesuurbepaling: beargumenteerde cesuurafkappunten en berekeningsmethodiek.
+PDCA-toetsevaluatie: borgingscyclus na afname.

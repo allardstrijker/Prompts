@@ -44,7 +44,6 @@ Om studievertraging en toetsschok te voorkomen, moet de onderwijsperiode student
 Kaders:
 Structureer de 10 weken: Weken 1 t/m 9 collegeweken/bijeenkomsten, Week 10 afronding, toetsing en evaluatie.
 Harde didactische eis:
-Elke week
-bevat minimaal één expliciet formatief feedbackmoment / feedforward check.
+Elke week bevat minimaal één expliciet formatief feedbackmoment / feedforward check.
 Geef per week weer: weeknummer, thema, contacttijd en werkvorm, zelfstudie-opdracht (in uren), gekoppelde PI en de formatieve meetlat.
 Borg een studielastbalans van 140 SBU per 5 EC.
