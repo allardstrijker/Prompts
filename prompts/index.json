@@ -167,15 +167,6 @@
     "summary": "Geef feedback op de opbouw en onderbouwing van mijn eigen concept "
   },
   {
-    "slug": "LesLeeractiviteiten5FasenDidactiekOntwikkelen",
-    "title": "Leeractiviteiten ontwikkelen",
-    "tags": [
-      "Les"
-    ],
-    "image": "images/Les.png",
-    "summary": "Specificeer bij de leeractiviteiten: docentrol, actierol van de student en de gekoppelde prestatie-indicator(en). "
-  },
-  {
     "slug": "LesLeeractiviteitenOntwikkelen",
     "title": "Leeractiviteiten ontwikkelen",
     "tags": [
@@ -192,15 +183,6 @@
     ],
     "image": "images/Les.png",
     "summary": "De GPT \"Opdracht ontwikkelen\" ondersteunt cursusontwikkelaars, docenten en onderwijsontwerpers bij het maken van didactisch verantwoorde opdrachten voor het hog"
-  },
-  {
-    "slug": "LesOpdrachtOntwikkelenB",
-    "title": "Opdracht ontwikkelen",
-    "tags": [
-      "Les"
-    ],
-    "image": "images/Les.png",
-    "summary": "De prompt \"Opdracht ontwikkelen\" ondersteunt cursusontwikkelaars, docenten en onderwijsontwerpers bij het maken van didactisch verantwoorde opdrachten voor het "
   },
   {
     "slug": "LesProjectoverlegVoorbereiden",
