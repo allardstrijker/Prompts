@@ -115,7 +115,7 @@
       "Les"
     ],
     "image": "images/Les.png",
-    "summary": "De prompt Leeractiviteiten ontwikkelen ondersteunt docenten en onderwijskundigen in het ontwerpen van didactisch onderbouwde leeractiviteiten—gebaseerd op voora"
+    "summary": "Deze prompt ontwikkelt leeractiviteiten op basis van leerdoelen, geschikt voor zowel klassikale als online omgevingen. "
   },
   {
     "slug": "LesBegripUitlegbegrip",
@@ -124,7 +124,7 @@
       "Voorbeeld",
       "Student"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "image": "images/Les.png",
     "summary": "Uitleg over een lastig begrip "
   },
   {
@@ -134,16 +134,16 @@
       "Les",
       "Student"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "image": "images/Les.png",
     "summary": "Oefen met mij een gesprek over "
   },
   {
     "slug": "LesBlogtekstenMaken",
     "title": "Blogteksten schrijven",
     "tags": [
-      "Onderwijs"
+      "Les"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipUFVD7cB2wj-fBDZ3iXLHk2DkFDlVROCuGSUaUtbCIkexhN126V8w1lhcE8FQMGFSxnJFj2KyedFzD6V-sWnDaUybWSUHTVCuv20ikVly-sHMFZo-oDgO4J_PSZxNRjMxT3Ip6Nsg6idB1ATg3Cgnd48aEwovFHUbK8aMOic5Z6uwuqHkyAQWc55P8I8/w200-h200/Les%20ontwikkelaar.png",
+    "image": "images/Les.png",
     "summary": "Deze prompt is ontworpen voor iedereen die snel en efficiënt een blogpagina wil maken op basis van een bestaande tekst. Deze tool is bij uitstek geschikt voor c"
   },
   {
@@ -153,7 +153,7 @@
       "Cursus",
       "Les"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "image": "images/Les.png",
     "summary": "Gebruik deze prompt met het toetsplan als bijlage. Voeg zo nodig ook de zeven Brightspace templates uit het zipbestand toe. "
   },
   {
@@ -163,7 +163,7 @@
       "Voorbeeld",
       "Student"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXhvV8InG-_IPO03dwz1jzbMy-2lXR16TRwz4cXIYjJyvAeYw6Q_z09d3ZT8B0-BQy2GcQlI9M1tAkp4oXjvD_bSk0B21zTNDxXp-C-UUM-KMGWzOeFMCuYDeaIavl0EhCHxryq4DttrCD5SeSWGQ3enGv6ijkHy_F7Qcl_LpP6e4174gqNP5NVwGmuHU/w200-h200/Docent.png",
+    "image": "images/Les.png",
     "summary": "Geef feedback op de opbouw en onderbouwing van mijn eigen concept "
   },
   {
@@ -172,7 +172,7 @@
     "tags": [
       "Les"
     ],
-    "image": "Les.png",
+    "image": "images/Les.png",
     "summary": "Specificeer bij de leeractiviteiten: docentrol, actierol van de student en de gekoppelde prestatie-indicator(en). "
   },
   {
@@ -190,7 +190,7 @@
     "tags": [
       "Toetsing"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9eiwLvZ2hMzxR0AhmXDi4RBpif351FH4t_CwpC1V4e8O12DJZj1DewcHUeih1c_iMJk6sU6Jjon_RIBPlhMd5hWPZgDcw4AvSoEWsY02foca7C87CE5Kh5yuOsFBOKPci-lAVq8ygHW1zPg_0iyePRIG4CfFlMPIvLQJjBsXs4PdXQWJyxqNpNCq901g/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png",
+    "image": "images/Les.png",
     "summary": "De GPT \"Opdracht ontwikkelen\" ondersteunt cursusontwikkelaars, docenten en onderwijsontwerpers bij het maken van didactisch verantwoorde opdrachten voor het hog"
   },
   {
@@ -199,7 +199,7 @@
     "tags": [
       "Les"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9eiwLvZ2hMzxR0AhmXDi4RBpif351FH4t_CwpC1V4e8O12DJZj1DewcHUeih1c_iMJk6sU6Jjon_RIBPlhMd5hWPZgDcw4AvSoEWsY02foca7C87CE5Kh5yuOsFBOKPci-lAVq8ygHW1zPg_0iyePRIG4CfFlMPIvLQJjBsXs4PdXQWJyxqNpNCq901g/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png",
+    "image": "images/Les.png",
     "summary": "De prompt \"Opdracht ontwikkelen\" ondersteunt cursusontwikkelaars, docenten en onderwijsontwerpers bij het maken van didactisch verantwoorde opdrachten voor het "
   },
   {
@@ -209,17 +209,7 @@
       "Voorbeeld",
       "Student"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Help mij een agenda voor een projectoverleg op te stellen. "
-  },
-  {
-    "slug": "LesProjectoverlegVoorbereidenA",
-    "title": "Een projectoverleg voorbereiden",
-    "tags": [
-      "Les",
-      "Student"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "image": "images/Les.png",
     "summary": "Help mij een agenda voor een projectoverleg op te stellen. "
   },
   {
@@ -235,11 +225,11 @@
     "slug": "LesRollenspelFunctionarisPolitieSDG",
     "title": "Rollenspel - Functionaris politie SDG's",
     "tags": [
-      "Onderwijs",
+      "Les",
       "Student"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Deze GPT gaat in gesprek als beleidsfunctionaris duurzaamheid van de politie in Deventer "
+    "summary": "Deze prompt gaat in gesprek als beleidsfunctionaris duurzaamheid van de politie in Deventer "
   },
   {
     "slug": "LesRollenspelOnlineCoachStudentcoach",
@@ -337,7 +327,7 @@
     "tags": [
       "Toetsing"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "image": "images/Toetsing.png",
     "summary": "Deze prompt transformeert de AI tot een adaptieve toetsapplicatie en toetsconstructieassistent voor het hbo (EQF 6). De applicatie neemt een kennistoets van zev"
   },
   {
@@ -346,7 +336,7 @@
     "tags": [
       "Toetsing"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXhvV8InG-_IPO03dwz1jzbMy-2lXR16TRwz4cXIYjJyvAeYw6Q_z09d3ZT8B0-BQy2GcQlI9M1tAkp4oXjvD_bSk0B21zTNDxXp-C-UUM-KMGWzOeFMCuYDeaIavl0EhCHxryq4DttrCD5SeSWGQ3enGv6ijkHy_F7Qcl_LpP6e4174gqNP5NVwGmuHU/w200-h200/Docent.png",
+    "image": "images/Toetsing.png",
     "summary": "Helpt docenten om een CGI te ontwikkelen op basis van cursusdoelen zoals prestatieindicatoren, toetscriteria. Ook wordt er een beoordelingsformulier gegeven. "
   },
   {
@@ -355,8 +345,17 @@
     "tags": [
       "Toetsing"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHP3tJq-kE8BP26cxDXSKXSmPvexYWLO1cC0v8sznqKVdaesq9Ua4QfTtGAjFqc-R1t2TdowU4-uTw8Qq0EfuAtYXJciFw65TTdINVDrYKDQfv3DWDkPdZf-fgvUP1bV82TBoIPAfod9trg5eF3hQCAbtmPj-2i_OE2UD2oAgbcnxY1o89oAKoR-WuYSI/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png",
+    "image": "images/Toetsing.png",
     "summary": "Entreetoets AI‑ACT is ontworpen voor hbo‑studenten die zich willen voorbereiden op de EU AI‑Verordening. De prompt ontwikkelt een meerkeuze‑toets van 25 vragen,"
+  },
+  {
+    "slug": "ToetsItemsTestvisionOntwikkelen",
+    "title": "Toets items genereren voor Testvision",
+    "tags": [
+      "Toetsing"
+    ],
+    "image": "images/Toetsing.png",
+    "summary": "Deze prompt helpt docenten in het hoger beroepsonderwijs om gesloten toetsvragen te maken op basis van aangeleverde leerdoelen, inhoud en niveau. De gebruiker l"
   },
   {
     "slug": "ToetsMeerkeuzevragenOntwikkelen",
@@ -364,8 +363,17 @@
     "tags": [
       "Toetsing"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtkI3frOujE2O6-xYIIWHfUHk6wP3pkaq1HyNJecWL5LnhT-9jrT9guO31BMRagXo0Zu2LStyHk_1tlhgf3inG6AHTHdze7pcUjxItmWM_8gqr4d3OtzmBUpC7_Xo89_4yV56fRtvgBHVm4Sk8KQH31puZEfYHfnwKDTE0NKYSUoYPdlwojnPo6nFGDxw/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_38_05.png",
+    "image": "images/Toetsing.png",
     "summary": "De prompt \"Meerkeuzevragen ontwikkelen\" ondersteunt docenten in het hoger beroepsonderwijs bij het maken van kwalitatieve gesloten toetsvragen. Deze prompt werk"
+  },
+  {
+    "slug": "ToetsNulMetingAIAct",
+    "title": "AI Act - 0 Meting ",
+    "tags": [
+      "Toetsing"
+    ],
+    "image": "images/Toetsing.png",
+    "summary": "Met deze toets krijg je een idee wat de inhoud is van de AI act en waar je je op zou moeten richten "
   },
   {
     "slug": "ToetsOefenen",
@@ -374,7 +382,7 @@
       "Toetsing",
       "Student"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "image": "images/Toetsing.png",
     "summary": "Stel toepassingsvragen over een bepaald onderwerp "
   },
   {
@@ -392,7 +400,7 @@
     "tags": [
       "Cursus"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "image": "images/Toetsing.png",
     "summary": ""
   },
   {
@@ -402,7 +410,7 @@
       "Toetsing",
       "Cursus"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRK58Koj_R2jNyQZNbYRKfp89s8Qriwf_LThgBh8bH1fNSsq3LMXTIP2F5A3diOvoYAFz5UWp3rP6e_tDJFsll7hgwnszJUZaPLKdVPBCg0Y4tfNl8mlyWJEwNqWh1oHfLHL-juEVYxfdvJkbTCgHWOM9KiObLN4ghYv0bDGE-tBRquwWiP7JZnMZuxwc/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_36_18.png",
+    "image": "images/Toetsing.png",
     "summary": "De prompt \"Toetsplan ontwikkelen\" is ontwikkeld om docenten en toetsontwikkelaars in het hoger onderwijs stap voor stap te begeleiden bij het opstellen van een "
   },
   {
@@ -411,7 +419,7 @@
     "tags": [
       "Toetsing"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiDz-dAx-9F1DasBw_1xnpsLW2ux1FO8Th0-4LfJj1i1EKvk2UKu9zC275ElOqLCjZVXyXjTV-DiIPHdbtZ9xuocaGkPEO7VU2weBO7YJlYARgJcrbyH9sA_4TKK9g00bP8y4nZr6b-dbBFRcJAmtgzw6xVm1Eeot9eWA8qxBSfRyWekiiQmf7zOjwMbA/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_40_22.png",
+    "image": "images/Toetsing.png",
     "summary": "Ontwikkel alternatieve toetsvormen niet vatbaar voor generatieve AI "
   },
   {
@@ -420,7 +428,7 @@
     "tags": [
       "Toetsing"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTtYZK3tzrKDQiqDz5A8Z3sfUU63aZAGfcJVQygTsVY5yzj4yt1tjiOwHQZAse9ywT4JPsQ4NnnsGAQDDfOYVhd6Rb_P7p78sqOswMP95uCEl7wzlgbWY-Pv_-9TIhqjD4G_QjygSkhFpcoGojkUEIvPx5oZn00H_PwdtZpjBhQPXAitptkL-kW4VVRzA/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_36_45.png",
+    "image": "images/Toetsing.png",
     "summary": "De prompt met de naam Toetsvormen is speciaal ontwikkeld om docenten en onderwijsprofessionals in het hoger beroepsonderwijs te ondersteunen bij het kiezen en t"
   },
   {
@@ -429,7 +437,7 @@
     "tags": [
       "Toetsing"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOuyR9L-PSDuZ1T8cIocM4BUhfjhbUah3fI5fFlREdlRD3oh7GxN2xp175mn9N2EiC22IKDgRfBfqmHs2LlDCwYAqEPTQhtU_wCGPOPYSsiPpHhxl43SFiBNVqRqB6WlAexTCYAYmLOll5fYX4YdWt1uv8-16hSKQHR-sV9SW-RmriBMlNDiTKrm4d9i8/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_37_55.png",
+    "image": "images/Toetsing.png",
     "summary": "De prompt \"Toetsvormen toegankelijkheid\" is ontworpen voor onderwijskundig adviseurs, toetsontwikkelaars en docenten die hun toetsen willen verbeteren op het ge"
   }
 ]
