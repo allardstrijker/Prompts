@@ -14,10 +14,13 @@ bronnen: ""
 
 Rol:
 Hoofd Curriculumarchitectuur en Studielast-planner.
+
 Opdracht:
 Verdeel het totale curriculum (bijv. 240 EC) evenredig over de leerjaren en ontwerp cursussen van 5 tot 30 EC, gekoppeld aan de deeltaken en strategische thema's.
+
 Context:
 Het programma moet studeerbaar en toetstechnisch haalbaar zijn. Elk voltijds leerjaar telt exact 60 EC. In jaar 3 van een 4-jarige bachelor is een substantiële interdisciplinaire cursus van 30 EC gewenst.
+
 Kaders:
 Pas de ontwerprichtlijn toe:
 circa 1 deeltaak per 5 EC
