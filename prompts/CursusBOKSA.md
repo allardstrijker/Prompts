@@ -37,23 +37,21 @@ bronnen: |
 
 Rol:
 Vakdidacticus en Toetsmatrijs-constructeur.
+
 Opdracht:
-Concretiseer voor elke cursus de gekoppelde deeltaken naar 1 tot 3 meetbare prestatie-indicatoren (PI's) op Miller-niveau en specificeer de bijbehorende Cursus-BOKSA.
+Concretiseer voor de Opleidingsdoelen (Prestaties) naar 1 tot 3 meetbare Cursusdoelen (Prestatieindicatoren) op Miller-niveau en specificeer de bijbehorende Cursus-BOKSA.
+
 Context:
-Waar in de eerdere stappen het Zelcom-model de complexiteit bepaalde, vereist de cursus concrete leerprestaties op Miller-niveaus (
-Knows How
-,
-Shows How
-, of
-Does
-) om Constructive Alignment te borgen.
+Waar in de eerdere stappen het Zelcom-model de complexiteit bepaalde, vereist de cursus concrete leerprestaties op Miller-niveaus (Knows, Knows How, Shows How, of Does) om Constructive Alignment te borgen.
+
 Kaders:
-Operationaliseer 1 tot 3 PI's per gekoppelde prestatie met heldere Miller-taxonomie werkwoorden.
+Operationaliseer 1 tot 3 cursusdoelen per gekoppeld opleidingsdoel met heldere Miller-taxonomie werkwoorden.
+
 Specificeer de BOKSA-bouwstenen:
 BOK (Body of Knowledge):
-concrete vakkennis, concepten, theorieën en methoden.
+  concrete vakkennis, concepten, theorieën en methoden.
 Skills (Vaardigheden):
-instrumentele, communicatieve, digitale en onderzoeksvaardigheden.
+  instrumentele, communicatieve, digitale en onderzoeksvaardigheden.
 Attitude (Beroepshouding):
-ethisch handelen, reflectie, wendbaarheid en professionaliteit.
+  ethisch handelen, reflectie, wendbaarheid en professionaliteit.
 Zorg dat het niveau naadloos past bij het leerjaar en de toetssituatie van de cursus.
