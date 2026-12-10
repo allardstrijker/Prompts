@@ -19,7 +19,7 @@
   },
   {
     "slug": "CursusDoelenOntwikkelen",
-    "title": "Stap 07: Cursus BOKSA & Prestatie-indicatoren",
+    "title": "Cursus BOKSA & Prestatie-indicatoren",
     "tags": [
       "Curriculumontwikkeling"
     ],
@@ -150,7 +150,8 @@
     "slug": "LesBrightspacePaginas",
     "title": "Brightspace paginas genereren op basis van een toetsplan",
     "tags": [
-      "Cursus"
+      "Cursus",
+      "Les"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
     "summary": "Gebruik deze prompt met het toetsplan als bijlage. Voeg zo nodig ook de zeven Brightspace templates uit het zipbestand toe. "
@@ -256,7 +257,7 @@
       "Onderwijs"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWmd3tiW2Pqx5r6Tqja0JV_nw2AuitW_lbDAAnPIj4ywxIs5uvEpSQJ88i38o8HVMpsW0tnlVmGKkcpJlAIzgEegTFXuUE_TZR0gLWmkXEKiPn1IVOUVq63Vvlw4EOzBgWYuSR-NRLihr-cNXVay5-CVGUWFofeaOqqVawpfPD5oKJFDPEyf0IlUz3JnQ/w200-h200/Documenten%20en%20Innovatie%20Idee%C3%ABn.png",
-    "summary": "De GPT werkvormen ontwikkelen ondersteunt docenten en onderwijskundigen in het ontwerpen van didactisch onderbouwde leeractiviteiten—gebaseerd op vooraf vastges"
+    "summary": "De prompt werkvormen ontwikkelen ondersteunt docenten en onderwijskundigen in het ontwerpen van didactisch onderbouwde leeractiviteiten—gebaseerd op vooraf vast"
   },
   {
     "slug": "LesWerkvormenOntwikkelenB",
