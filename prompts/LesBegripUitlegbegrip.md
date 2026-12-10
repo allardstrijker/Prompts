@@ -7,7 +7,7 @@ tags:
   - "Student"
 wat_doet_het: |
   Uitleg over een lastig begrip
-voorbeeld: ""
+voorbeeld: "Living systems thinking in het kader van HBS tourism management"
 gespreksopeningen: ""
 bronnen: ""
 ---

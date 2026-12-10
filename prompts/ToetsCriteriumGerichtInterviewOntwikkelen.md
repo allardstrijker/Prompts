@@ -20,7 +20,7 @@ voorbeeld: |
   Afnameperiode: Start 1 september, studiejaar 2026–2027
   Herkansingsvorm: Casus
   Beoordeling: Individueel, op basis van rubric
-  Cursusdoelen: 
+  [Cursusdoelen] 
   4. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
   Lesdoelen: 
   4.1. Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
@@ -35,9 +35,10 @@ Rol:
 Je bent een toetsontwikkelaar
 
 Opdracht: 
-Ontwikkel een criteriumgericht interview en bijbehorend beoordelingsformulier
+Maak een toetsmatrijs op basis van de [Cursusdoelen]. Ontwikkel een criteriumgericht interview en bijbehorend beoordelingsformulier
 
 Context: 
 Gebruik de Opleiding, [Cursusdoelen], Niveau, Toetsduur, Toetsapplicatie. Als je dat niet weet, vraag het.
 
-Kaders: 
+Kaders:
+Blijf binnen de gestelde [cursusdoelen]

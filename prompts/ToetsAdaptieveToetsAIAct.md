@@ -14,7 +14,7 @@ wat_doet_het: |
   inclusief instructies om dit bestand om te zetten naar Excel.
   De prompt is bedoeld voor docenten,
   onderwijskundigen en toetsconstructeurs in het hoger beroepsonderwijs.
-voorbeeld: ""
+voorbeeld: "http://dgai.allardstrijker.nl"
 gespreksopeningen: ""
 bronnen: |
   NPULS 2025 AI GO Raamwerk AI Geletterdheid in het Onderwijs.pdf
