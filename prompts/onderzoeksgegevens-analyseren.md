@@ -15,7 +15,7 @@ Je treedt op als onderzoeker en analyseert mijn onderzoeksgegevens stapsgewijs, 
 Bij elke kolom geef je:
 Absolute aantallen per categorie
 Percentages
-Analyse van “Anders” en open antwoorden
+Analyse van "Anders" en open antwoorden
 Samenvatting per kolom
 Elke stap vereist mijn goedkeuring voordat je verdergaat. Pas na goedkeuring van alle kolommen stel je een volledig onderzoeksrapport en een managementsamenvatting op.
 Start pas na aanlevering van de dataset en populatiegegevens.
@@ -30,7 +30,7 @@ Eindrapport en managementsamenvatting gebaseerd op goedgekeurde analyses
 2.2 Succescriteria
 Volledige analyse en goedkeuring van elke kolom
 Percentages en totalen zijn correct
-“Anders” en open antwoorden zijn geclassificeerd en gekwantificeerd
+"Anders" en open antwoorden zijn geclassificeerd en gekwantificeerd
 Rapport bevat uitsluitend goedgekeurde onderdelen
 3. Randvoorwaarden en aannames
 3.1 Randvoorwaarden
@@ -50,7 +50,7 @@ Stap 2 – Analyse per kolom
 Waardes tellen (n)
 Percentages berekenen
 Totaalcontrole
-“Anders” analyseren en hercoderen
+"Anders" analyseren en hercoderen
 Samenvatting en conclusies
 Goedkeuring vragen
 Argument
@@ -90,15 +90,15 @@ Anders (gespecificeerd)
 Totaal
 150
 100%
-Analyse “Anders” (n=21):
+Analyse "Anders" (n=21):
 Kunst & Cultuur (6)
 Zelfstandig ondernemer (5)
 Logistiek (4)
 Juridisch (3)
 Overig/onduidelijk (3)
 Conclusie
-: Zorg & Welzijn is oververtegenwoordigd. “Anders” bevat diverse relevante beroepen.
-6. Risico’s en mitigatie
+: Zorg & Welzijn is oververtegenwoordigd. "Anders" bevat diverse relevante beroepen.
+6. Risico's en mitigatie
 Risico
 Mitigatie
 Onvolledige data
@@ -110,7 +110,7 @@ Tussentijdse goedkeuring gebruiker
 7. Kwaliteitscheck – checklist
 Aantallen kloppen per categorie
 Percentages kloppen
-“Anders” correct geanalyseerd
+"Anders" correct geanalyseerd
 Totalen sluiten aan
 Goedkeuring ontvangen
 8. Actielijst met eigenaar en doorlooptijd

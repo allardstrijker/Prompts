@@ -1,980 +1,535 @@
 [
   {
-    "slug": "CursusBOKSA",
-    "title": "Cursus BOKSA & Prestatie-indicatoren",
+    "slug": "Criterium Gericht Interview CGI Ontwikkelen",
+    "title": "Criterium Gericht Interview ontwikkelen",
     "tags": [
-      "indicatoren",
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Cursus",
-      "indicatoren genereren op basis van een landelijk opleidingsprofiel.",
-      "Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.",
-      "Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.",
-      "AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.",
-      "Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.",
-      "AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.",
-      "AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.",
-      "AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing."
+      "Toetsing"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXhvV8InG-_IPO03dwz1jzbMy-2lXR16TRwz4cXIYjJyvAeYw6Q_z09d3ZT8B0-BQy2GcQlI9M1tAkp4oXjvD_bSk0B21zTNDxXp-C-UUM-KMGWzOeFMCuYDeaIavl0EhCHxryq4DttrCD5SeSWGQ3enGv6ijkHy_F7Qcl_LpP6e4174gqNP5NVwGmuHU/w200-h200/Docent.png",
+    "summary": "Helpt docenten om een CGI te ontwikkelen op basis van cursusdoelen zoals prestatieindicatoren, toetscriteria. Ook wordt er een beoordelingsformulier gegeven. "
+  },
+  {
+    "slug": "Rollenspel online-coach-saxi-studentcoach",
+    "title": "Rollenspel - Studiecoach sAxI",
+    "tags": [
+      "Les"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrIgprAcyKty8_1y0VaLRqXYw8dubVrVWknTe56q82YQbkaA7IEuvXy8bBzT_6i0h78J3KItRVQ2DIhS0G6pojEbk4OP-OeICbrVZuFwVe_TXp9B-aMZrcYbnmeHCgpBKivQg45ZGVdfD22NWkZhovj5JntucX12VTlxNWBu6Fpsc2rCxseMbyX0LB6tM/w200-h200/Innovatie%20met%20generatieve%20AI.png",
+    "summary": "sAxI_Studentcoach is een empathische AI-coach die speciaal ontwikkeld is voor studenten van Saxion Hogeschool. Deze coach richt zich op het verbeteren van het w"
+  },
+  {
+    "slug": "adaptieve-toets-ai-act",
+    "title": "Adaptieve toets AI ACT",
+    "tags": [
+      "Toetsing"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
+    "summary": "Deze prompt transformeert de AI tot een adaptieve toetsapplicatie en toetsconstructieassistent voor het hbo (EQF 6). De applicatie neemt een kennistoets van zev"
   },
   {
-    "slug": "CursusprogrammaOntwikkelen",
-    "title": "Cursusprogramma ontwikkelen",
+    "slug": "ai-act - 0 Meting",
+    "title": "AI Act - 0 Meting ",
     "tags": [
-      "4o",
-      "Cursus",
-      "Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.",
-      "Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.",
-      "AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.",
-      "Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.",
-      "AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.",
-      "AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.",
-      "AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing."
-    ],
-    "image": "images/Cursus.png",
-    "summary": ""
-  },
-  {
-    "slug": "LeeractiviteitenOntwikkelen",
-    "title": "Leeractiviteiten ontwikkelen",
-    "tags": [
-      "4o",
-      "Les",
-      "indicator(en).",
-      "Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.",
-      "Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.",
-      "Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.",
-      "Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.",
-      "Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren."
-    ],
-    "image": "images/Les.png",
-    "summary": ""
-  },
-  {
-    "slug": "ToetsplanEnInstructie",
-    "title": "Toetsplan & toetsinstructie ontwikkelen",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Cursus",
-      "Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.",
-      "Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.",
-      "AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.",
-      "Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.",
-      "AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.",
-      "AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.",
-      "AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing."
+      "Toetsing"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
+    "summary": "Met deze toets krijg je een idee wat de inhoud is van de AI act en waar je je op zou moeten richten "
+  },
+  {
+    "slug": "ai-resistente-toetsvormen-ontwerper",
+    "title": "AI-resistente Toetsvormen Ontwerper",
+    "tags": [
+      "Toetsing"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6sR48hgfU4slu1HC2MUhRq6UASmpYQy_DrrAsUZEjCOSLSpdYvzXupyA8DfyD_0tRnIa6VgdPQ-UVqRd9OyYUoemI8nv7xSpBLFaGqZA-toYxegbhe87486qELf_-udGfDP5fB7H7LKRrxqRbeTqWUlTGyXrip53tLc63lcMdyaXOcdIWiKs433Z2tjU/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_36_34.png",
+    "summary": "Deze prompt helpt docenten en onderwijskundigen binnen het hoger beroepsonderwijs bij het ontwikkelen van toetsvormen die niet vatbaar zijn voor AI-gebruik. De "
+  },
+  {
+    "slug": "ai-toetsvorm-check",
+    "title": "AI Toetsvorm Check",
+    "tags": [
+      "Toetsing"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiP8EmlRu3pdli9x-GsFnF65JwQNyUvtiKDiYxvf9AlE322cH0UKj8Rpx9y3_2n3NEm0NuD3c4Z5hht7Oq79LSvBWauZXAYIpKkDFfEN9f9-wGkXsoiPGZ78xceQs5rpOtjREHj3XLQEwsYaMtPJ47iFyZa3QV_K8cUEHA_fSIFDUzy0Z6nuznMKpHsogg/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_40_22.png",
+    "summary": "In een tijd waarin ChatGPT en andere AI-tools steeds vaker worden ingezet in het onderwijs, groeit de behoefte aan toetsen die écht meten wat studenten zelf kun"
   },
   {
     "slug": "algemene-vaardigheden-hbo-beschrijven",
     "title": "Algemene vaardigheden HBO beschrijven",
     "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Onderwijs"
+      "Instelling"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
+    "summary": "Een vaardigheid beschrijven "
   },
   {
     "slug": "basiskwalificatie-onderwijs-ontwerpen-boo",
     "title": "Basiskwalificatie Onderwijs Ontwerpen (BOO)",
     "tags": [
-      "4o",
-      "6nHQK0eT4PvELWvN_Ge_L7PaDD6lNOKgO_ntwItspY1LBYQBZk-_pB8ntz4WlPufDFk0GckUFNMxxE4KwvqSJmxxEgZZ1-yesiNOdqy3Rk8ZUo/w200-h200/Onderwijs%20en%20kennis%20in%20pictogrammen.png",
-      "Curriculumontwikkeling"
+      "Instelling"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinql5ivDaMijvraBQIpl26rcTnR_xKYUN1qykHs2D7O11tBl8Z38cOIwf38HYP_1JSdd9PBtkU6Kc2-6nHQK0eT4PvELWvN_Ge_L7PaDD6lNOKgO_ntwItspY1LBYQBZk-_pB8ntz4WlPufDFk0GckUFNMxxE4KwvqSJmxxEgZZ1-yesiNOdqy3Rk8ZUo/w200-h200/Onderwijs%20en%20kennis%20in%20pictogrammen.png",
-    "summary": ""
+    "summary": "Deze prompt ondersteunt docenten die gestructureerd onderwijs willen ontwikkelen dat volledig aansluit bij de visie, het beleid en het curriculum van hun opleid"
+  },
+  {
+    "slug": "blogteksten-schrijven",
+    "title": "Blogteksten schrijven",
+    "tags": [
+      "Voorbeeld"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipUFVD7cB2wj-fBDZ3iXLHk2DkFDlVROCuGSUaUtbCIkexhN126V8w1lhcE8FQMGFSxnJFj2KyedFzD6V-sWnDaUybWSUHTVCuv20ikVly-sHMFZo-oDgO4J_PSZxNRjMxT3Ip6Nsg6idB1ATg3Cgnd48aEwovFHUbK8aMOic5Z6uwuqHkyAQWc55P8I8/w200-h200/Les%20ontwikkelaar.png",
+    "summary": "Deze prompt is ontworpen voor iedereen die snel en efficiënt een blogpagina wil maken op basis van een bestaande tekst. Deze tool is bij uitstek geschikt voor c"
   },
   {
     "slug": "brightspace-paginas-genereren-op-basis-van-een-toetsplan",
     "title": "Brightspace paginas genereren op basis van een toetsplan",
     "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Onderwijs"
+      "Cursus"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
+    "summary": "Gebruik deze prompt met het toetsplan als bijlage. Voeg zo nodig ook de zeven Brightspace templates uit het zipbestand toe. "
   },
   {
-    "slug": "ccursus-ontwikkelaa",
-    "title": "Cursus ontwikkelaar",
+    "slug": "bronnen-checker-en-als-apa-weergeven",
+    "title": "Bronnen checker en als APA weergeven",
     "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Curriculumontwikkeling",
-      "Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.",
-      "Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.",
-      "AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.",
-      "Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.",
-      "AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.",
-      "AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.",
-      "AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing."
+      "Onderzoek"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "clessenserie-ontwikkelaa",
-    "title": "Lessenserie ontwikkelaar",
-    "tags": [
-      "4o",
-      "NCbc6WuaZ7hIlFvWMQELFFEVKYSLv2p5uiE-klAzH_SWX4NaaZNfA1Usjiq3EYWG_rg1_22BDQLTX3fqbVbqe93xqVXOgR6EeiT_RSU6s0gCQ7Y4GleUmsrSbWTlAw6BUgy5K6f7k8ygz9CTxash7h4/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png",
-      "Onderwijs"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhI20hVVxANgldDjEXMgefIZUCWwCAypho7JQD-NCbc6WuaZ7hIlFvWMQELFFEVKYSLv2p5uiE-klAzH_SWX4NaaZNfA1Usjiq3EYWG_rg1_22BDQLTX3fqbVbqe93xqVXOgR6EeiT_RSU6s0gCQ7Y4GleUmsrSbWTlAw6BUgy5K6f7k8ygz9CTxash7h4/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png",
-    "summary": ""
-  },
-  {
-    "slug": "conderwijskundig-ontwerper-en-docen",
-    "title": "Onderwijskundig ontwerper en docent",
-    "tags": [
-      "4o",
-      "3xyerI39NfHSVBdE3PHR81SaJqHkZN0_l7FgmhSlewZlO9w9z4RmzGdRQkoXz-1vcCpOVIsgq1G7t_6Ehb8MQQlDBlQj8mE4l1q0bKrhxyN9JIMtol7fxj2iNApZlkTuDgMuWH5z_ZIsbX0eJs1dLXmFr1cM/w200-h200/Docent.png",
-      "Onderwijs",
-      "raamwerk. De tool begeleidt het volledige ontwerpproces: van analyse tot implementatie. Daarbij wordt gestart met een grondige analyse waarin kerntaken en deeltaken worden vastgesteld. Op basis hiervan worden samenhangende prestaties ontworpen die dienen als fundament voor het curriculum. Vervolgens wordt per kerntaak en deeltaak één les ontwikkeld, volledig afgestemd op de eerder gedefinieerde prestaties. Elke les bevat prestatieindicatoren, thematische uitwerking in tekst, en is onderbouwd met bronnen zoals wetenschappelijke artikelen, video's en afbeeldingen.",
-      "uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.",
-      "toepassingen",
-      "toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.",
-      "uitvoer kritisch bevragen en verifiëren.",
-      "systemen en verantwoord daarmee omgaan."
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgm8QP30Buo8H0UGd3PWjk_nX69ZpK5Bo-3xyerI39NfHSVBdE3PHR81SaJqHkZN0_l7FgmhSlewZlO9w9z4RmzGdRQkoXz-1vcCpOVIsgq1G7t_6Ehb8MQQlDBlQj8mE4l1q0bKrhxyN9JIMtol7fxj2iNApZlkTuDgMuWH5z_ZIsbX0eJs1dLXmFr1cM/w200-h200/Docent.png",
-    "summary": ""
-  },
-  {
-    "slug": "conline-cursus-ontwikkelaa",
-    "title": "Online cursus ontwikkelaar",
-    "tags": [
-      "4o",
-      "pJLn37ibdYmdMEbaFJPLUSERqrgTe6gn18BwvnFGGQHc2SbWQVbwRVNtv8QIH7xn5OcEeMbsmmBLUZgec_kmOufw8/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_28_52.png",
-      "Onderwijs",
-      "Toetsing"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh22OULn5ChcD0NCi7HJRrvkJbFQZjLTK7oNzOPIcV8dRyOdhE3HIybiFpnzL1tpQDugz1vE8sQnaJ5NlnMyhwznJhfYXdYearfl-pJLn37ibdYmdMEbaFJPLUSERqrgTe6gn18BwvnFGGQHc2SbWQVbwRVNtv8QIH7xn5OcEeMbsmmBLUZgec_kmOufw8/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_28_52.png",
-    "summary": ""
-  },
-  {
-    "slug": "conline-cursus-ontwikkele",
-    "title": "Online cursus ontwikkelen",
-    "tags": [
-      "4o",
-      "9q-7QilJSMhos_wdGiNYMhGBMXW-Bmoheat6RtpY0RR3XKlEh0y5JD2hUmHuFnis2vKo-V7Tq01SM-iKmd0feATu037zrNRwUodkT5_kKa0mEPUpkjWYTHha_Kui6AIAZZlbdTyF0ZO0VGavQOk/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_37_31.png",
-      "Onderwijs"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjd1hE15t80bkGMATlAEc53PbFMfnDHYmujgam8leN-9q-7QilJSMhos_wdGiNYMhGBMXW-Bmoheat6RtpY0RR3XKlEh0y5JD2hUmHuFnis2vKo-V7Tq01SM-iKmd0feATu037zrNRwUodkT5_kKa0mEPUpkjWYTHha_Kui6AIAZZlbdTyF0ZO0VGavQOk/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_37_31.png",
-    "summary": ""
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTEDX5us1VUrEcsvYjA-of28EuAeTlugfyTe81wCtzj-0_zvDZf5ihFvNPCjYmFe9hp769nx2aK_OG7dG3oo2csYBqswgehwr02IM6pWBWdaJImsJNc8Xl1Zfhpyt5UisnqNhm9SuQq3CWBsZrPgrimRyBmAo6IgafZYKO6HWE6_jlVAI8Ex_N8mpNoiE/w200-h200/1F458C7C-B5B7-423C-B609-A4052D916A39.png",
+    "summary": "Deze prompt ondersteunt gebruikers zoals studenten, docenten en onderzoekers bij het nauwkeurig verifiëren van bronnen voor academisch werk. De controleert of o"
   },
   {
     "slug": "controleer-een-toetsdossier-op-consistentie",
-    "title": "Controleer een toetsdossier op consistentie",
+    "title": "Controleer een Toetsplan op consistentie",
     "tags": [
-      "4o",
-      "kqOd5V6lW2egSKxjpID6drHFHUdbqvyK1_81euqj77u8Q6qE4k_DwO5Fnd_fLIpLkJ2Zm9cu46CXp8HSzCTlfXYqy7swkqZvM_0zfgznTIM/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_36_18.png",
       "Toetsing"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPUX_7oz1Zoe7_ZJx02kJtke0BD3OYE8Mqb2h9r7kEUtgRqoikd_JUKA60hv9PM7f5h7aHXr_2nsx8eml-kqOd5V6lW2egSKxjpID6drHFHUdbqvyK1_81euqj77u8Q6qE4k_DwO5Fnd_fLIpLkJ2Zm9cu46CXp8HSzCTlfXYqy7swkqZvM_0zfgznTIM/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_36_18.png",
-    "summary": ""
-  },
-  {
-    "slug": "cprestatieindicatoren-ontwikkele",
-    "title": "Prestatieindicatoren ontwikkelen",
-    "tags": [
-      "4o",
-      "M3NvknjqLQxPxSomB_xBZ244Aqt41snHQqDXryXrsy9K1-pLLsxePle3Q2qfHOAeG1lJxF1aP0rUmKxQg_GeFiYx0TeCVNdfUcDwn9C8iV_BjbCL6xa3g76bpXLPta-Bsl_9j4/w200-h200/Kritisch%20omgaan%20met%20AI.png",
-      "Curriculumontwikkeling",
-      "indicatoren volgens de niveaus van Miller: Knows, Knows how, Shows, Does. Dit maakt het instrument uitermate geschikt voor toetsontwikkeling, curriculumherziening en het trainen van docenten in het formuleren van valide beoordelingscriteria.",
-      "uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.",
-      "toepassingen",
-      "toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.",
-      "uitvoer kritisch bevragen en verifiëren.",
-      "systemen en verantwoord daarmee omgaan."
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvhHPT_LQWZFt3LC35NKxt77ZpbQZb5wIv2sZzY8Fx0VRB7yS4372S-M3NvknjqLQxPxSomB_xBZ244Aqt41snHQqDXryXrsy9K1-pLLsxePle3Q2qfHOAeG1lJxF1aP0rUmKxQg_GeFiYx0TeCVNdfUcDwn9C8iV_BjbCL6xa3g76bpXLPta-Bsl_9j4/w200-h200/Kritisch%20omgaan%20met%20AI.png",
-    "summary": ""
-  },
-  {
-    "slug": "cstap-07-cursus-boksa-prestatie-indicatore",
-    "title": "Stap 07: Cursus BOKSA & Prestatie-indicatoren",
-    "tags": [
-      "indicatoren",
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Curriculumontwikkeling",
-      "indicatoren genereren op basis van een landelijk opleidingsprofiel."
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "cstap-08-toetsdossier-toetsplan-vereniging-hogeschole",
-    "title": "Stap 08: Toetsdossier & Toetsplan (Vereniging Hogescholen)",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Curriculumontwikkeling"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "cstap-09-cursusprogramma-10-weekse-leerboge",
-    "title": "Stap 9: Cursusprogramma & 10-Weekse Leerbogen",
-    "tags": [
-      "Weekse Leerbogen",
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Curriculumontwikkeling"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
+    "summary": "Controleer een Toetsplan op consistentie "
   },
   {
     "slug": "curriculumontwikkelaar-hbo-bachelor",
     "title": "Curriculumontwikkelaar HBO Bachelor",
     "tags": [
-      "4o",
-      "G1dEuYsRiP9IOx4MUgl_wV3TJ5N29U3Dt14Gh0V46EwLA7dV8_aMbFARBtWuWIpr5Px8x0wA4LjxhVOtBHdUgw7V3j1HsVlqgIXagomklk8amAMLnZ8QyNQuWGM4CCus3YN9US9evxgrDEsblYZvXFc2-1DmUv2ngFBdF61onUHbqorwT3Po/w200-h200/Les%20ontwikkelaar.png",
-      "Curriculumontwikkeling",
-      "raamwerk, waarbij leren wordt gekoppeld aan toepassen van kennis en demonstreren van vaardigheden. Daarnaast volgt het strikt het OKT-model van Plomp (ontwerp, ontwikkeling, implementatie, evaluatie), zodat elk curriculumontwikkelproces gestructureerd en onderbouwd verloopt.",
-      "15 EC per module), ingedeeld naar niveau en studiejaar, inclusief een interdisciplinaire module in jaar drie. De gebruiker wordt na elke stap om goedkeuring gevraagd, waardoor het ontwikkelproces interactief, stapsgewijs en gecontroleerd verloopt. Dit levert een sterk samenhangend curriculum op dat perfect aansluit bij beroepspraktijk, onderwijsmodellen en accreditatie-eisen.",
-      "jarige master 120 EC",
-      "01-09-Beroepsprofiel-verpleegkundig-specialist.pdf",
-      "raamwerk:"
+      "Opleiding"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUcdLFcU-G1dEuYsRiP9IOx4MUgl_wV3TJ5N29U3Dt14Gh0V46EwLA7dV8_aMbFARBtWuWIpr5Px8x0wA4LjxhVOtBHdUgw7V3j1HsVlqgIXagomklk8amAMLnZ8QyNQuWGM4CCus3YN9US9evxgrDEsblYZvXFc2-1DmUv2ngFBdF61onUHbqorwT3Po/w200-h200/Les%20ontwikkelaar.png",
-    "summary": ""
+    "summary": "De \"Curriculumontwikkelaar HBO\" is ontworpen voor onderwijskundigen en docenten in het hoger beroepsonderwijs die een volledig curriculum willen ontwikkelen van"
   },
   {
     "slug": "curriculumontwikkeling-met-ai-competenties-voor-het-hbo",
     "title": "Curriculumontwikkeling met AI-competenties voor het HBO",
     "tags": [
-      "competenties voor het HBO",
-      "4o",
-      "bckqDWZstNlg_5mUF2VvfTAji-XJIIFbmFM4-qY_1UoH1ulLH03k-sV250EHdH1kV88bj98NWjKxfbV2YIgwP-QXiEhHrTI8PpQT_0hiashwYjQPJVHnSlwBY4QKCKkGwRzbhh8zC8iGXk5vYNe80vh6V8Cju4N22D2ll1LxUqhbqbyFoLqF70/w200-h200/93BE939B-BF76-4A8A-99AF-EB56DF35AF6E.png",
-      "Curriculumontwikkeling",
-      "competenties. Door het uploaden of invoeren van bestaande opleidingsdocumenten, curriculumteksten of leeruitkomsten, analyseert de GPT welke AI-kerntaken en -deelcompetenties relevant zijn. Vervolgens genereert de GPT suggesties voor herformuleringen of uitbreidingen van de onderwijsinhoud. Deze suggesties zijn onderwijskundig onderbouwd, afgestemd op het betreffende beroepsdomein en toegespitst op het opleidingsniveau. De GPT werkt in drie heldere stappen: analyse, koppeling en suggesties. Zo wordt het onderwijs toekomstbestendig, met expliciete aandacht voor ethiek, technologie en maatschappelijke impact van AI in de beroepspraktijk.",
-      "analyse uit op basis van kwantitatieve en kwalitatieve bronnen",
-      "gevolg analyse",
-      "integratie?"
+      "Opleiding"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqaPUa-bckqDWZstNlg_5mUF2VvfTAji-XJIIFbmFM4-qY_1UoH1ulLH03k-sV250EHdH1kV88bj98NWjKxfbV2YIgwP-QXiEhHrTI8PpQT_0hiashwYjQPJVHnSlwBY4QKCKkGwRzbhh8zC8iGXk5vYNe80vh6V8Cju4N22D2ll1LxUqhbqbyFoLqF70/w200-h200/93BE939B-BF76-4A8A-99AF-EB56DF35AF6E.png",
-    "summary": ""
+    "summary": "Deze prompt ondersteunt onderwijsprofessionals in het Hoger Beroepsonderwijs bij het herontwerpen en verrijken van opleidingsdoelen, lessen of cursussen, door d"
+  },
+  {
+    "slug": "cursus-ontwikkelaar",
+    "title": "Cursus ontwikkelaar",
+    "tags": [
+      "Cursus"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Deze prompt ontwikkelt een cursus op basis van onderwerpen. "
+  },
+  {
+    "slug": "een-beroepsgesprek-oefenen",
+    "title": "Een beroepsgesprek oefenen",
+    "tags": [
+      "Les",
+      "Student"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Oefen met mij een gesprek over "
+  },
+  {
+    "slug": "een-projectoverleg-voorbereiden",
+    "title": "Een projectoverleg voorbereiden",
+    "tags": [
+      "Les",
+      "Student"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Help mij een agenda voor een projectoverleg op te stellen. "
+  },
+  {
+    "slug": "entreetoets-ai-act",
+    "title": "Entreetoets AI‑ACT",
+    "tags": [
+      "Toetsing"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHP3tJq-kE8BP26cxDXSKXSmPvexYWLO1cC0v8sznqKVdaesq9Ua4QfTtGAjFqc-R1t2TdowU4-uTw8Qq0EfuAtYXJciFw65TTdINVDrYKDQfv3DWDkPdZf-fgvUP1bV82TBoIPAfod9trg5eF3hQCAbtmPj-2i_OE2UD2oAgbcnxY1o89oAKoR-WuYSI/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png",
+    "summary": "Entreetoets AI‑ACT is ontworpen voor hbo‑studenten die zich willen voorbereiden op de EU AI‑Verordening. De prompt ontwikkelt een meerkeuze‑toets van 25 vragen,"
+  },
+  {
+    "slug": "feedback-op-een-eigen-concept",
+    "title": "Feedback op een eigen concept",
+    "tags": [
+      "Voorbeeld",
+      "Student",
+      "Onderzoek"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXhvV8InG-_IPO03dwz1jzbMy-2lXR16TRwz4cXIYjJyvAeYw6Q_z09d3ZT8B0-BQy2GcQlI9M1tAkp4oXjvD_bSk0B21zTNDxXp-C-UUM-KMGWzOeFMCuYDeaIavl0EhCHxryq4DttrCD5SeSWGQ3enGv6ijkHy_F7Qcl_LpP6e4174gqNP5NVwGmuHU/w200-h200/Docent.png",
+    "summary": "Geef feedback op de opbouw en onderbouwing van mijn eigen concept "
   },
   {
     "slug": "icon-generator",
     "title": "Icon generator",
     "tags": [
-      "4o",
-      "TEAJ694TnLqClZV3QrdlRg6sIYD3hCW08VfnHl24IJYFAlm0isthnV_dCMLEckWtgS8beRe3QfElRH9h4aEQtNw9OknKDuRQ/w200-h200/Designer.png",
-      "Contentontwikkeling"
+      "Voorbeeld"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4tYfljmihIlhbIJ7lZrpfaibKlXu6zjgvAp1weqt5mWnPU8jtQzpVPjRZcgY_CYTtcG8UGabNqkrcGBKjSYC1laG_4p-TEAJ694TnLqClZV3QrdlRg6sIYD3hCW08VfnHl24IJYFAlm0isthnV_dCMLEckWtgS8beRe3QfElRH9h4aEQtNw9OknKDuRQ/w200-h200/Designer.png",
-    "summary": ""
-  },
-  {
-    "slug": "lRollenspel online-coach-saxi-studentcoach",
-    "title": "Rollenspel - Studiecoach sAxI",
-    "tags": [
-      "Studiecoach sAxI",
-      "4o",
-      "Les",
-      "coach die speciaal ontwikkeld is voor studenten van Saxion Hogeschool. Deze coach richt zich op het verbeteren van het welzijn en de studievoortgang van studenten. De doelgroep bestaat uit studenten in het hoger beroepsonderwijs, specifiek binnen de locaties Enschede, Deventer en Apeldoorn. sAxI fungeert als een digitale sparringpartner die studenten ondersteunt bij het omgaan met prestatiedruk, het balanceren van studie en privéleven, het ontwikkelen van hbo-vaardigheden en het vinden van motivatie.",
-      "omgeving via ChatGPT, en eventueel aanvullende kennis zoals de Onderwijs en Examenregeling van Saxion. Het resultaat is een beter geïnformeerde, gemotiveerde en zelfverzekerde student die beter in staat is om keuzes te maken en hindernissen te overwinnen tijdens de studie."
-    ],
-    "image": "images/Les.png",
-    "summary": ""
-  },
-  {
-    "slug": "lblogteksten-schrijven",
-    "title": "Blogteksten schrijven",
-    "tags": [
-      "4o",
-      "fBDZ3iXLHk2DkFDlVROCuGSUaUtbCIkexhN126V8w1lhcE8FQMGFSxnJFj2KyedFzD6V-sWnDaUybWSUHTVCuv20ikVly-sHMFZo-oDgO4J_PSZxNRjMxT3Ip6Nsg6idB1ATg3Cgnd48aEwovFHUbK8aMOic5Z6uwuqHkyAQWc55P8I8/w200-h200/Les%20ontwikkelaar.png",
-      "Onderwijs",
-      "liefhebbers die hun eigen prompt willen presenteren via een aantrekkelijke webpagina. De werking is eenvoudig: je voert de gegevens van een prompt in, zoals de naam, beschrijving, instructies en gespreksopeningen, en Blogger GPTaDay genereert automatisch een overzichtelijke blogtekst in een vaste structuur. Je hoeft dus zelf niet te schrijven of te puzzelen met opmaak. Wat je nodig hebt, is alleen toegang tot de prompt zelf en de bijbehorende informatie. Het resultaat is een complete en goed leesbare blogpagina die perfect past binnen Google Sites. Deze aanpak bespaart tijd, zorgt voor consistentie en helpt gebruikers om GPT’s op een professionele manier te delen."
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipUFVD7cB2wj-fBDZ3iXLHk2DkFDlVROCuGSUaUtbCIkexhN126V8w1lhcE8FQMGFSxnJFj2KyedFzD6V-sWnDaUybWSUHTVCuv20ikVly-sHMFZo-oDgO4J_PSZxNRjMxT3Ip6Nsg6idB1ATg3Cgnd48aEwovFHUbK8aMOic5Z6uwuqHkyAQWc55P8I8/w200-h200/Les%20ontwikkelaar.png",
-    "summary": ""
-  },
-  {
-    "slug": "lbronnen-checker-en-als-apa-weergeven",
-    "title": "Bronnen checker en als APA weergeven",
-    "tags": [
-      "4o",
-      "of28EuAeTlugfyTe81wCtzj-0_zvDZf5ihFvNPCjYmFe9hp769nx2aK_OG7dG3oo2csYBqswgehwr02IM6pWBWdaJImsJNc8Xl1Zfhpyt5UisnqNhm9SuQq3CWBsZrPgrimRyBmAo6IgafZYKO6HWE6_jlVAI8Ex_N8mpNoiE/w200-h200/1F458C7C-B5B7-423C-B609-A4052D916A39.png",
-      "Onderwijs",
-      "stijl, en voegt de juiste online URL’s of DOI’s toe. Als een bron niet te verifiëren is, stelt de GPT een inhoudelijk equivalent alternatief voor, compleet met correcte APA-verwijzing. Dit hulpmiddel is waardevol voor wie betrouwbare en correcte bronvermeldingen nodig heeft voor rapporten, scripties of andere publicaties.",
-      "beoordeling van toetsen met AI"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTEDX5us1VUrEcsvYjA-of28EuAeTlugfyTe81wCtzj-0_zvDZf5ihFvNPCjYmFe9hp769nx2aK_OG7dG3oo2csYBqswgehwr02IM6pWBWdaJImsJNc8Xl1Zfhpyt5UisnqNhm9SuQq3CWBsZrPgrimRyBmAo6IgafZYKO6HWE6_jlVAI8Ex_N8mpNoiE/w200-h200/1F458C7C-B5B7-423C-B609-A4052D916A39.png",
-    "summary": ""
-  },
-  {
-    "slug": "leen-beroepsgesprek-oefenen",
-    "title": "Een beroepsgesprek oefenen",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Onderwijs",
-      "Student"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "leen-projectoverleg-voorbereiden",
-    "title": "Een projectoverleg voorbereiden",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Voorbeeld",
-      "Student"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
+    "summary": "Een icon genreren volgens een strak patroon "
   },
   {
     "slug": "leeractiviteiten-ontwikkelen",
     "title": "Leeractiviteiten ontwikkelen",
     "tags": [
-      "4o",
-      "NRLihr-cNXVay5-CVGUWFofeaOqqVawpfPD5oKJFDPEyf0IlUz3JnQ/w200-h200/Documenten%20en%20Innovatie%20Idee%C3%ABn.png",
-      "Onderwijs",
-      "of leerdoelen opgevraagd, vervolgens worden drie passende werkvormen aangeboden. Na een keuze genereert de GPT een uitvoerige beschrijving volgens een vastgesteld sjabloon. De werkvorm wordt beschreven voor zowel fysiek als online gebruik, inclusief ontwerp, uitvoering en beoordeling. Ook worden kenmerken gepresenteerd volgens de taxonomie van Bloom (revised) en Miller, interactievormen, groepsformaties, timing, categorieën van leeractiviteiten en toepasselijke applicaties. Tot slot worden aandachtspunten over het verantwoord gebruik van AI meegegeven. Deze aanpak leidt tot direct inzetbare, doelgerichte onderwijsactiviteiten, zorgvuldig ontworpen op maat van de cursuscontext.",
-      "uitvoer"
+      "Les"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWmd3tiW2Pqx5r6Tqja0JV_nw2AuitW_lbDAAnPIj4ywxIs5uvEpSQJ88i38o8HVMpsW0tnlVmGKkcpJlAIzgEegTFXuUE_TZR0gLWmkXEKiPn1IVOUVq63Vvlw4EOzBgWYuSR-NRLihr-cNXVay5-CVGUWFofeaOqqVawpfPD5oKJFDPEyf0IlUz3JnQ/w200-h200/Documenten%20en%20Innovatie%20Idee%C3%ABn.png",
-    "summary": ""
+    "image": "Les.png",
+    "summary": "De prompt Leeractiviteiten ontwikkelen ondersteunt docenten en onderwijskundigen in het ontwerpen van didactisch onderbouwde leeractiviteiten—gebaseerd op voora"
   },
   {
     "slug": "lesplan-ontwikkelaar",
     "title": "Lesplan ontwikkelaar",
     "tags": [
-      "4o",
-      "TtceHntDIEsYGPRvfToH14qVyQZpWJY/w200-h200/Docent.png",
-      "Onderwijs",
-      "uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.",
-      "toepassingen",
-      "toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.",
-      "uitvoer kritisch bevragen en verifiëren.",
-      "systemen en verantwoord daarmee omgaan."
+      "Les"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvMExnw7tQtFq2JTjUO3lIdTyrZYo40UvSH7nCbnPwPdiBucAtAtihgclc2KqT7goPfLqgijrpDf2bIXZsvgSxjWYOLuqOw25mYvBpmenJUvDFvMthwi9bNl5bDjcnO9LBAX1KnWi6yButPuS2Yzf0OfNBB_T-TtceHntDIEsYGPRvfToH14qVyQZpWJY/w200-h200/Docent.png",
-    "summary": ""
+    "image": "images/Les.png",
+    "summary": "De \"Lesplan ontwikkelaar\" is bedoeld voor docenten in het middelbaar en hoger onderwijs die op zoek zijn naar een systematische en effectieve manier om blended "
   },
   {
-    "slug": "lfeedback-op-een-eigen-concept",
-    "title": "Feedback op een eigen concept",
+    "slug": "lessenserie-ontwikkelaar",
+    "title": "Lessenserie ontwikkelaar",
     "tags": [
-      "4o",
-      "_IPO03dwz1jzbMy-2lXR16TRwz4cXIYjJyvAeYw6Q_z09d3ZT8B0-BQy2GcQlI9M1tAkp4oXjvD_bSk0B21zTNDxXp-C-UUM-KMGWzOeFMCuYDeaIavl0EhCHxryq4DttrCD5SeSWGQ3enGv6ijkHy_F7Qcl_LpP6e4174gqNP5NVwGmuHU/w200-h200/Docent.png",
-      "Voorbeeld",
-      "Student"
+      "Cursus"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXhvV8InG-_IPO03dwz1jzbMy-2lXR16TRwz4cXIYjJyvAeYw6Q_z09d3ZT8B0-BQy2GcQlI9M1tAkp4oXjvD_bSk0B21zTNDxXp-C-UUM-KMGWzOeFMCuYDeaIavl0EhCHxryq4DttrCD5SeSWGQ3enGv6ijkHy_F7Qcl_LpP6e4174gqNP5NVwGmuHU/w200-h200/Docent.png",
-    "summary": ""
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhI20hVVxANgldDjEXMgefIZUCWwCAypho7JQD-NCbc6WuaZ7hIlFvWMQELFFEVKYSLv2p5uiE-klAzH_SWX4NaaZNfA1Usjiq3EYWG_rg1_22BDQLTX3fqbVbqe93xqVXOgR6EeiT_RSU6s0gCQ7Y4GleUmsrSbWTlAw6BUgy5K6f7k8ygz9CTxash7h4/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png",
+    "summary": "De prompt \"Lessenserie ontwikkelaar\" is speciaal ontworpen voor onderwijsprofessionals die snel en effectief een complete lessenserie willen ontwerpen. De doelg"
   },
   {
-    "slug": "lopdracht-ontwikkelen",
-    "title": "Opdracht ontwikkelen",
+    "slug": "meerkeuzevragen-ontwikkelen",
+    "title": "Meerkeuzevragen ontwikkelen",
     "tags": [
-      "4o",
-      "lAVq8ygHW1zPg_0iyePRIG4CfFlMPIvLQJjBsXs4PdXQWJyxqNpNCq901g/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png",
-      "Toetsing",
-      "niveau, waarbij de nadruk ligt op het toepassen van kennis in de praktijk. Elke stap wordt afzonderlijk uitgewerkt en ter beoordeling voorgelegd aan de gebruiker, zodat de kwaliteit en bruikbaarheid gewaarborgd blijven. Dit resulteert in opdrachten die activerend, toetsbaar en bruikbaar zijn in het HBO."
+      "Toetsing"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9eiwLvZ2hMzxR0AhmXDi4RBpif351FH4t_CwpC1V4e8O12DJZj1DewcHUeih1c_iMJk6sU6Jjon_RIBPlhMd5hWPZgDcw4AvSoEWsY02foca7C87CE5Kh5yuOsFBOKPci-lAVq8ygHW1zPg_0iyePRIG4CfFlMPIvLQJjBsXs4PdXQWJyxqNpNCq901g/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png",
-    "summary": ""
-  },
-  {
-    "slug": "lprompt-machine",
-    "title": "Prompt machine",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Voorbeeld"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "lprompt-naar-blogpagina",
-    "title": "Prompt naar blogpagina",
-    "tags": [
-      "4o",
-      "oWKTrYksWcw8-5VRdi6S4gX7QsYLpSQenUBu1w38osEOcl6TIKca1z0jGlSG13nVpj7lOHLmbtmiY7lsHpG61Ok5PL3opKS1Klv_3GjBws/s1600/image.png",
-      "Voorbeeld"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5zbGVclpb8JxtoT3nPnAaFgT7C4L6A6lNZx4tDX3cLZaNpD3iv9QJRk9bpo4a02SRZFPrzfq9ndzEX0j1-oWKTrYksWcw8-5VRdi6S4gX7QsYLpSQenUBu1w38osEOcl6TIKca1z0jGlSG13nVpj7lOHLmbtmiY7lsHpG61Ok5PL3opKS1Klv_3GjBws/s1600/image.png",
-    "summary": ""
-  },
-  {
-    "slug": "lrollenspel-ai-fysiotherapeut",
-    "title": "Rollenspel - AI Fysiotherapeut",
-    "tags": [
-      "AI Fysiotherapeut",
-      "4o",
-      "LUMkk9WdgSExl6VD-amLNyQvBbvsb1W8iokdgdz26DIYEDs3A7XHqG70jZ4p_tZoDEW44nqXfgqJB89dWB4CkfCKxEjLqXW_jmU1UpvgD1RZEoN_XE-GH8jp9T9EFQLeNfy-EwfSFf0yhV0v5cw/w200-h200/Ontwikkelen%20en%20uitvoeren%20van%20visie%20en%20beleid.png",
-      "Onderwijs",
-      "antwoordproces. Bij aanvang stelt de GPT zich op als fysiotherapeut en begint met het stellen van één vraag tegelijk, in navolging van een gebruikelijke fysiotherapeutische intake. Elke vraag is bedoeld om informatie te verzamelen over de klacht, de medische voorgeschiedenis, het dagelijks functioneren en de hulpvraag van de patiënt."
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0FXRNwHn7N_B7FS4jfKY4bdi2XMumRTawOF9AMYf-LUMkk9WdgSExl6VD-amLNyQvBbvsb1W8iokdgdz26DIYEDs3A7XHqG70jZ4p_tZoDEW44nqXfgqJB89dWB4CkfCKxEjLqXW_jmU1UpvgD1RZEoN_XE-GH8jp9T9EFQLeNfy-EwfSFf0yhV0v5cw/w200-h200/Ontwikkelen%20en%20uitvoeren%20van%20visie%20en%20beleid.png",
-    "summary": ""
-  },
-  {
-    "slug": "lrollenspel-functionaris-politie-sdg-s",
-    "title": "Rollenspel - Functionaris politie SDG's",
-    "tags": [
-      "Functionaris politie SDG's",
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Onderwijs",
-      "Student"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "lstap-10-les-leeractiviteiten-5-fasen-didactiek",
-    "title": "Stap 10: Les Leeractiviteiten & 5-Fasen Didactiek",
-    "tags": [
-      "Fasen Didactiek",
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Curriculumontwikkeling",
-      "indicator(en)."
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "luitleg-over-een-lastig-begrip",
-    "title": "Uitleg over een lastig begrip",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Voorbeeld",
-      "Student"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "lwerkvormen-ontwikkelen",
-    "title": "Werkvormen ontwikkelen",
-    "tags": [
-      "4o",
-      "NRLihr-cNXVay5-CVGUWFofeaOqqVawpfPD5oKJFDPEyf0IlUz3JnQ/w200-h200/Documenten%20en%20Innovatie%20Idee%C3%ABn.png",
-      "Onderwijs",
-      "of leerdoelen opgevraagd, vervolgens worden drie passende werkvormen aangeboden. Na een keuze genereert de GPT een uitvoerige beschrijving volgens een vastgesteld sjabloon. De werkvorm wordt beschreven voor zowel fysiek als online gebruik, inclusief ontwerp, uitvoering en beoordeling. Ook worden kenmerken gepresenteerd volgens de taxonomie van Bloom (revised) en Miller, interactievormen, groepsformaties, timing, categorieën van leeractiviteiten en toepasselijke applicaties. Tot slot worden aandachtspunten over het verantwoord gebruik van AI meegegeven. Deze aanpak leidt tot direct inzetbare, doelgerichte onderwijsactiviteiten, zorgvuldig ontworpen op maat van de cursuscontext."
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWmd3tiW2Pqx5r6Tqja0JV_nw2AuitW_lbDAAnPIj4ywxIs5uvEpSQJ88i38o8HVMpsW0tnlVmGKkcpJlAIzgEegTFXuUE_TZR0gLWmkXEKiPn1IVOUVq63Vvlw4EOzBgWYuSR-NRLihr-cNXVay5-CVGUWFofeaOqqVawpfPD5oKJFDPEyf0IlUz3JnQ/w200-h200/Documenten%20en%20Innovatie%20Idee%C3%ABn.png",
-    "summary": ""
-  },
-  {
-    "slug": "oDeeltakenOntwikkele",
-    "title": "Deeltaken per Kerntaak ontwikkelen",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Opleiding"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "oKadersVisieMissi",
-    "title": "Kaders & Visie",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Opleiding",
-      "luik:",
-      "04/hva-instellingsplan-2021-2026.pdf",
-      "management/voltijd/praktische-info/fm-opleidingsstatuut-en-onderwijs-en-examenregeling-bacheloropleiding-facility-management.pdf",
-      "niveau."
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "oKerntakenBeroepstake",
-    "title": "Kerntaken & Beroepstaken ontwikkelen",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Opleiding",
-      "https://www.vereniginghogescholen.nl/system/profiles/documents/000/000/351/original/LOP_Facility_Management.pdf?1751364224",
-      "https://cms.web.hva.nl/sites/default/files/imported/2025-04/hva-instellingsplan-2021-2026.pdf",
-      ""
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "oNVAOControl",
-    "title": "Stap 11: NVAO Accreditatie & Kwaliteitsborging",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Opleiding"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "oOpleidingsprogramm",
-    "title": "Opleidingsprogramma & Toetsprogramma",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Opleiding",
-      "omvang, gekoppelde deeltaken en strategische thema's."
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "oPrestatiesOntwikkelen",
-    "title": "Prestaties & Toetscriteria ontwikkelen",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Opleiding"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "oStrategischeThema",
-    "title": "Strategische Thema's & Visiekaders",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Opleiding",
-      "output:",
-      "luik), missie, strategie en kadersamenhang (met name instellingsagenda, visie op onderwijs, toetsing en AI).",
-      "normen, EU AI Act en de 30 EC interdisciplinariteitsrichtlijn in Jaar 3.",
-      "en beleidsdocumenten (aanvullendeDocumenten) met categorieën"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "oVisie en Missie ontwikkele",
-    "title": "Visie en Missie ontwikkelen",
-    "tags": [
-      "4o",
-      "Opleiding"
-    ],
-    "image": "images/Opleiding.png",
-    "summary": ""
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtkI3frOujE2O6-xYIIWHfUHk6wP3pkaq1HyNJecWL5LnhT-9jrT9guO31BMRagXo0Zu2LStyHk_1tlhgf3inG6AHTHdze7pcUjxItmWM_8gqr4d3OtzmBUpC7_Xo89_4yV56fRtvgBHVm4Sk8KQH31puZEfYHfnwKDTE0NKYSUoYPdlwojnPo6nFGDxw/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_38_05.png",
+    "summary": "De prompt \"Meerkeuzevragen ontwikkelen\" ondersteunt docenten in het hoger beroepsonderwijs bij het maken van kwalitatieve gesloten toetsvragen. Deze prompt werk"
   },
   {
     "slug": "oefenen-voor-een-toets",
     "title": "Oefenen voor een toets",
     "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
       "Toetsing",
       "Student"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
+    "summary": "Stel toepassingsvragen over een bepaald onderwerp "
   },
   {
-    "slug": "onderzoeksgegevens-analyseren-2",
-    "title": "Onderzoeksgegevens analyseren",
+    "slug": "onderwijskundig-ontwerper-en-docent",
+    "title": "Onderwijskundig ontwerper en docent",
     "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Onderzoek"
+      "Cursus"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgm8QP30Buo8H0UGd3PWjk_nX69ZpK5Bo-3xyerI39NfHSVBdE3PHR81SaJqHkZN0_l7FgmhSlewZlO9w9z4RmzGdRQkoXz-1vcCpOVIsgq1G7t_6Ehb8MQQlDBlQj8mE4l1q0bKrhxyN9JIMtol7fxj2iNApZlkTuDgMuWH5z_ZIsbX0eJs1dLXmFr1cM/w200-h200/Docent.png",
+    "summary": "Deze prompt ondersteunt onderwijskundige ontwerpers en docenten in het hoger beroepsonderwijs (HBO) bij het ontwikkelen en uitvoeren van modules van 5 EC op bas"
   },
   {
     "slug": "onderzoeksgegevens-analyseren",
     "title": "Onderzoeksgegevens analyseren",
     "tags": [
-      "4o",
-      "oWKTrYksWcw8-5VRdi6S4gX7QsYLpSQenUBu1w38osEOcl6TIKca1z0jGlSG13nVpj7lOHLmbtmiY7lsHpG61Ok5PL3opKS1Klv_3GjBws/s1600/image.png",
-      "Onderzoek",
-      "voor-kolom proces. Elke variabele wordt afzonderlijk descriptief geanalyseerd (frequenties, percentages, open antwoorden). Na goedkeuring van alle onderdelen volgt een onderzoeksrapport en een managementsamenvatting."
+      "Onderzoek"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5zbGVclpb8JxtoT3nPnAaFgT7C4L6A6lNZx4tDX3cLZaNpD3iv9QJRk9bpo4a02SRZFPrzfq9ndzEX0j1-oWKTrYksWcw8-5VRdi6S4gX7QsYLpSQenUBu1w38osEOcl6TIKca1z0jGlSG13nVpj7lOHLmbtmiY7lsHpG61Ok5PL3opKS1Klv_3GjBws/s1600/image.png",
-    "summary": ""
+    "summary": "De gebruiker wil een dataset analyseren volgens een strikt, kolom-voor-kolom proces. Elke variabele wordt afzonderlijk descriptief geanalyseerd (frequenties, pe"
   },
   {
-    "slug": "online-coach-saxi-studentcoach",
-    "title": "Online coach - sAxI_Studentcoach",
+    "slug": "online-cursus-ontwikkelen",
+    "title": "Online cursus ontwikkelen",
     "tags": [
-      "sAxI_Studentcoach",
-      "4o",
-      "OeICbrVZuFwVe_TXp9B-aMZrcYbnmeHCgpBKivQg45ZGVdfD22NWkZhovj5JntucX12VTlxNWBu6Fpsc2rCxseMbyX0LB6tM/w200-h200/Innovatie%20met%20generatieve%20AI.png",
-      "Onderwijs",
-      "coach die speciaal ontwikkeld is voor studenten van Saxion Hogeschool. Deze coach richt zich op het verbeteren van het welzijn en de studievoortgang van studenten. De doelgroep bestaat uit studenten in het hoger beroepsonderwijs, specifiek binnen de locaties Enschede, Deventer en Apeldoorn. sAxI fungeert als een digitale sparringpartner die studenten ondersteunt bij het omgaan met prestatiedruk, het balanceren van studie en privéleven, het ontwikkelen van hbo-vaardigheden en het vinden van motivatie.",
-      "omgeving via ChatGPT, en eventueel aanvullende kennis zoals de Onderwijs en Examenregeling van Saxion. Het resultaat is een beter geïnformeerde, gemotiveerde en zelfverzekerde student die beter in staat is om keuzes te maken en hindernissen te overwinnen tijdens de studie."
+      "Cursus"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrIgprAcyKty8_1y0VaLRqXYw8dubVrVWknTe56q82YQbkaA7IEuvXy8bBzT_6i0h78J3KItRVQ2DIhS0G6pojEbk4OP-OeICbrVZuFwVe_TXp9B-aMZrcYbnmeHCgpBKivQg45ZGVdfD22NWkZhovj5JntucX12VTlxNWBu6Fpsc2rCxseMbyX0LB6tM/w200-h200/Innovatie%20met%20generatieve%20AI.png",
-    "summary": ""
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjd1hE15t80bkGMATlAEc53PbFMfnDHYmujgam8leN-9q-7QilJSMhos_wdGiNYMhGBMXW-Bmoheat6RtpY0RR3XKlEh0y5JD2hUmHuFnis2vKo-V7Tq01SM-iKmd0feATu037zrNRwUodkT5_kKa0mEPUpkjWYTHha_Kui6AIAZZlbdTyF0ZO0VGavQOk/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_37_31.png",
+    "summary": "De GPT \"Online cursus ontwikkelaar\" is een krachtige digitale assistent die docenten en onderwijsontwikkelaars helpt bij het samenstellen van complete online cu"
   },
   {
-    "slug": "ostap-00-start-curricula-overzich",
-    "title": "Stap 00. Start & Curricula Overzicht",
+    "slug": "opdracht-ontwikkelen",
+    "title": "Opdracht ontwikkelen",
     "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Curriculumontwikkeling"
+      "Les"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9eiwLvZ2hMzxR0AhmXDi4RBpif351FH4t_CwpC1V4e8O12DJZj1DewcHUeih1c_iMJk6sU6Jjon_RIBPlhMd5hWPZgDcw4AvSoEWsY02foca7C87CE5Kh5yuOsFBOKPci-lAVq8ygHW1zPg_0iyePRIG4CfFlMPIvLQJjBsXs4PdXQWJyxqNpNCq901g/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png",
+    "summary": "De prompt \"Opdracht ontwikkelen\" ondersteunt cursusontwikkelaars, docenten en onderwijsontwerpers bij het maken van didactisch verantwoorde opdrachten voor het "
   },
   {
-    "slug": "ostap-01-kaders-visie-visie-4-luik-missie-strategie-beroepsopdracht-kadersamenhan",
-    "title": "Stap 01. Kaders & Visie (Visie 4-luik, Missie, Strategie, Beroepsopdracht & Kadersamenhang)",
+    "slug": "prestatieindicatoren-ontwikkelen",
+    "title": "Prestatieindicatoren ontwikkelen",
     "tags": [
-      "luik, Missie, Strategie, Beroepsopdracht & Kadersamenhang)",
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Curriculumontwikkeling",
-      "luik:",
-      "niveau.",
-      "https://www.vereniginghogescholen.nl/system/profiles/documents/000/000/351/original/LOP_Facility_Management.pdf?1751364224",
-      "https://cms.web.hva.nl/sites/default/files/imported/2025-04/hva-instellingsplan-2021-2026.pdf",
-      ""
+      "Cursus"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvhHPT_LQWZFt3LC35NKxt77ZpbQZb5wIv2sZzY8Fx0VRB7yS4372S-M3NvknjqLQxPxSomB_xBZ244Aqt41snHQqDXryXrsy9K1-pLLsxePle3Q2qfHOAeG1lJxF1aP0rUmKxQg_GeFiYx0TeCVNdfUcDwn9C8iV_BjbCL6xa3g76bpXLPta-Bsl_9j4/w200-h200/Kritisch%20omgaan%20met%20AI.png",
+    "summary": "Deze prompt is bedoeld voor onderwijsprofessionals, toetsontwikkelaars en onderwijskundig ontwerpers die betrokken zijn bij het formuleren en beoordelen van lee"
+  },
+  {
+    "slug": "prompt-machine",
+    "title": "Prompt machine",
+    "tags": [
+      "Voorbeeld"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
+    "summary": "Deze prompt helpt je een gestructureerde prompt te schrijven "
   },
   {
-    "slug": "ostap-02-strategische-thema-s-visiekader",
-    "title": "Stap 02: Strategische Thema’s & Visiekaders",
+    "slug": "prompt-naar-blogpagina",
+    "title": "Prompt naar blogpagina",
     "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Curriculumontwikkeling",
-      "https://www.vereniginghogescholen.nl/system/profiles/documents/000/000/351/original/LOP_Facility_Management.pdf?1751364224",
-      "https://cms.web.hva.nl/sites/default/files/imported/2025-04/hva-instellingsplan-2021-2026.pdf",
-      "https://www.han.nl/opleidingen/hbo/facility-management/voltijd/praktische-info/fm-opleidingsstatuut-en-onderwijs-en-examenregeling-bacheloropleiding-facility-management.pdf"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "ostap-02-strategische-thema-s-visiekaders-",
-    "title": "Stap 02. Strategische Thema's & Visiekaders",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Curriculumontwikkeling",
-      "output:",
-      "luik), missie, strategie en kadersamenhang (met name instellingsagenda, visie op onderwijs, toetsing en AI).",
-      "normen, EU AI Act en de 30 EC interdisciplinariteitsrichtlijn in Jaar 3.",
-      "en beleidsdocumenten (aanvullendeDocumenten) met categorieën"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "ostap-03-kerntaken-beroepstake",
-    "title": "Stap 03: Kerntaken & Beroepstaken",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Curriculumontwikkeling",
-      "https://www.vereniginghogescholen.nl/system/profiles/documents/000/000/351/original/LOP_Facility_Management.pdf?1751364224",
-      "https://cms.web.hva.nl/sites/default/files/imported/2025-04/hva-instellingsplan-2021-2026.pdf",
-      ""
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "ostap-04-deeltaken-per-kerntaa",
-    "title": "Stap 4: Deeltaken per Kerntaak",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Curriculumontwikkeling"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "ostap-05-prestaties-toetscriteria-op-eindnivea",
-    "title": "Stap 5: Prestaties & Toetscriteria op Eindniveau",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Curriculumontwikkeling"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "ostap-06-opleidingsprogramma-toetsprogramm",
-    "title": "Stap 6: Opleidingsprogramma & Toetsprogramma",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Curriculumontwikkeling",
-      "omvang, gekoppelde deeltaken en strategische thema's."
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "ostap-11-nvao-accreditatie-kwaliteitsborging",
-    "title": "Stap 11: NVAO Accreditatie & Kwaliteitsborging",
-    "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Curriculumontwikkeling"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
-  },
-  {
-    "slug": "ostrategische-thema-s-destilleren-uit-beleids-visiedocumente",
-    "title": "Strategische Thema's Destilleren uit Beleids- & Visiedocumenten",
-    "tags": [
-      "& Visiedocumenten",
-      "4o",
-      "oWKTrYksWcw8-5VRdi6S4gX7QsYLpSQenUBu1w38osEOcl6TIKca1z0jGlSG13nVpj7lOHLmbtmiY7lsHpG61Ok5PL3opKS1Klv_3GjBws/s1600/image.png",
-      "Curriculumontwikkeling",
-      "& Visiedocumenten",
-      "Instellingsbrede visiedocumenten",
-      "Academiebrede visiedocumenten"
+      "Voorbeeld"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5zbGVclpb8JxtoT3nPnAaFgT7C4L6A6lNZx4tDX3cLZaNpD3iv9QJRk9bpo4a02SRZFPrzfq9ndzEX0j1-oWKTrYksWcw8-5VRdi6S4gX7QsYLpSQenUBu1w38osEOcl6TIKca1z0jGlSG13nVpj7lOHLmbtmiY7lsHpG61Ok5PL3opKS1Klv_3GjBws/s1600/image.png",
-    "summary": ""
+    "summary": "Deze prompt zet bestaande AI prompts om naar toegankelijke en professioneel geschreven blogpagina's voor Google Sites. De oorspronkelijke instructies blijven in"
   },
   {
-    "slug": "ovan-opleidingsprofiel-naar-kerntaken-deeltaken-en-prestatie",
-    "title": "Van opleidingsprofiel naar kerntaken, deeltaken en prestaties",
+    "slug": "rollenspel-ai-fysiotherapeut",
+    "title": "Rollenspel - AI Fysiotherapeut",
     "tags": [
-      "4o",
-      "iWDhUa_MpYhpZed85bzl3dGVvGyq3MPvPvE5lFUriIZ9soqVcc7_Yp7267qureVggeOBO9GGdY3PP9LSGjaa0ePt4cxKdmd5Os0zAOEVjTwZDT2HoAokUzFGCQXpR6O1oLM3rhbiAN7f_4NQY92LGAHlhwrn3WeZB27eR9pEBGQ_As/w200-h200/Prestatie%20indicatoren.png",
-      "Curriculumontwikkeling",
-      "raamwerk, waarin zowel het toepassen van kennis als het demonstreren van vaardigheden centraal staan. Om te starten is het nodig dat je een specifiek opleidingsprofiel selecteert, bijvoorbeeld via de profielenbank van de Vereniging Hogescholen. De prompt begeleidt je stap voor stap in de analyse, zorgt dat de kerntaken en deeltaken het profiel volledig dekken en koppelt deze aan concrete prestaties en leeruitkomsten. Het levert uiteindelijk een overzichtelijk document op dat als fundament dient voor curriculumontwerp en toetsontwikkeling.",
-      "S67."
+      "Les",
+      "Student"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhApyVKtKfL7VUG-iWDhUa_MpYhpZed85bzl3dGVvGyq3MPvPvE5lFUriIZ9soqVcc7_Yp7267qureVggeOBO9GGdY3PP9LSGjaa0ePt4cxKdmd5Os0zAOEVjTwZDT2HoAokUzFGCQXpR6O1oLM3rhbiAN7f_4NQY92LGAHlhwrn3WeZB27eR9pEBGQ_As/w200-h200/Prestatie%20indicatoren.png",
-    "summary": ""
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0FXRNwHn7N_B7FS4jfKY4bdi2XMumRTawOF9AMYf-LUMkk9WdgSExl6VD-amLNyQvBbvsb1W8iokdgdz26DIYEDs3A7XHqG70jZ4p_tZoDEW44nqXfgqJB89dWB4CkfCKxEjLqXW_jmU1UpvgD1RZEoN_XE-GH8jp9T9EFQLeNfy-EwfSFf0yhV0v5cw/w200-h200/Ontwikkelen%20en%20uitvoeren%20van%20visie%20en%20beleid.png",
+    "summary": "De  prompt \"AI Fysiotherapeut\" ondersteunt gebruikers bij het simuleren van een consult met een fysiotherapeut. Deze digitale assistent is gericht op het opstel"
+  },
+  {
+    "slug": "rollenspel-functionaris-politie-sdg-s",
+    "title": "Rollenspel - Functionaris politie SDG's",
+    "tags": [
+      "Les",
+      "Student"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Deze prompt gaat in gesprek als beleidsfunctionaris duurzaamheid van de politie in Deventer "
   },
   {
     "slug": "spel-ikgaopberenjacht",
     "title": "Spel - IkGaOpBerenjacht",
     "tags": [
-      "IkGaOpBerenjacht",
-      "4o",
-      "9K7xwRdmhAqWfHrLKLauOqfuq6N0hhqYMKIgnTML7zDDhrcfTZkieOaumdDvyus2HUHVdFJYjwb2vepBAL-BhDV0YqZEtxCdcwg6qvi_hUV_RH0Dm_bkaaZDeYBqsn5HG85Lg3oWM/w200-h200/Beren.png",
-      "Contentontwikkeling",
+      "Voorbeeld",
       "Voorbeeld"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFFNUrV1ytmdNLwd3JGpT1hwqTOv69vhyC5KaoOryGzYe_i8JXZ-9K7xwRdmhAqWfHrLKLauOqfuq6N0hhqYMKIgnTML7zDDhrcfTZkieOaumdDvyus2HUHVdFJYjwb2vepBAL-BhDV0YqZEtxCdcwg6qvi_hUV_RH0Dm_bkaaZDeYBqsn5HG85Lg3oWM/w200-h200/Beren.png",
-    "summary": ""
+    "summary": "Probeer de beren te vangen "
   },
   {
-    "slug": "t0-meting-ai-act",
-    "title": "0 - Meting AI Act",
+    "slug": "stap-00-start-curricula-overzicht",
+    "title": "Stap 00. Start & Curricula Overzicht",
     "tags": [
-      "Meting AI Act",
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Toetsing",
-      "GO.-Raamwerk-AI-Geletterdheid-in-het-Onderwijs."
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Analyse van curriculumdocumenten op landelijk, instelling en opleidingsniveau Volledige bronverzameling over 3 kaderlagen (landelijk, instelling, opleiding) voo"
+  },
+  {
+    "slug": "stap-01-kaders-visie-visie-4-luik-missie-strategie-beroepsopdracht-kadersamenhang",
+    "title": "Stap 01. Kaders & Visie (Visie 4-luik, Missie, Strategie, Beroepsopdracht & Kadersamenhang)",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Strikte scheiding: In Stap 1 worden uitdrukkelijk géén kerntaken geformuleerd; kerntaken volgen pas in Stap 3. Visie conform het 4-luik: (1) Kernwaarden (waarvo"
+  },
+  {
+    "slug": "stap-02-strategische-thema-s-visiekaders-2",
+    "title": "Stap 02. Strategische Thema's & Visiekaders",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Minimaal 2 (richtlijn 2 tot 5) herkenbare Strategische Thema's (ST 1, ST 2, ...) die het curriculum profileren (zoals Duurzaamheid/ESG, Digitalisering & Verantw"
+  },
+  {
+    "slug": "stap-03-kerntaken-beroepstaken",
+    "title": "Stap 03: Kerntaken & Beroepstaken",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Formuleer elke kerntaak als een overkoepelende, betekenisvolle beroepsrol "
+  },
+  {
+    "slug": "stap-04-deeltaken-per-kerntaak",
+    "title": "Stap 04: Deeltaken per Kerntaak",
+    "tags": [
+      "Opleiding"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
     "summary": ""
   },
   {
-    "slug": "tCriterium Gericht Interview CGI Ontwikkele",
-    "title": "Criterium Gericht Interview ontwikkelen",
+    "slug": "stap-05-prestaties-toetscriteria-op-eindniveau",
+    "title": "Stap 05: Prestaties & Toetscriteria op Eindniveau",
     "tags": [
-      "4o",
-      "_IPO03dwz1jzbMy-2lXR16TRwz4cXIYjJyvAeYw6Q_z09d3ZT8B0-BQy2GcQlI9M1tAkp4oXjvD_bSk0B21zTNDxXp-C-UUM-KMGWzOeFMCuYDeaIavl0EhCHxryq4DttrCD5SeSWGQ3enGv6ijkHy_F7Qcl_LpP6e4174gqNP5NVwGmuHU/w200-h200/Docent.png",
-      "Toetsing",
-      "AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.",
-      "uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.",
-      "toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.",
-      "uitvoer kritisch bevragen en verifiëren."
+      "Opleiding"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXhvV8InG-_IPO03dwz1jzbMy-2lXR16TRwz4cXIYjJyvAeYw6Q_z09d3ZT8B0-BQy2GcQlI9M1tAkp4oXjvD_bSk0B21zTNDxXp-C-UUM-KMGWzOeFMCuYDeaIavl0EhCHxryq4DttrCD5SeSWGQ3enGv6ijkHy_F7Qcl_LpP6e4174gqNP5NVwGmuHU/w200-h200/Docent.png",
-    "summary": ""
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Formuleer gedragsmatige, observeerbare criteria die kwaliteit, methodische verantwoording en zelfstandigheid expliciteren. "
   },
   {
-    "slug": "tadaptieve-toets-ai-act",
-    "title": "Adaptieve toets AI ACT",
+    "slug": "stap-06-opleidingsprogramma-toetsprogramma",
+    "title": "Stap 06: Opleidingsprogramma & Toetsprogramma",
     "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Toetsing"
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Geef per cursus aan: cursuscode, titel, kwartiel/semester, EC-omvang, gekoppelde deeltaken en strategische thema's. "
+  },
+  {
+    "slug": "stap-07-cursus-boksa-prestatie-indicatoren",
+    "title": "Stap 07: Cursus BOKSA & Prestatie-indicatoren",
+    "tags": [
+      "Cursus"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Cursus BOKSA & Prestatie-indicatoren genereren op basis van een landelijk opleidingsprofiel. "
+  },
+  {
+    "slug": "stap-08-toetsdossier-toetsplan-vereniging-hogescholen",
+    "title": "Stap 08: Toetsplan & toetsinstructie",
+    "tags": [
+      "Cursus"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
     "summary": ""
   },
   {
-    "slug": "tai-act - 0 Metin",
-    "title": "AI Act - 0 Meting ",
+    "slug": "stap-09-cursusprogramma-10-weekse-leerbogen",
+    "title": "Cursusprogramma ontwikkelen",
     "tags": [
-      "0 Meting ",
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-      "Toetsing",
-      "GO.-Raamwerk-AI-Geletterdheid-in-het-Onderwijs."
+      "Cursus"
+    ],
+    "image": "Cursus.png",
+    "summary": "Structureer de 10 weken: Weken 1 t/m 9 collegeweken/bijeenkomsten, "
+  },
+  {
+    "slug": "stap-10-les-leeractiviteiten-5-fasen-didactiek",
+    "title": "Leeractiviteiten ontwikkelen",
+    "tags": [
+      "Les"
+    ],
+    "image": "Les.png",
+    "summary": "Specificeer bij de leeractiviteiten: docentrol, actierol van de student en de gekoppelde prestatie-indicator(en). "
+  },
+  {
+    "slug": "stap-11-nvao-accreditatie-kwaliteitsborging",
+    "title": "Stap 11: NVAO Accreditatie & Kwaliteitsborging",
+    "tags": [
+      "Opleiding"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
+    "summary": "Geef per standaard: een beargumenteerd oordeel ( Goed / Voldoende ), sterke punten (good practices), ontwikkelpunten en de lijst met concrete bewijsstukken. "
   },
   {
-    "slug": "tai-resistente-toetsvormen-ontwerpe",
-    "title": "AI-resistente Toetsvormen Ontwerper",
+    "slug": "strategische-thema-s-destilleren-uit-beleids-visiedocumenten",
+    "title": "Strategische Thema's Destilleren uit Beleids- & Visiedocumenten",
     "tags": [
-      "resistente Toetsvormen Ontwerper",
-      "4o",
-      "UVqRd9OyYUoemI8nv7xSpBLFaGqZA-toYxegbhe87486qELf_-udGfDP5fB7H7LKRrxqRbeTqWUlTGyXrip53tLc63lcMdyaXOcdIWiKs433Z2tjU/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_36_34.png",
-      "Toetsing",
-      "gebruik. De gebruiker voert onderwerpen, leerdoelen en eventueel een Body of Knowledge, Skills and Attitudes (BoKSA) in. Als er geen BoKSA beschikbaar is, genereert de GPT een passend voorstel. Vervolgens stelt de GPT drie passende toetsvormen voor, elk gekoppeld aan een niveau van Miller's pyramid (know, know how, show how, do). De gebruiker kan een voorkeur aangeven, waarna de gekozen toetsvorm volledig wordt uitgewerkt. De GPT houdt rekening met kennis, vaardigheden en gedrag, en geeft zowel formatieve als summatieve toetsvoorstellen inclusief beoordelingsinformatie.",
-      "assessment op basis van groepsbijeenkomsten (Miller: show how)"
+      "Instelling"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6sR48hgfU4slu1HC2MUhRq6UASmpYQy_DrrAsUZEjCOSLSpdYvzXupyA8DfyD_0tRnIa6VgdPQ-UVqRd9OyYUoemI8nv7xSpBLFaGqZA-toYxegbhe87486qELf_-udGfDP5fB7H7LKRrxqRbeTqWUlTGyXrip53tLc63lcMdyaXOcdIWiKs433Z2tjU/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_36_34.png",
-    "summary": ""
-  },
-  {
-    "slug": "tai-toetsvorm-chec",
-    "title": "AI Toetsvorm Check",
-    "tags": [
-      "4o",
-      "GsFnF65JwQNyUvtiKDiYxvf9AlE322cH0UKj8Rpx9y3_2n3NEm0NuD3c4Z5hht7Oq79LSvBWauZXAYIpKkDFfEN9f9-wGkXsoiPGZ78xceQs5rpOtjREHj3XLQEwsYaMtPJ47iFyZa3QV_K8cUEHA_fSIFDUzy0Z6nuznMKpHsogg/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_40_22.png",
-      "Toetsing",
-      "tools steeds vaker worden ingezet in het onderwijs, groeit de behoefte aan toetsen die écht meten wat studenten zelf kunnen. De",
-      "bestendiger te maken — zonder onnodig vakjargon, maar mét onderwijskundige diepgang. Upload een document, stel een vraag of leg een toetscasus voor, en je krijgt een analyse die écht helpt.",
-      "assessments: deze GPT denkt met je mee. Want goed toetsen blijft mensenwerk — ook in een AI-tijdperk.",
-      "tijdperk?"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiP8EmlRu3pdli9x-GsFnF65JwQNyUvtiKDiYxvf9AlE322cH0UKj8Rpx9y3_2n3NEm0NuD3c4Z5hht7Oq79LSvBWauZXAYIpKkDFfEN9f9-wGkXsoiPGZ78xceQs5rpOtjREHj3XLQEwsYaMtPJ47iFyZa3QV_K8cUEHA_fSIFDUzy0Z6nuznMKpHsogg/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_40_22.png",
-    "summary": ""
-  },
-  {
-    "slug": "tentreetoets-ai-ac",
-    "title": "Entreetoets AI‑ACT",
-    "tags": [
-      "4o",
-      "kE8BP26cxDXSKXSmPvexYWLO1cC0v8sznqKVdaesq9Ua4QfTtGAjFqc-R1t2TdowU4-uTw8Qq0EfuAtYXJciFw65TTdINVDrYKDQfv3DWDkPdZf-fgvUP1bV82TBoIPAfod9trg5eF3hQCAbtmPj-2i_OE2UD2oAgbcnxY1o89oAKoR-WuYSI/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png",
-      "Toetsing"
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHP3tJq-kE8BP26cxDXSKXSmPvexYWLO1cC0v8sznqKVdaesq9Ua4QfTtGAjFqc-R1t2TdowU4-uTw8Qq0EfuAtYXJciFw65TTdINVDrYKDQfv3DWDkPdZf-fgvUP1bV82TBoIPAfod9trg5eF3hQCAbtmPj-2i_OE2UD2oAgbcnxY1o89oAKoR-WuYSI/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png",
-    "summary": ""
-  },
-  {
-    "slug": "tmeerkeuzevragen-ontwikkelen",
-    "title": "Meerkeuzevragen ontwikkelen",
-    "tags": [
-      "4o",
-      "xYIIWHfUHk6wP3pkaq1HyNJecWL5LnhT-9jrT9guO31BMRagXo0Zu2LStyHk_1tlhgf3inG6AHTHdze7pcUjxItmWM_8gqr4d3OtzmBUpC7_Xo89_4yV56fRtvgBHVm4Sk8KQH31puZEfYHfnwKDTE0NKYSUoYPdlwojnPo6nFGDxw/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_38_05.png",
-      "Toetsing",
-      "niveau als richtlijn voor het cognitieve niveau van de vraag. Dit resulteert in toetsvragen die nauw aansluiten op de beoogde leerresultaten en geschikt zijn voor summatieve toetsing binnen het HBO.",
-      "eisen."
-    ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtkI3frOujE2O6-xYIIWHfUHk6wP3pkaq1HyNJecWL5LnhT-9jrT9guO31BMRagXo0Zu2LStyHk_1tlhgf3inG6AHTHdze7pcUjxItmWM_8gqr4d3OtzmBUpC7_Xo89_4yV56fRtvgBHVm4Sk8KQH31puZEfYHfnwKDTE0NKYSUoYPdlwojnPo6nFGDxw/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_38_05.png",
-    "summary": ""
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5zbGVclpb8JxtoT3nPnAaFgT7C4L6A6lNZx4tDX3cLZaNpD3iv9QJRk9bpo4a02SRZFPrzfq9ndzEX0j1-oWKTrYksWcw8-5VRdi6S4gX7QsYLpSQenUBu1w38osEOcl6TIKca1z0jGlSG13nVpj7lOHLmbtmiY7lsHpG61Ok5PL3opKS1Klv_3GjBws/s1600/image.png",
+    "summary": "Als onderwijskundig adviseur Strategische Thema's Destilleren uit Beleids- & Visiedocumenten "
   },
   {
     "slug": "toets-items-genereren-voor-testvision",
     "title": "Toets items genereren voor Testvision",
     "tags": [
-      "4o",
-      "gmoAH5unLw0N4aYOHYSzMc5hLKzLoP-1BpQGOPwlsipiG8MPLSP3Ugl2z-g_Qg56T0ZDGZk-MHOcpx_skvGklSv7YOdwSPIE/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_38_05.png",
       "Toetsing"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCuMQd5D9bQSjWgrAaq_Wy8JbiMHdJdr_23aVDHZCJaew55cGzNtXr6Y47HA7mlyvvlgZiB80iIT9E0bBhWAJVdgMyGU-gmoAH5unLw0N4aYOHYSzMc5hLKzLoP-1BpQGOPwlsipiG8MPLSP3Ugl2z-g_Qg56T0ZDGZk-MHOcpx_skvGklSv7YOdwSPIE/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_38_05.png",
-    "summary": ""
+    "summary": "Deze prompt helpt docenten in het hoger beroepsonderwijs om gesloten toetsvragen te maken op basis van aangeleverde leerdoelen, inhoud en niveau. De gebruiker l"
   },
   {
     "slug": "toetsdossier-ontwikkelaar",
-    "title": "Toetsdossier ontwikkelaar",
+    "title": "Toetsplan ontwikkelaar",
     "tags": [
-      "4o",
-      "apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
       "Toetsing",
-      "uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.",
-      "toepassingen",
-      "toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.",
-      "uitvoer kritisch bevragen en verifiëren.",
-      "systemen en verantwoord daarmee omgaan.",
-      "ethiek?”"
+      "Opleiding"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
+    "summary": "Deze prompt ondersteunt onderwijsprofessionals in het HBO stap voor stap bij het opstellen van een volledig Toetsplan. Het proces is zorgvuldig opgebouwd, met d"
   },
   {
     "slug": "toetsontwikkelaar",
     "title": "Toetsontwikkelaar",
     "tags": [
-      "4o",
-      "MtcCjqx8_VjG7g/w200-h200/d91bb2f5-d232-4d88-9436-4cbfe8769681.png",
-      "Toetsing",
-      "output kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.",
-      "uitvoer kritisch bevragen en verifiëren."
+      "Toetsing"
     ],
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwkLNLVfrv5YUcvNAjblEoxTXxcZvW9HVTSMJNJz7jdar2xrVgV0xDKoyr5RZlPFvdrRDok4LWuvwEQSPdnTmFzpUc2LvATiTtCuUFijBVq1LlwGO3xHqeksnB6OTEKiW3I3ZiVbUSB2RoHhU6Ncmq9cV2_sqJGuDSODfQmvVNfTQ9-MtcCjqx8_VjG7g/w200-h200/d91bb2f5-d232-4d88-9436-4cbfe8769681.png",
-    "summary": ""
+    "image": "images/Toetsing.png",
+    "summary": "De prompt Toetsontwikkelaar helpt docenten en onderwijsprofessionals bij het ontwikkelen van toetsen voor het hoger beroepsonderwijs, specifiek op het niveau va"
   },
   {
     "slug": "toetsplan-ontwikkelen",
     "title": "Toetsplan ontwikkelen",
     "tags": [
-      "4o",
-      "juEVYxfdvJkbTCgHWOM9KiObLN4ghYv0bDGE-tBRquwWiP7JZnMZuxwc/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_36_18.png",
       "Toetsing",
-      "en toetsvisie van jouw instelling. Wat je nodig hebt is een concreet toetsidee of een bestaande toets die je wilt verbeteren. Het resultaat is een volledig, zorgvuldig opgebouwd toetsplan dat direct gebruikt kan worden in je onderwijspraktijk en eenvoudig te evalueren en bij te stellen is.",
-      "opleiding. De GPT start met de vraag naar het onderwerp, de context en de leerdoelen. Je geeft aan:",
-      "/taak analyse"
+      "Cursus"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRK58Koj_R2jNyQZNbYRKfp89s8Qriwf_LThgBh8bH1fNSsq3LMXTIP2F5A3diOvoYAFz5UWp3rP6e_tDJFsll7hgwnszJUZaPLKdVPBCg0Y4tfNl8mlyWJEwNqWh1oHfLHL-juEVYxfdvJkbTCgHWOM9KiObLN4ghYv0bDGE-tBRquwWiP7JZnMZuxwc/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_36_18.png",
-    "summary": ""
+    "summary": "De prompt \"Toetsplan ontwikkelen\" is ontwikkeld om docenten en toetsontwikkelaars in het hoger onderwijs stap voor stap te begeleiden bij het opstellen van een "
   },
   {
     "slug": "toetsvormen-ontwikkelen",
     "title": "Toetsvormen ontwikkelen",
     "tags": [
-      "4o",
-      "Pv_-9TIhqjD4G_QjygSkhFpcoGojkUEIvPx5oZn00H_PwdtZpjBhQPXAitptkL-kW4VVRzA/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_36_45.png",
       "Toetsing"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTtYZK3tzrKDQiqDz5A8Z3sfUU63aZAGfcJVQygTsVY5yzj4yt1tjiOwHQZAse9ywT4JPsQ4NnnsGAQDDfOYVhd6Rb_P7p78sqOswMP95uCEl7wzlgbWY-Pv_-9TIhqjD4G_QjygSkhFpcoGojkUEIvPx5oZn00H_PwdtZpjBhQPXAitptkL-kW4VVRzA/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_36_45.png",
-    "summary": ""
+    "summary": "De prompt met de naam Toetsvormen is speciaal ontwikkeld om docenten en onderwijsprofessionals in het hoger beroepsonderwijs te ondersteunen bij het kiezen en t"
   },
   {
     "slug": "toetsvormen-toegankelijkheid",
     "title": "Toetsvormen toegankelijkheid",
     "tags": [
-      "4o",
-      "PSDuZ1T8cIocM4BUhfjhbUah3fI5fFlREdlRD3oh7GxN2xp175mn9N2EiC22IKDgRfBfqmHs2LlDCwYAqEPTQhtU_wCGPOPYSsiPpHhxl43SFiBNVqRqB6WlAexTCYAYmLOll5fYX4YdWt1uv8-16hSKQHR-sV9SW-RmriBMlNDiTKrm4d9i8/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_37_55.png",
       "Toetsing"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOuyR9L-PSDuZ1T8cIocM4BUhfjhbUah3fI5fFlREdlRD3oh7GxN2xp175mn9N2EiC22IKDgRfBfqmHs2LlDCwYAqEPTQhtU_wCGPOPYSsiPpHhxl43SFiBNVqRqB6WlAexTCYAYmLOll5fYX4YdWt1uv8-16hSKQHR-sV9SW-RmriBMlNDiTKrm4d9i8/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_37_55.png",
-    "summary": ""
+    "summary": "De prompt \"Toetsvormen toegankelijkheid\" is ontworpen voor onderwijskundig adviseurs, toetsontwikkelaars en docenten die hun toetsen willen verbeteren op het ge"
   },
   {
     "slug": "toetsvormgenerator-ai-robuust",
     "title": "Toetsvormgenerator AI Robuust",
     "tags": [
-      "4o",
-      "dAx-9F1DasBw_1xnpsLW2ux1FO8Th0-4LfJj1i1EKvk2UKu9zC275ElOqLCjZVXyXjTV-DiIPHdbtZ9xuocaGkPEO7VU2weBO7YJlYARgJcrbyH9sA_4TKK9g00bP8y4nZr6b-dbBFRcJAmtgzw6xVm1Eeot9eWA8qxBSfRyWekiiQmf7zOjwMbA/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_40_22.png",
       "Toetsing"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiDz-dAx-9F1DasBw_1xnpsLW2ux1FO8Th0-4LfJj1i1EKvk2UKu9zC275ElOqLCjZVXyXjTV-DiIPHdbtZ9xuocaGkPEO7VU2weBO7YJlYARgJcrbyH9sA_4TKK9g00bP8y4nZr6b-dbBFRcJAmtgzw6xVm1Eeot9eWA8qxBSfRyWekiiQmf7zOjwMbA/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_40_22.png",
-    "summary": ""
+    "summary": "Ontwikkel alternatieve toetsvormen niet vatbaar voor generatieve AI "
+  },
+  {
+    "slug": "uitleg-over-een-lastig-begrip",
+    "title": "Uitleg over een lastig begrip",
+    "tags": [
+      "Voorbeeld",
+      "Student"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Uitleg over een lastig begrip "
+  },
+  {
+    "slug": "van-opleidingsprofiel-naar-kerntaken-deeltaken-en-prestaties",
+    "title": "Van opleidingsprofiel naar kerntaken, deeltaken en prestaties",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhApyVKtKfL7VUG-iWDhUa_MpYhpZed85bzl3dGVvGyq3MPvPvE5lFUriIZ9soqVcc7_Yp7267qureVggeOBO9GGdY3PP9LSGjaa0ePt4cxKdmd5Os0zAOEVjTwZDT2HoAokUzFGCQXpR6O1oLM3rhbiAN7f_4NQY92LGAHlhwrn3WeZB27eR9pEBGQ_As/w200-h200/Prestatie%20indicatoren.png",
+    "summary": "Deze prompt ondersteunt onderwijsprofessionals in het hoger beroepsonderwijs bij het vertalen van een opleidingsprofiel naar een gestructureerde set kerntaken, "
+  },
+  {
+    "slug": "werkvormen-ontwikkelen",
+    "title": "Werkvormen ontwikkelen",
+    "tags": [
+      "Les"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWmd3tiW2Pqx5r6Tqja0JV_nw2AuitW_lbDAAnPIj4ywxIs5uvEpSQJ88i38o8HVMpsW0tnlVmGKkcpJlAIzgEegTFXuUE_TZR0gLWmkXEKiPn1IVOUVq63Vvlw4EOzBgWYuSR-NRLihr-cNXVay5-CVGUWFofeaOqqVawpfPD5oKJFDPEyf0IlUz3JnQ/w200-h200/Documenten%20en%20Innovatie%20Idee%C3%ABn.png",
+    "summary": "De prompt werkvormen ontwikkelen ondersteunt docenten en onderwijskundigen in het ontwerpen van didactisch onderbouwde leeractiviteiten—gebaseerd op vooraf vast"
   }
 ]

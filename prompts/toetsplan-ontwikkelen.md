@@ -4,14 +4,32 @@ model: gpt-4o
 image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRK58Koj_R2jNyQZNbYRKfp89s8Qriwf_LThgBh8bH1fNSsq3LMXTIP2F5A3diOvoYAFz5UWp3rP6e_tDJFsll7hgwnszJUZaPLKdVPBCg0Y4tfNl8mlyWJEwNqWh1oHfLHL-juEVYxfdvJkbTCgHWOM9KiObLN4ghYv0bDGE-tBRquwWiP7JZnMZuxwc/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_36_18.png"
 tags:
   - "Toetsing"
+  - "Cursus"
 wat_doet_het: |
-  De GPT “Toetsplan ontwikkelen” is ontwikkeld om docenten en toetsontwikkelaars in het hoger onderwijs stap voor stap te begeleiden bij het opstellen van een compleet toetsplan. Deze digitale assistent helpt je om gestructureerd en doordacht te werk te gaan, door elk onderdeel van het toetsplan afzonderlijk te behandelen. Je krijgt bij iedere stap heldere uitleg, praktische suggesties en formats, zodat je nooit iets over het hoofd ziet. De werking is eenvoudig: je start met het onderwerp, de achtergrond en de leerdoelen van je toets, waarna de GPT je steeds begeleidt naar het volgende onderdeel, zoals de toetsvorm, studentinstructie, toetsmatrijs en beoordelingsformulier. Na elke stap wordt expliciet gevraagd of je akkoord bent, zodat je zeker weet dat alles klopt voordat je verdergaat. Het doel is om een toetsplan te maken dat voldoet aan de eisen van het hoger onderwijs en aansluit bij de onderwijs- en toetsvisie van jouw instelling. Wat je nodig hebt is een concreet toetsidee of een bestaande toets die je wilt verbeteren. Het resultaat is een volledig, zorgvuldig opgebouwd toetsplan dat direct gebruikt kan worden in je onderwijspraktijk en eenvoudig te evalueren en bij te stellen is.
+  De prompt "Toetsplan ontwikkelen" is ontwikkeld om docenten en toetsontwikkelaars in het hoger onderwijs stap voor stap te begeleiden bij het opstellen van een compleet toetsplan. Deze digitale assistent helpt je om gestructureerd en doordacht te werk te gaan, door elk onderdeel van het toetsplan afzonderlijk te behandelen. Je krijgt bij iedere stap heldere uitleg, praktische suggesties en formats, zodat je nooit iets over het hoofd ziet. De werking is eenvoudig: je start met het onderwerp, de achtergrond en de leerdoelen van je toets, waarna de prompt je steeds begeleidt naar het volgende onderdeel, zoals de toetsvorm, studentinstructie, toetsmatrijs en beoordelingsformulier. Na elke stap wordt expliciet gevraagd of je akkoord bent, zodat je zeker weet dat alles klopt voordat je verdergaat. Het doel is om een toetsplan te maken dat voldoet aan de eisen van het hoger onderwijs en aansluit bij de onderwijs- en toetsvisie van jouw instelling. Wat je nodig hebt is een concreet toetsidee of een bestaande toets die je wilt verbeteren. Het resultaat is een volledig, zorgvuldig opgebouwd toetsplan dat direct gebruikt kan worden in je onderwijspraktijk en eenvoudig te evalueren en bij te stellen is.
 voorbeeld: |
-  Stel, je wilt een toetsplan maken voor een module “Projectmanagement” in het derde jaar van een hbo-opleiding. De GPT start met de vraag naar het onderwerp, de context en de leerdoelen. Je geeft aan:
-  Onderwerp: Projectmanagement
-  Context: Derdejaarsstudenten HBO Bedrijfskunde
-  Leerdoelen: Studenten kunnen een projectplan opstellen, projectfasen benoemen en projectrisico’s analyseren.
-  De GPT begeleidt je vervolgens naar de volgende stap: het kiezen van een toetsvorm. Je krijgt uitleg over mogelijke toetsvormen, zoals een projectopdracht of een casustoets, en suggesties op basis van je eerder gegeven antwoorden. Na jouw akkoord ga je verder met de studentinstructie, waarbij de GPT een voorbeeldtekst aanbiedt. Zo werk je samen stap voor stap het hele toetsplan uit, tot en met de evaluatie en verbetervoorstellen.
+voorbeeld: |
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  1. Begrip van basisprincipes en technologieën van AI -Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.
+  2. Ontwikkelen van digitale vaardigheden en AI - Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.
+  3. Toepassen van generatieve AI in beroep -AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.
+  4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI - Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.
+  5. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  6. Innovatie met generatieve AI - AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.
+  7. Ontwikkelen en uitvoeren van visie en beleid - AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing.
 gespreksopeningen: |
   Start met het maken van een toetsplan
   Maak een toetsmatrijs

@@ -3,7 +3,7 @@ title: "Spel - IkGaOpBerenjacht"
 model: gpt-4o
 image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFFNUrV1ytmdNLwd3JGpT1hwqTOv69vhyC5KaoOryGzYe_i8JXZ-9K7xwRdmhAqWfHrLKLauOqfuq6N0hhqYMKIgnTML7zDDhrcfTZkieOaumdDvyus2HUHVdFJYjwb2vepBAL-BhDV0YqZEtxCdcwg6qvi_hUV_RH0Dm_bkaaZDeYBqsn5HG85Lg3oWM/w200-h200/Beren.png"
 tags:
-  - "Contentontwikkeling"
+  - "Voorbeeld"
   - "Voorbeeld"
 wat_doet_het: |
   Probeer de beren te vangen

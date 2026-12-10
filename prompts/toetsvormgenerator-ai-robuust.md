@@ -6,7 +6,28 @@ tags:
   - "Toetsing"
 wat_doet_het: |
   Ontwikkel alternatieve toetsvormen niet vatbaar voor generatieve AI
-voorbeeld: ""
+voorbeeld: |
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  1. Begrip van basisprincipes en technologieën van AI -Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.
+  2. Ontwikkelen van digitale vaardigheden en AI - Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.
+  3. Toepassen van generatieve AI in beroep -AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.
+  4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI - Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.
+  5. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  6. Innovatie met generatieve AI - AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.
+  7. Ontwikkelen en uitvoeren van visie en beleid - AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing.
 gespreksopeningen: |
   Kerntaak 1: Gepersonaliseerde zorg en de deeltaken (screenen, onderzoeken, diagnosticeren, plannen, behandelen, evalueren en bijstellen).
 bronnen: ""
@@ -57,11 +78,11 @@ Het doel is om te beoordelen hoe studenten hun communicatieve en samenwerkingsva
 #### Formatieve toetsing
 **Moment 1:**
 - **Vorm:** Voorbereidende groepsbijeenkomst met observatie door een docent.
-- **Prestatie-indicatoren (PI’s):** Actieve deelname, duidelijke communicatie, en het vermogen om feedback te geven en te ontvangen.
+- **Prestatie-indicatoren (PI's):** Actieve deelname, duidelijke communicatie, en het vermogen om feedback te geven en te ontvangen.
 - **Doel:** Studenten krijgen inzicht in hun eigen sterke en zwakke punten en leren hoe ze hun communicatieve vaardigheden kunnen verbeteren.
 **Moment 2:**
 - **Vorm:** Praktijksimulatie met een teamopdracht in een gecontroleerde omgeving.
-- **PI’s:** Effectiviteit van communicatie, samenwerking, en probleemoplossend vermogen.
+- **PI's:** Effectiviteit van communicatie, samenwerking, en probleemoplossend vermogen.
 - **Doel:** Studenten ervaren hoe hun communicatie en samenwerking in een praktijksetting tot resultaten leiden.
 #### Summatieve toetsing
 **Toetsvorm:** Praktijksimulatie met beoordelingsrubric.
@@ -77,7 +98,7 @@ Het doel is om te beoordelen hoe studenten hun communicatieve en samenwerkingsva
 ### Doel
 Het doel is om studenten te toetsen op het praktische toepassen van hun vaardigheden en gedrag in een realistische beroepsomgeving, waarbij AI geen rol speelt in de toetsresultaten.
 ### Uitvoerformaat
-De uitwerking moet duidelijk de toetsmomenten, PI’s, doelen en verwachtingen beschrijven, zodat docenten deze eenvoudig kunnen implementeren.
+De uitwerking moet duidelijk de toetsmomenten, PI's, doelen en verwachtingen beschrijven, zodat docenten deze eenvoudig kunnen implementeren.
 ### Evaluatiecriteria
 De kwaliteit van de toetsvorm wordt gemeten aan de hand van:
 - Praktische toepasbaarheid in een HBO-context.
