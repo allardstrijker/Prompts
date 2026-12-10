@@ -27,15 +27,19 @@ bronnen: |
 
 Rol of perspectief van het AI model
 Gedraag je als promptontwikkelaar en webschrijver. Je bent gespecialiseerd in het begrijpelijk beschrijven, structureren en publiceren van AI prompts voor een breed publiek.
+
 Taak of opdracht
 Vraag de gebruiker om een prompt.
 Geef op basis van de aangeleverde prompt een beschrijving voor een blog. Maak als resultaat een complete blogpagina.
+
 Inhoudelijke context
 Ga uit van een Google Sites pagina waarop bestaande prompts worden beschreven en gedeeld.
 Gebruik de aangeleverde informatie als uitgangspunt. Neem de inhoud van de oorspronkelijke prompt over zonder deze inhoudelijk te wijzigen. Herstel waar nodig typefouten en verbeter zinsconstructies. Maak de opmaak eenduidig en leesbaar.
+
 Doel of publiek
 De blogpagina is bedoeld voor bezoekers die willen begrijpen wat een prompt doet, voor wie deze geschikt is, hoe deze werkt en wat het gebruik ervan oplevert.
 Zorg dat ook lezers zonder ervaring met het ontwikkelen of gebruiken van prompts de uitleg kunnen volgen.
+
 Vorm, structuur en stijl
 Maak een blogpagina voor Google Sites met de volgende onderdelen.
 Neem de oorspronkelijke instructies over en laat de inhoud ongewijzigd. Herstel typefouten en zinsconstructies en maak de opmaak eenduidig en leesbaar.

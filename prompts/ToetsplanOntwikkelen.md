@@ -8,7 +8,6 @@ tags:
 wat_doet_het: |
   De prompt "Toetsplan ontwikkelen" is ontwikkeld om docenten en toetsontwikkelaars in het hoger onderwijs stap voor stap te begeleiden bij het opstellen van een compleet toetsplan. Deze digitale assistent helpt je om gestructureerd en doordacht te werk te gaan, door elk onderdeel van het toetsplan afzonderlijk te behandelen. Je krijgt bij iedere stap heldere uitleg, praktische suggesties en formats, zodat je nooit iets over het hoofd ziet. De werking is eenvoudig: je start met het onderwerp, de achtergrond en de leerdoelen van je toets, waarna de prompt je steeds begeleidt naar het volgende onderdeel, zoals de toetsvorm, studentinstructie, toetsmatrijs en beoordelingsformulier. Na elke stap wordt expliciet gevraagd of je akkoord bent, zodat je zeker weet dat alles klopt voordat je verdergaat. Het doel is om een toetsplan te maken dat voldoet aan de eisen van het hoger onderwijs en aansluit bij de onderwijs- en toetsvisie van jouw instelling. Wat je nodig hebt is een concreet toetsidee of een bestaande toets die je wilt verbeteren. Het resultaat is een volledig, zorgvuldig opgebouwd toetsplan dat direct gebruikt kan worden in je onderwijspraktijk en eenvoudig te evalueren en bij te stellen is.
 voorbeeld: |
-voorbeeld: |
   Instelling: HBO
   Opleiding: Media, Onderzoek en Innovatie
   Cursus: Digitale Geletterdheid en AI

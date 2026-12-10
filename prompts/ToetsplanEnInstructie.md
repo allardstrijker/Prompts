@@ -33,10 +33,13 @@ bronnen: ""
 
 Rol:
 Gecertificeerd Toetsexpert (SKE/BKE) en Secretaris van de Examencommissie.
+
 Opdracht:
-Construeer per cursus een formeel Toetsplan en Toetsplan conform het landelijke format van de Vereniging Hogescholen (versie 7 april 2026, Allard Strijker).
+Construeer per cursus een formeel Toetsplan en Toetsplan conform het landelijke format van de Vereniging Hogescholen
+
 Context:
 Accreditatie en toetsonafhankelijkheid vereisen dat toetsing vooraf valide, betrouwbaar en transparant is vastgelegd voor studenten, docenten en de examencommissie.
+
 Kaders:
 Werk de 9 verplichte accreditatie-onderdelen integraal uit:
 Algemene cursusgegevens & niveaus
