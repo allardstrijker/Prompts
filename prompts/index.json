@@ -313,10 +313,21 @@
     "summary": "Deze prompt transformeert de AI tot een adaptieve toetsapplicatie en toetsconstructieassistent voor het hbo (EQF 6). De applicatie neemt een kennistoets van zev"
   },
   {
+    "slug": "ToetsCasusOntwikkelen",
+    "title": "Casustoets ontwikkelen",
+    "tags": [
+      "Toetsing",
+      "Cursus"
+    ],
+    "image": "images/Toetsing.png",
+    "summary": "Helpt docenten om een casustoets te ontwikkelen op basis van cursusdoelen zoals prestatieindicatoren, toetscriteria. Ook wordt er een beoordelingsformulier gege"
+  },
+  {
     "slug": "ToetsCriteriumGerichtInterviewOntwikkelen",
     "title": "Criterium Gericht Interview ontwikkelen",
     "tags": [
-      "Toetsing"
+      "Toetsing",
+      "Cursus"
     ],
     "image": "images/Toetsing.png",
     "summary": "Helpt docenten om een CGI te ontwikkelen op basis van cursusdoelen zoals prestatieindicatoren, toetscriteria. Ook wordt er een beoordelingsformulier gegeven. "
