@@ -1,7 +1,7 @@
 ---
 title: "Lessenserie ontwikkelaar"
 model: gpt-4o
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhI20hVVxANgldDjEXMgefIZUCWwCAypho7JQD-NCbc6WuaZ7hIlFvWMQELFFEVKYSLv2p5uiE-klAzH_SWX4NaaZNfA1Usjiq3EYWG_rg1_22BDQLTX3fqbVbqe93xqVXOgR6EeiT_RSU6s0gCQ7Y4GleUmsrSbWTlAw6BUgy5K6f7k8ygz9CTxash7h4/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png"
+image: "images/Cursus.png"
 tags:
   - "Cursus"
 wat_doet_het: |

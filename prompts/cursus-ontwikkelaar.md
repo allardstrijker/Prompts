@@ -7,7 +7,6 @@ tags:
 wat_doet_het: |
   Deze prompt ontwikkelt een cursus op basis van onderwerpen.
 voorbeeld: |
-voorbeeld: |
   Instelling: HBO
   Opleiding: Media, Onderzoek en Innovatie
   Cursus: Digitale Geletterdheid en AI

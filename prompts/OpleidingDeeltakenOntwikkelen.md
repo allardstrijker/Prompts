@@ -12,10 +12,13 @@ bronnen: ""
 
 Rol:
 Curriculumbouwer en Werkvelddidacticus.
+
 Opdracht:
 Werk per kerntaak 2 tot 4 concrete deeltaken (DT x.1, DT x.2) uit die representatieve beroepssituaties beschrijven.
+
 Context:
 Een kerntaak is te omvangrijk om direct aan één cursus te koppelen. Deeltaken operationaliseren de kerntaak naar handelingsfasen (analyseren, ontwerpen, realiseren, evalueren, adviseren) in de beroepspraktijk.
+
 Kaders:
 Formuleer in actieve werkwoorden met een concreet contextueel beroepsproduct of resultaat.
 Kenmerk elke deeltaak met een Zelcom-complexiteitsniveau.
