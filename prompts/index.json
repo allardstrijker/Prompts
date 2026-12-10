@@ -222,15 +222,6 @@
     "summary": "Help mij een agenda voor een projectoverleg op te stellen. "
   },
   {
-    "slug": "LesRollenspel online-coach-saxi-studentcoach",
-    "title": "Rollenspel - Studiecoach sAxI",
-    "tags": [
-      "Les"
-    ],
-    "image": "images/Les.png",
-    "summary": "sAxI_Studentcoach is een empathische AI-coach die speciaal ontwikkeld is voor studenten van Saxion Hogeschool. Deze coach richt zich op het verbeteren van het w"
-  },
-  {
     "slug": "LesRollenspel-ai-fysiotherapeut",
     "title": "Rollenspel - AI Fysiotherapeut",
     "tags": [
@@ -240,7 +231,7 @@
     "summary": "De  prompt “AI Fysiotherapeut” ondersteunt gebruikers bij het simuleren van een consult met een fysiotherapeut. Deze digitale assistent is gericht op het opstel"
   },
   {
-    "slug": "LesRollenspel-functionaris-politie-sdg-s",
+    "slug": "LesRollenspelFunctionarisPolitieSDG",
     "title": "Rollenspel - Functionaris politie SDG's",
     "tags": [
       "Onderwijs",
@@ -248,6 +239,15 @@
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
     "summary": "Deze GPT gaat in gesprek als beleidsfunctionaris duurzaamheid van de politie in Deventer "
+  },
+  {
+    "slug": "LesRollenspelOnlineCoachStudentcoach",
+    "title": "Rollenspel - Studiecoach sAxI",
+    "tags": [
+      "Les"
+    ],
+    "image": "images/Les.png",
+    "summary": "sAxI_Studentcoach is een empathische AI-coach die speciaal ontwikkeld is voor studenten van Saxion Hogeschool. Deze coach richt zich op het verbeteren van het w"
   },
   {
     "slug": "LesWerkvormenOntwikkelen",
@@ -331,7 +331,7 @@
     "summary": "Deze prompt ondersteunt onderwijsprofessionals in het hoger beroepsonderwijs bij het vertalen van een opleidingsprofiel naar een gestructureerde set kerntaken, "
   },
   {
-    "slug": "ToetsAdaptieve-toets-ai-act",
+    "slug": "ToetsAdaptieveToetsAIAct",
     "title": "Adaptieve toets AI ACT",
     "tags": [
       "Toetsing"
@@ -349,7 +349,7 @@
     "summary": "Helpt docenten om een CGI te ontwikkelen op basis van cursusdoelen zoals prestatieindicatoren, toetscriteria. Ook wordt er een beoordelingsformulier gegeven. "
   },
   {
-    "slug": "ToetsEntreetoets-ai-act",
+    "slug": "ToetsEntreetoetsAIAct",
     "title": "Entreetoets AI‑ACT",
     "tags": [
       "Toetsing"
