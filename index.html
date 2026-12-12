@@ -4,9 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Prompt Bibliotheek</title>
-  <link rel="stylesheet" href="style.css?v=70gemini">
-  <script src="vendor/marked.min.js"></script>
-  <script src="vendor/purify.min.js"></script>
+  <link rel="stylesheet" href="style.css?v=71md">
   <script src="vendor/mammoth.browser.min.js"></script>
   <script>if(location.protocol==='file:')document.write('<script src="lokaal.js"><\/script>')</script>
 </head>
@@ -63,12 +61,13 @@
         </div>
       </div>
       <div class="weergave" role="group" aria-label="Weergave van de prompt">
-        <button id="bron" aria-pressed="true" onclick="toonTekst(false)">Markdown bewerken</button>
-        <button id="lees" aria-pressed="false" onclick="toonTekst(true)">Opgemaakte tekst</button>
+        <button id="lees" aria-pressed="true" onclick="toonTekst(true)">Opgemaakte tekst</button>
+        <button id="bron" aria-pressed="false" onclick="toonTekst(false)">Markdown bewerken</button>
       </div>
-      <article id="weergave" aria-label="Opgemaakte prompt" class="hidden"></article>
+      
       <div role="status" id="melding"></div>
-      <textarea aria-label="Promptsjabloon" id="prompt-editor" class="code" oninput="pasHoogteAan(this)"></textarea>
+      <article id="weergave" aria-label="Opgemaakte prompt"></article>
+      <textarea aria-label="Promptsjabloon" id="prompt-editor" class="code hidden" oninput="pasHoogteAan(this)"></textarea>
 
       <div style="margin-top: 1rem;">
         <label class="btn-sec" style="display:inline-block;">
@@ -141,7 +140,7 @@
   </div>
 </div>
 
-<script src="app.js?v=70gemini"></script>
+<script src="app.js?v=71md"></script>
 <dialog id="handmatig"><h3>Handmatig kopiëren</h3><p>De browser blokkeert automatisch kopiëren. Gebruik Ctrl+C, Cmd+C of kies Kopieer op je telefoon.</p><textarea aria-label="Tekst om te kopiëren" readonly rows="9"></textarea><form method="dialog"><button class="btn">Sluiten</button></form></dialog>
 </body>
 </html>

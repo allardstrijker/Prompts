@@ -119,3 +119,15 @@ dialog::backdrop {background:#15193899}
 #detail-voorbeeld{white-space:normal;line-height:1.42}
 #detail-voorbeeld strong{color:#253976}
 textarea.code{line-height:1.38}
+
+#weergave {font-size:1rem;line-height:1.48;color:#24354a}
+#weergave h1 {font-size:1.5rem;line-height:1.2;color:#13263e;letter-spacing:-.025em}
+#weergave h2 {font-size:1.13rem;line-height:1.32;margin:.95em 0 0;color:#324799}
+#weergave :is(h3,h4){color:#1e3551;line-height:1.4}
+#weergave li::marker{color:#384caa;font-weight:700}
+#weergave :is(ul,ol){padding-left:1.4rem}
+#weergave :is(pre,code),#weergave pre * {font-family:ui-monospace,Consolas,monospace;font-size:.9rem}
+#weergave blockquote{margin:.35em 0;padding-left:.8em;border-left:3px solid #acb8ea}
+#weergave th{background:#eef2ff;text-align:left}
+#weergave tbody tr:nth-child(even){background:#f8fafc}
+#weergave a{color:#304aad;text-decoration:underline}
