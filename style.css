@@ -93,3 +93,48 @@ textarea.code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consol
   .workspace, .workspace.sidebar-collapsed { grid-template-columns: 1fr; }
   .col-sidebar { position: static; max-height: 320px; }
 }
+.workspace {grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr)}
+.workspace.sidebar-collapsed {grid-template-columns:repeat(2,minmax(0,1fr))}
+.acties {display:flex;flex-wrap:wrap;gap:.5rem}
+#melding:not(:empty){color:#195749;background:#e4f6ef;padding:.65rem;margin-bottom:.75rem;border-radius:.5rem}
+dialog {width:min(92vw,640px);border:none;border-radius:12px}
+dialog::backdrop {background:#15193899}
+.btn:disabled {opacity:.55;cursor:wait}
+#detail-voorbeeld p{margin:0}
+@media(max-width:1024px){.workspace,.workspace.sidebar-collapsed{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){header{position:static;padding:.75rem}.workspace{padding:.75rem}.panel{padding:.8rem}.detail-header-bar{flex-wrap:wrap}.acties{width:100%}.acties button{flex:auto;min-height:44px}.col-center,.col-right,.col-sidebar{min-width:0}}
+
+.weergave{display:inline-flex;flex-wrap:wrap;background:#eef2f8;padding:4px;border-radius:10px;margin-bottom:.75rem;gap:3px}
+.weergave button{border:0;border-radius:7px;background:transparent;color:#334155;cursor:pointer;font-size:.88rem;font-weight:600;padding:.6rem .8rem}
+.weergave button[aria-pressed=true]{color:white;background:#4338ca}
+#weergave{overflow-wrap:anywhere;line-height:1.42;font-size:.96rem}
+#weergave h1{font-size:1.25rem;margin:0}
+#weergave h2{font-size:1.08rem;margin:1em 0 0;color:#253976}
+#weergave h3,#weergave h4{font-size:1rem;margin:.25rem 0 0}
+#weergave :is(p,ol,ul,li),#detail-voorbeeld p{margin:0}
+#weergave :is(ul,ol){padding-left:1.45rem}
+#weergave table{border-collapse:collapse;display:block;overflow:auto}
+#weergave :is(th,td){border:1px solid #d5dfea;text-align:left;padding:.25rem .4rem}
+#weergave pre,#detail-voorbeeld pre{overflow:auto;white-space:pre;background:#edf2f7;padding:.45rem;margin:.2rem 0}
+#detail-voorbeeld{white-space:normal;line-height:1.42}
+#detail-voorbeeld strong{color:#253976}
+textarea.code{line-height:1.38}
+
+#weergave {font-size:1rem;line-height:1.48;color:#24354a}
+#weergave h1 {font-size:1.5rem;line-height:1.2;color:#13263e;letter-spacing:-.025em}
+#weergave h2 {font-size:1.13rem;line-height:1.32;margin:.95em 0 0;color:#324799}
+#weergave :is(h3,h4){color:#1e3551;line-height:1.4}
+#weergave li::marker{color:#384caa;font-weight:700}
+#weergave :is(ul,ol){padding-left:1.4rem}
+#weergave :is(pre,code),#weergave pre * {font-family:ui-monospace,Consolas,monospace;font-size:.9rem}
+#weergave blockquote{margin:.35em 0;padding-left:.8em;border-left:3px solid #acb8ea}
+#weergave th{background:#eef2ff;text-align:left}
+#weergave tbody tr:nth-child(even){background:#f8fafc}
+#weergave a{color:#304aad;text-decoration:underline}
+
+#detail-voorbeeld{max-height:68vh;overflow:auto}#detail-voorbeeld table{display:block;overflow:auto;font-size:.83rem}#detail-voorbeeld td,#detail-voorbeeld th{border:1px solid #cbd5e1;padding:.2rem}
+
+.zoekregel{display:flex;gap:.45rem;width:100%}
+#zoekbalk{flex:1;min-width:0;padding:.65rem;border:1px solid #cbd5e1;border-radius:8px;font-size:1rem}
+#aantal{font-size:.85rem;color:#475569;margin:.45rem 0}
+#prompts-menu .btn-sec{display:block;margin-top:.7rem}
