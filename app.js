@@ -1,16 +1,21 @@
-if (window.pdfjsLib) {
-  pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cloudflare.com';
+let sleutel='', voorbeeldTekst='', geladen=false, bezig=false, lezen=false, versie=0, bestandVersie=0;
+const el=id=>document.getElementById(id);
+function knoppen(){
+  for(const id of ['kopie','kopie-plus','uitvoer-knop','uitvoer-plus']){
+    el(id).disabled=!geladen || lezen || (id.endsWith('plus') && !voorbeeldTekst) || (bezig && id.startsWith('uitvoer'));
+  }
 }
+function meld(bericht){el('melding').textContent=bericht}
 let allePrompts = [], gefilterdePrompts = [], actieveTag = 'Alles', huidigeSlug = '', geextraheerdeBestandstekst = '', gesprekBerichten = [];
 
 function renderMd(txt) {
-  return window.marked ? marked.parse(txt) : txt.replace(/\n/g, '<br>');
+  return window.marked && window.DOMPurify ? DOMPurify.sanitize(marked.parse(txt)) : txt.replaceAll('&','&amp;').replaceAll('<','&lt;').replace(/\n/g, '<br>');
 }
 
 window.addEventListener('DOMContentLoaded', async () => {
   updateApiStatus();
   try {
-    const res = await fetch('prompts/index.json');
+    const res = window.lokaleSite ? Response.json(lokaleSite.index) : await fetch('prompts/index.json',{cache:'no-cache'});
     if (!res.ok) throw new Error('HTTP ' + res.status);
     allePrompts = await res.json();
     gefilterdePrompts = [...allePrompts].sort((a, b) => a.title.localeCompare(b.title));
@@ -36,7 +41,7 @@ function toggleZijbalk() {
 }
 
 function updateApiStatus() {
-  const key = localStorage.getItem('openai_api_key');
+  const key = sleutel;
   const badge = document.getElementById('api-status');
   if (key && key.startsWith('sk-')) {
     badge.textContent = '✓ API-key actief';
@@ -50,7 +55,7 @@ function updateApiStatus() {
 }
 
 function openApiModal() {
-  document.getElementById('api-key-veld').value = localStorage.getItem('openai_api_key') || '';
+  document.getElementById('api-key-veld').value = sleutel || '';
   document.getElementById('api-modal').classList.remove('hidden');
 }
 
@@ -60,8 +65,7 @@ function sluitApiModal() {
 
 function slaApiKeyOp() {
   const val = document.getElementById('api-key-veld').value.trim();
-  if (val) localStorage.setItem('openai_api_key', val);
-  else localStorage.removeItem('openai_api_key');
+  sleutel=val; document.getElementById('api-key-veld').value='';
   updateApiStatus();
   sluitApiModal();
 }
@@ -186,6 +190,12 @@ function pasHoogteAan(el) {
   el.style.height = (el.scrollHeight + 8) + 'px';
 }
 async function openPrompt(slug) {
+  const id=++versie;
+  bestandVersie++;
+  geladen=lezen=bezig=false;
+  voorbeeldTekst='';
+  knoppen();
+  meld('Prompt laden…');
   huidigeSlug = slug;
   const meta = allePrompts.find(p => p.slug === slug);
   if (!meta) return;
@@ -195,13 +205,16 @@ async function openPrompt(slug) {
   });
   bijwerkenNavKnoppen();
 
-  const res = await fetch('prompts/' + slug + '.md');
-  if (!res.ok) {
-    alert('Bestand prompts/' + slug + '.md is nog niet beschikbaar.');
+  let mdTekst;
+  try {
+    const res=window.lokaleSite ? new Response(lokaleSite.teksten[slug]) : await fetch('prompts/'+encodeURIComponent(slug)+'.md',{cache:'no-cache'});
+    if(!res.ok) throw Error();
+    mdTekst=(await res.text()).replace(/\r\n/g,'\n');
+  } catch {
+    if(id===versie) meld('Laden mislukt. Kies de prompt opnieuw.');
     return;
   }
-  const mdTekst = await res.text().then(t => t.replace(/\r\n/g, '\n'));
-  
+  if(id!==versie) return;
   let fm = '';
   let body = mdTekst;
   if (mdTekst.startsWith('---\n')) {
@@ -265,6 +278,10 @@ async function openPrompt(slug) {
   document.getElementById('detail-uitleg').innerHTML = renderMd(uitleg);
   const editorEl = document.getElementById('prompt-editor');
   editorEl.value = sjabloon;
+  voorbeeldTekst=voorbeeld.trim();
+  geladen=true;
+  knoppen();
+  meld('');
 
   toggleSectie('blok-bronnen', 'detail-bronnen', bronnen);
   toggleSectie('blok-voorbeeld', 'detail-voorbeeld', voorbeeld);
@@ -309,7 +326,10 @@ function toggleSectie(blokId, inhoudId, tekst) {
 }
 
 async function verwerkBestanden(event) {
-  const files = event.target.files;
+  const files = Array.from(event.target.files);
+  const nr=++bestandVersie;
+  geextraheerdeBestandstekst='';
+  lezen=!!files.length;knoppen();
   const statusEl = document.getElementById('bestand-status');
   if (!files.length) {
     geextraheerdeBestandstekst = '';
@@ -317,10 +337,13 @@ async function verwerkBestanden(event) {
     return;
   }
   statusEl.textContent = 'Bestanden uitlezen...';
+  try {
   let teksten = [];
   for (const file of files) {
     const naam = file.name.toLowerCase();
-    if (naam.endsWith('.pdf') && window.pdfjsLib) {
+    if (naam.endsWith('.pdf')) {
+      const pdfjsLib=await import('./vendor/pdf.min.mjs');
+      pdfjsLib.GlobalWorkerOptions.workerSrc=new URL('vendor/pdf.worker.min.mjs',location.href).href;
       const pdf = await pdfjsLib.getDocument({ data: await file.arrayBuffer() }).promise;
       let t = '';
       for (let i = 1; i <= pdf.numPages; i++) {
@@ -328,50 +351,65 @@ async function verwerkBestanden(event) {
         t += c.items.map(x => x.str).join(' ') + '\n';
       }
       teksten.push('--- BESTAND: ' + file.name + ' ---\n' + t);
-    } else if (naam.endsWith('.docx') && window.mammoth) {
+    } else if (naam.endsWith('.docx')) {
       const res = await mammoth.extractRawText({ arrayBuffer: await file.arrayBuffer() });
       teksten.push('--- BESTAND: ' + file.name + ' ---\n' + res.value);
     } else {
       teksten.push('--- BESTAND: ' + file.name + ' ---\n' + await file.text());
     }
   }
+  if(nr!==bestandVersie)return;
   geextraheerdeBestandstekst = teksten.join('\n\n');
   statusEl.textContent = '✓ ' + files.length + ' bestand(en) klaar om mee te sturen.';
+  } catch {
+    if(nr===bestandVersie)statusEl.textContent='Bestand niet ingelezen. Gebruik voor PDF de website via HTTPS. Er zijn geen bijlagen toegevoegd.';
+  } finally {if(nr===bestandVersie){lezen=false;knoppen()}}
 }
 
-function bouwVolledigePromptTekst() {
+function bouwVolledigePromptTekst(metVoorbeeld=false) {
   let p = document.getElementById('prompt-editor').value.trim();
+  if(metVoorbeeld && voorbeeldTekst) p+='\n\n## Voorbeeldinvoer\n\n'+voorbeeldTekst;
   const extra = document.getElementById('extra-input').value.trim();
   if (extra) p += '\n\n### Aanvullende input:\n' + extra;
   if (geextraheerdeBestandstekst) p += '\n\n### Bijgevoegde documenten:\n' + geextraheerdeBestandstekst;
   return p;
 }
 
-function kopieerPrompt() {
-  navigator.clipboard.writeText(bouwVolledigePromptTekst());
-  alert('Prompt gekopieerd!');
-}
-
-function kopieerResultaat() {
-  const laatst = [...gesprekBerichten].reverse().find(m => m.role === 'assistant');
-  if (laatst) {
-    navigator.clipboard.writeText(laatst.content);
-    alert('Antwoord gekopieerd!');
+async function kopieer(tekst,bericht){
+  if(!tekst.trim()){meld('Er is geen tekst om te kopiëren.');return}
+  try {
+    await navigator.clipboard.writeText(tekst);
+  } catch {
+    const dialoog=el('handmatig'), veld=dialoog.querySelector('textarea');
+    veld.value=tekst;
+    dialoog.showModal();
+    veld.focus();veld.select();veld.setSelectionRange(0,tekst.length);
+    try {if(!document.execCommand('copy'))return} catch {return}
+    dialoog.close();
   }
+  meld(bericht);
 }
-
-async function voerPromptUit() {
-  if (!localStorage.getItem('openai_api_key')) {
+function kopieerPrompt(metVoorbeeld=false){
+  return kopieer(bouwVolledigePromptTekst(metVoorbeeld),metVoorbeeld?'Prompt met voorbeeld gekopieerd.':'Prompt gekopieerd.');
+}
+function kopieerResultaat(){
+  const laatst=[...gesprekBerichten].reverse().find(m=>m.role==='assistant');
+  if(laatst)return kopieer(laatst.content,'Antwoord gekopieerd.');
+}
+async function voerPromptUit(metVoorbeeld=false) {
+  if(bezig || lezen || !geladen)return;
+  if (!sleutel) {
     openApiModal();
     return;
   }
-  gesprekBerichten = [{ role: 'user', content: bouwVolledigePromptTekst() }];
+  gesprekBerichten = [{ role: 'user', content: bouwVolledigePromptTekst(metVoorbeeld) }];
   document.getElementById('resultaat-kaart').classList.remove('hidden');
   document.getElementById('chat-geschiedenis').innerHTML = '';
   await stuurNaarOpenAI();
 }
 
 async function stuurVervolgvraag() {
+  if(bezig)return;
   const el = document.getElementById('vervolg-input');
   const tekst = el.value.trim();
   if (!tekst) return;
@@ -387,9 +425,7 @@ async function stuurVervolgvraag() {
 }
 
 async function stuurNaarOpenAI() {
-  const knop = document.getElementById('uitvoer-knop');
-  knop.disabled = true;
-  knop.textContent = '⏳ Bezig...';
+  const id=versie; bezig=true; knoppen();
   
   const laadP = document.createElement('p');
   laadP.textContent = 'AI denkt na...';
@@ -397,11 +433,11 @@ async function stuurNaarOpenAI() {
   document.getElementById('chat-geschiedenis').appendChild(laadP);
 
   try {
-    const res = await fetch('https://openai.com', {
+    const res = await fetch('https://api.openai.com/v1/chat/completions', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'Authorization': 'Bearer ' + localStorage.getItem('openai_api_key')
+        'Authorization': 'Bearer ' + sleutel
       },
       body: JSON.stringify({
         model: document.getElementById('model-keuze').value,
@@ -409,6 +445,7 @@ async function stuurNaarOpenAI() {
       })
     });
     const data = await res.json();
+    if(id!==versie)return;
     laadP.remove();
     if (data.error) throw new Error(data.error.message);
     const antw = data.choices[0].message.content;
@@ -419,6 +456,7 @@ async function stuurNaarOpenAI() {
     aiDiv.innerHTML = renderMd(antw);
     document.getElementById('chat-geschiedenis').appendChild(aiDiv);
   } catch (e) {
+    if(id!==versie)return;
     laadP.remove();
     const errDiv = document.createElement('div');
     errDiv.className = 'chat-ai';
@@ -426,7 +464,6 @@ async function stuurNaarOpenAI() {
     errDiv.textContent = 'Fout: ' + e.message;
     document.getElementById('chat-geschiedenis').appendChild(errDiv);
   } finally {
-    knop.disabled = false;
-    knop.textContent = '▶ Uitvoeren met AI';
+    if(id===versie){bezig=false;knoppen()}
   }
 }

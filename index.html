@@ -4,10 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Prompt Bibliotheek</title>
-  <link rel="stylesheet" href="style.css?v=3">
-  <script src="https://jsdelivr.net"></script>
-  <script src="https://cloudflare.com"></script>
-  <script src="https://cloudflare.com"></script>
+  <link rel="stylesheet" href="style.css?v=68b">
+  <script src="vendor/marked.min.js"></script>
+  <script src="vendor/purify.min.js"></script>
+  <script src="vendor/mammoth.browser.min.js"></script>
+  <script>if(location.protocol==='file:')document.write('<script src="lokaal.js"><\/script>')</script>
 </head>
 <body>
 
@@ -56,9 +57,13 @@
     <div class="panel">
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem; flex-wrap:wrap; gap:0.5rem;">
         <h3 style="margin:0;">Promptsjabloon</h3>
-        <button class="btn-sec" onclick="kopieerPrompt()">📋 Kopieer voor ChatGPT</button>
+        <div class="acties">
+          <button class="btn-sec" id="kopie" disabled onclick="kopieerPrompt()">Kopieer prompt</button>
+          <button class="btn" id="kopie-plus" disabled onclick="kopieerPrompt(true)">Kopieer met voorbeeld</button>
+        </div>
       </div>
-      <textarea id="prompt-editor" class="code" oninput="pasHoogteAan(this)"></textarea>
+      <div role="status" id="melding"></div>
+      <textarea aria-label="Promptsjabloon" id="prompt-editor" class="code" oninput="pasHoogteAan(this)"></textarea>
 
       <div style="margin-top: 1rem;">
         <label class="btn-sec" style="display:inline-block;">
@@ -84,14 +89,15 @@
           <option value="gpt-4o-mini">Model: GPT-4o-mini (Snel)</option>
           <option value="o3-mini">Model: o3-mini</option>
         </select>
-        <button id="uitvoer-knop" class="btn" onclick="voerPromptUit()">▶ Uitvoeren met AI</button>
+        <button disabled id="uitvoer-knop" class="btn" onclick="voerPromptUit()">Uitvoeren met AI</button>
+        <button id="uitvoer-plus" class="btn" disabled onclick="voerPromptUit(true)">Uitvoeren met voorbeeld</button>
       </div>
     </div>
 
     <div id="resultaat-kaart" class="panel hidden">
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
         <h3 style="margin:0;">Resultaat</h3>
-        <button class="btn-sec" onclick="kopieerResultaat()">📋 Kopieer antwoord</button>
+        <button class="btn-sec" onclick="kopieerResultaat()">Kopieer antwoord</button>
       </div>
       <div id="chat-geschiedenis"></div>
       <div style="display:flex; gap:0.5rem; margin-top:0.75rem;">
@@ -122,15 +128,16 @@
 <div id="api-modal" class="modal-bg hidden">
   <div class="modal">
     <h3 style="margin-top:0;">OpenAI API-sleutel instellen</h3>
-    <p style="font-size:0.88rem; color:#64748b;">Wordt alleen lokaal in je eigen browser opgeslagen.</p>
+    <p style="font-size:0.88rem; color:#64748b;">Gebruik alleen je eigen sleutel. Deze blijft in het geheugen tot je de pagina sluit of vernieuwt. Bij uitvoeren gaan de prompt, je invoer en bijlagen naar OpenAI. Gebruik geen persoonsgegevens.</p>
     <input type="password" id="api-key-veld" placeholder="sk-...">
     <div style="display:flex; justify-content:flex-end; gap:0.5rem; margin-top:1rem;">
       <button class="btn-sec" onclick="sluitApiModal()">Annuleren</button>
-      <button class="btn" onclick="slaApiKeyOp()">Opslaan</button>
+      <button class="btn" onclick="slaApiKeyOp()">Toepassen</button>
     </div>
   </div>
 </div>
 
-<script src="app.js?v=3"></script>
+<script src="app.js?v=68b"></script>
+<dialog id="handmatig"><h3>Handmatig kopiëren</h3><p>De browser blokkeert automatisch kopiëren. Gebruik Ctrl+C, Cmd+C of kies Kopieer op je telefoon.</p><textarea aria-label="Tekst om te kopiëren" readonly rows="9"></textarea><form method="dialog"><button class="btn">Sluiten</button></form></dialog>
 </body>
 </html>

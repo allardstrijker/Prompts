@@ -93,3 +93,13 @@ textarea.code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consol
   .workspace, .workspace.sidebar-collapsed { grid-template-columns: 1fr; }
   .col-sidebar { position: static; max-height: 320px; }
 }
+.workspace {grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr)}
+.workspace.sidebar-collapsed {grid-template-columns:repeat(2,minmax(0,1fr))}
+.acties {display:flex;flex-wrap:wrap;gap:.5rem}
+#melding:not(:empty){color:#195749;background:#e4f6ef;padding:.65rem;margin-bottom:.75rem;border-radius:.5rem}
+dialog {width:min(92vw,640px);border:none;border-radius:12px}
+dialog::backdrop {background:#15193899}
+.btn:disabled {opacity:.55;cursor:wait}
+#detail-voorbeeld p{margin:0}
+@media(max-width:1024px){.workspace,.workspace.sidebar-collapsed{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){header{position:static;padding:.75rem}.workspace{padding:.75rem}.panel{padding:.8rem}.detail-header-bar{flex-wrap:wrap}.acties{width:100%}.acties button{flex:auto;min-height:44px}.col-center,.col-right,.col-sidebar{min-width:0}}
