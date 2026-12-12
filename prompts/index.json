@@ -1,131 +1,168 @@
 [
   {
     "slug": "ContentIconMaken",
-    "title": "Icon generator",
+    "title": "Een icoon voor lesmateriaal ontwerpen",
     "tags": [
       "Voorbeeld"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4tYfljmihIlhbIJ7lZrpfaibKlXu6zjgvAp1weqt5mWnPU8jtQzpVPjRZcgY_CYTtcG8UGabNqkrcGBKjSYC1laG_4p-TEAJ694TnLqClZV3QrdlRg6sIYD3hCW08VfnHl24IJYFAlm0isthnV_dCMLEckWtgS8beRe3QfElRH9h4aEQtNw9OknKDuRQ/w200-h200/Designer.png",
-    "summary": "Een icon genreren volgens een strak patroon "
+    "summary": "Ontwerpt een herkenbaar en visueel consistent icoon voor een cursus, les, onderwerp of leeractiviteit volgens een vaste grafische stijl. "
+  },
+  {
+    "slug": "CursusAlgemeneVaardigheden",
+    "title": "Algemene vaardigheden in het hbo uitleggen",
+    "tags": [
+      "Instelling"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Schrijft een webpagina over het belang en de toepassing van een algemene vaardigheid in studie en beroep. "
   },
   {
     "slug": "CursusBOKSA",
-    "title": "Cursus BOKSA & Prestatie-indicatoren",
+    "title": "BOKSA en prestatiecriteria uitwerken",
     "tags": [
       "Cursus"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Cursus BOKSA & Prestatie-indicatoren genereren op basis van een landelijk opleidingsprofiel. "
+    "summary": "Vertaalt opleidingsdoelen naar benodigde kennis, vaardigheden en attitudes (BOKSA) en formuleert bijbehorende toetsbare prestatiecriteria. "
   },
   {
     "slug": "CursusDoelenOntwikkelen",
-    "title": "Cursus BOKSA & Prestatie-indicatoren",
+    "title": "Cursusdoelen uit deeltaken afleiden",
     "tags": [
-      "Opleiding"
+      "Cursus"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Cursus BOKSA & Prestatie-indicatoren genereren op basis van een landelijk opleidingsprofiel. "
+    "summary": "Ontwikkelt concrete en toetsbare cursusdoelen op basis van deeltaken, beroepsprestaties en de benodigde kennis, vaardigheden en attitudes. "
   },
   {
     "slug": "CursusHBOOntwikkelen",
-    "title": "Onderwijskundig ontwerper en docent",
+    "title": "Een hbo module van vijf studiepunten ontwerpen",
     "tags": [
       "Cursus"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgm8QP30Buo8H0UGd3PWjk_nX69ZpK5Bo-3xyerI39NfHSVBdE3PHR81SaJqHkZN0_l7FgmhSlewZlO9w9z4RmzGdRQkoXz-1vcCpOVIsgq1G7t_6Ehb8MQQlDBlQj8mE4l1q0bKrhxyN9JIMtol7fxj2iNApZlkTuDgMuWH5z_ZIsbX0eJs1dLXmFr1cM/w200-h200/Docent.png",
-    "summary": "Deze prompt ondersteunt onderwijskundige ontwerpers en docenten in het hoger beroepsonderwijs (HBO) bij het ontwikkelen en uitvoeren van cursussen van 5 EC op b"
+    "summary": "Ontwikkelt stapsgewijs een beroepsgerichte cursus van 5 EC voor het hbo, met samenhangende leerdoelen, leeractiviteiten en toetsing volgens ADDIE en Miller. "
   },
   {
     "slug": "CursusLessenserieOntwikkelen",
-    "title": "Lessenserie ontwikkelaar",
+    "title": "Een serie van vijf lessen ontwerpen",
     "tags": [
       "Onderwijs"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhI20hVVxANgldDjEXMgefIZUCWwCAypho7JQD-NCbc6WuaZ7hIlFvWMQELFFEVKYSLv2p5uiE-klAzH_SWX4NaaZNfA1Usjiq3EYWG_rg1_22BDQLTX3fqbVbqe93xqVXOgR6EeiT_RSU6s0gCQ7Y4GleUmsrSbWTlAw6BUgy5K6f7k8ygz9CTxash7h4/w200-h200/f3878ff7-9f21-4dba-97c6-635379fc9052.png",
-    "summary": "De GPT \"Lessenserie ontwikkelaar\" is speciaal ontworpen voor onderwijsprofessionals die snel en effectief een complete lessenserie willen ontwerpen. De doelgroe"
+    "summary": "Ontwerpt een samenhangende serie van vijf lessen met leerdoelen, voorbereiding, activiteiten tijdens de bijeenkomst en verwerking achteraf. "
   },
   {
     "slug": "CursusOnderwijskundigontwerperDocentOntwikkelen",
-    "title": "Onderwijskundig ontwerper en docent",
+    "title": "Leeropdrachten voor beginnende deelnemers ontwerpen",
     "tags": [
       "Onderwijs"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgm8QP30Buo8H0UGd3PWjk_nX69ZpK5Bo-3xyerI39NfHSVBdE3PHR81SaJqHkZN0_l7FgmhSlewZlO9w9z4RmzGdRQkoXz-1vcCpOVIsgq1G7t_6Ehb8MQQlDBlQj8mE4l1q0bKrhxyN9JIMtol7fxj2iNApZlkTuDgMuWH5z_ZIsbX0eJs1dLXmFr1cM/w200-h200/Docent.png",
-    "summary": "Deze prompt ondersteunt onderwijskundige ontwerpers en docenten in het hoger beroepsonderwijs (HBO) bij het ontwikkelen en uitvoeren van modules van 5 EC op bas"
+    "summary": "Ontwerpt opdrachten voor docenten en studenten zonder voorkennis die nieuwe kennis meteen in een beroepssituatie toepassen. "
   },
   {
     "slug": "CursusOnlineOntwikkelen",
-    "title": "Online cursus ontwikkelen",
+    "title": "Een online cursus ontwikkelen",
     "tags": [
       "Cursus"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjd1hE15t80bkGMATlAEc53PbFMfnDHYmujgam8leN-9q-7QilJSMhos_wdGiNYMhGBMXW-Bmoheat6RtpY0RR3XKlEh0y5JD2hUmHuFnis2vKo-V7Tq01SM-iKmd0feATu037zrNRwUodkT5_kKa0mEPUpkjWYTHha_Kui6AIAZZlbdTyF0ZO0VGavQOk/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_37_31.png",
-    "summary": "De GPT \"Online cursus ontwikkelaar\" is een krachtige digitale assistent die docenten en onderwijsontwikkelaars helpt bij het samenstellen van complete online cu"
+    "summary": "Ontwikkelt een cursus voor Google Sites met leerdoelen, uitleg, opdrachten, oefenvragen en bronnen. "
+  },
+  {
+    "slug": "CursusOnlinePerOnderdeel",
+    "title": "Online cursus per onderdeel ontwikkelen",
+    "tags": [
+      "Onderwijs",
+      "Toetsing"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh22OULn5ChcD0NCi7HJRrvkJbFQZjLTK7oNzOPIcV8dRyOdhE3HIybiFpnzL1tpQDugz1vE8sQnaJ5NlnMyhwznJhfYXdYearfl-pJLn37ibdYmdMEbaFJPLUSERqrgTe6gn18BwvnFGGQHc2SbWQVbwRVNtv8QIH7xn5OcEeMbsmmBLUZgec_kmOufw8/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_28_52.png",
+    "summary": "Laat de docent per onderwerp kiezen tussen leerdoelen, inleiding, uitleg, opdracht en toets en werkt de gekozen onderdelen uit. "
   },
   {
     "slug": "CursusOntwikkelaar",
-    "title": "Cursus ontwikkelaar",
+    "title": "Een individuele eerstejaarsmodule ontwerpen",
     "tags": [
       "Cursus"
     ],
     "image": "images/Cursus.png",
-    "summary": "Deze prompt ontwikkelt een cursus op basis van onderwerpen. "
+    "summary": "Ontwikkelt een individuele cursus van 5 EC voor eerstejaarsstudenten in het hbo, verdeeld over tien weken en opgebouwd vanuit beroepsgerichte taken. "
   },
   {
     "slug": "CursusOntwikkelen",
-    "title": "Cursus ontwikkelaar",
+    "title": "Een cursus van analyse tot evaluatie ontwikkelen",
     "tags": [
       "Cursus"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Deze prompt ontwikkelt een cursus op basis van onderwerpen. "
+    "summary": "Begeleidt het volledige ontwerpproces van een cursus, van de analyse van beroepsgerichte taken tot de ontwikkeling van lesmateriaal, opdrachten en toetsing. "
+  },
+  {
+    "slug": "CursusPrestatieIndicatorenMiller",
+    "title": "Prestatiecriteria uitwerken met Miller",
+    "tags": [
+      "Curriculumontwikkeling"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvhHPT_LQWZFt3LC35NKxt77ZpbQZb5wIv2sZzY8Fx0VRB7yS4372S-M3NvknjqLQxPxSomB_xBZ244Aqt41snHQqDXryXrsy9K1-pLLsxePle3Q2qfHOAeG1lJxF1aP0rUmKxQg_GeFiYx0TeCVNdfUcDwn9C8iV_BjbCL6xa3g76bpXLPta-Bsl_9j4/w200-h200/Kritisch%20omgaan%20met%20AI.png",
+    "summary": "Vertaalt deeltaken en prestaties naar observeerbare criteria voor de vier niveaus van Miller en zet deze in een tabel. "
   },
   {
     "slug": "CursusToetsplanOntwikkelen",
-    "title": "Toetsplan ontwikkelaar",
+    "title": "Een toetsplan met het docententeam ontwikkelen",
     "tags": [
       "Toetsing",
       "Opleiding"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Deze prompt ondersteunt onderwijsprofessionals in het HBO stap voor stap bij het opstellen van een volledig Toetsplan. Het proces is zorgvuldig opgebouwd, met d"
+    "summary": "Helpt een docententeam een toetsplan te maken en beoordeelt de samenhang, uitvoerbaarheid en risico’s van ongewenst gebruik van AI. "
   },
   {
     "slug": "Cursusprogramma-10-weekse-leerbogenOntwikkelen",
-    "title": "Cursusprogramma & 10-Weekse Leerbogen Ontwikkelen",
+    "title": "Een leerboog van tien weken ontwerpen",
     "tags": [
       "Cursus"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Structureer de 10 weken: Weken 1 t/m 9 collegeweken/bijeenkomsten, "
+    "summary": "Verdeelt de studielast over tien weken en verbindt opeenvolgende leeractiviteiten met feedback en toetsing. "
   },
   {
     "slug": "CursusprogrammaOntwikkelen",
-    "title": "Cursusprogramma ontwikkelen",
+    "title": "Een weekprogramma voor een cursus maken",
     "tags": [
       "Cursus"
     ],
     "image": "images/Cursus.png",
-    "summary": "Structureer de 10 weken: Weken 1 t/m 9 collegeweken/bijeenkomsten, "
+    "summary": "Vertaalt cursusdoelen en BOKSA naar een concreet weekprogramma met contacttijd, zelfstudie, leeractiviteiten, feedbackmomenten en afsluitende toetsing. "
+  },
+  {
+    "slug": "LesAPABronnenControleren",
+    "title": "Bronnen controleren en volgens APA vermelden",
+    "tags": [
+      "Onderwijs"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTEDX5us1VUrEcsvYjA-of28EuAeTlugfyTe81wCtzj-0_zvDZf5ihFvNPCjYmFe9hp769nx2aK_OG7dG3oo2csYBqswgehwr02IM6pWBWdaJImsJNc8Xl1Zfhpyt5UisnqNhm9SuQq3CWBsZrPgrimRyBmAo6IgafZYKO6HWE6_jlVAI8Ex_N8mpNoiE/w200-h200/1F458C7C-B5B7-423C-B609-A4052D916A39.png",
+    "summary": "Controleert het bestaan en de bruikbaarheid van bronnen, zoekt waar nodig alternatieven en stelt een bronnenlijst op volgens de richtlijnen van APA. "
   },
   {
     "slug": "LesActiviteitenOntwikkelenB",
-    "title": "Leeractiviteiten ontwikkelen",
+    "title": "Leeractiviteiten voor online en klassikaal onderwijs",
     "tags": [
       "Les"
     ],
     "image": "images/Les.png",
-    "summary": "Deze prompt ontwikkelt leeractiviteiten op basis van leerdoelen, geschikt voor zowel klassikale als online omgevingen. "
+    "summary": "Werkt een leeractiviteit uit voor de klas en online, met instructies, didactische onderbouwing en alternatieven. "
   },
   {
     "slug": "LesBegripUitlegbegrip",
-    "title": "Uitleg over een lastig begrip",
+    "title": "Een lastig begrip begrijpen",
     "tags": [
       "Voorbeeld",
       "Student"
     ],
     "image": "images/Les.png",
-    "summary": "Uitleg over een lastig begrip "
+    "summary": "Legt een moeilijk begrip begrijpelijk uit aan de hand van een voorbeeld en controleert met een vervolgvraag of de student het begrip beheerst. "
   },
   {
     "slug": "LesBeroepsgesprekOefenen",
@@ -135,26 +172,26 @@
       "Student"
     ],
     "image": "images/Les.png",
-    "summary": "Oefen met mij een gesprek over "
+    "summary": "Simuleert een gesprek met een fictieve cliënt, klant of opdrachtgever en geeft achteraf gerichte feedback op de gespreksvaardigheden van de student. "
   },
   {
     "slug": "LesBlogtekstenMaken",
-    "title": "Blogteksten schrijven",
+    "title": "Een blogtekst over een prompt schrijven",
     "tags": [
       "Les"
     ],
     "image": "images/Les.png",
-    "summary": "Deze prompt is ontworpen voor iedereen die snel en efficiënt een blogpagina wil maken op basis van een bestaande tekst. Deze tool is bij uitstek geschikt voor c"
+    "summary": "Zet een bestaande prompt om in een overzichtelijke blogpagina met een aantrekkelijke opmaak en begrijpelijke uitleg voor onderwijsprofessionals. "
   },
   {
     "slug": "LesBrightspacePaginas",
-    "title": "Brightspace paginas genereren op basis van een toetsplan",
+    "title": "Brightspacepagina’s maken vanuit een toetsplan",
     "tags": [
       "Cursus",
       "Les"
     ],
     "image": "images/Les.png",
-    "summary": "Gebruik deze prompt met het toetsplan als bijlage. Voeg zo nodig ook de zeven Brightspace templates uit het zipbestand toe. "
+    "summary": "Vertaalt een toetsplan naar studentgerichte Brightspacepagina’s met cursusinformatie, toetsinformatie, leeractiviteiten en instructies. "
   },
   {
     "slug": "LesFeedbackOpEigen-concept",
@@ -164,25 +201,25 @@
       "Student"
     ],
     "image": "images/Les.png",
-    "summary": "Geef feedback op de opbouw en onderbouwing van mijn eigen concept "
+    "summary": "Geeft studenten gerichte feedback op de opbouw en onderbouwing van hun eigen concepttekst en stimuleert hen om zelfstandig verbeteringen aan te brengen. "
   },
   {
     "slug": "LesLeeractiviteitenOntwikkelen",
-    "title": "Leeractiviteiten ontwikkelen",
+    "title": "Leeractiviteiten koppelen aan toetscriteria",
     "tags": [
       "Les"
     ],
     "image": "images/Les.png",
-    "summary": "Specificeer bij de leeractiviteiten: docentrol, actierol van de student en de gekoppelde prestatie-indicator(en). "
+    "summary": "Koppelt de activiteiten van docent en student in vijf lesfasen aan leerdoelen en toetscriteria. "
   },
   {
     "slug": "LesOpdrachtOntwikkelen",
-    "title": "Opdracht ontwikkelen",
+    "title": "Een beroepsgerichte opdracht ontwikkelen",
     "tags": [
       "Toetsing"
     ],
     "image": "images/Les.png",
-    "summary": "De GPT \"Opdracht ontwikkelen\" ondersteunt cursusontwikkelaars, docenten en onderwijsontwerpers bij het maken van didactisch verantwoorde opdrachten voor het hog"
+    "summary": "Ontwikkelt een beroepsgerichte leeropdracht waarin studenten kennis en vaardigheden toepassen in een herkenbare praktijksituatie. "
   },
   {
     "slug": "LesProjectoverlegVoorbereiden",
@@ -192,107 +229,217 @@
       "Student"
     ],
     "image": "images/Les.png",
-    "summary": "Help mij een agenda voor een projectoverleg op te stellen. "
+    "summary": "Helpt studenten een projectoverleg voor te bereiden met een duidelijke agenda, bespreekpunten, benodigde voorbereiding en te nemen besluiten. "
   },
   {
     "slug": "LesRollenspel-ai-fysiotherapeut",
-    "title": "Rollenspel - AI Fysiotherapeut",
+    "title": "Een fysiotherapeutisch consult simuleren",
     "tags": [
-      "Onderwijs"
+      "Les",
+      "Student"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0FXRNwHn7N_B7FS4jfKY4bdi2XMumRTawOF9AMYf-LUMkk9WdgSExl6VD-amLNyQvBbvsb1W8iokdgdz26DIYEDs3A7XHqG70jZ4p_tZoDEW44nqXfgqJB89dWB4CkfCKxEjLqXW_jmU1UpvgD1RZEoN_XE-GH8jp9T9EFQLeNfy-EwfSFf0yhV0v5cw/w200-h200/Ontwikkelen%20en%20uitvoeren%20van%20visie%20en%20beleid.png",
-    "summary": "De  prompt “AI Fysiotherapeut” ondersteunt gebruikers bij het simuleren van een consult met een fysiotherapeut. Deze digitale assistent is gericht op het opstel"
+    "summary": "Simuleert een consult met een fysiotherapeut waarin klachten worden besproken, aanvullende vragen worden gesteld en een behandelplan wordt toegelicht. "
   },
   {
     "slug": "LesRollenspelFunctionarisPolitieSDG",
-    "title": "Rollenspel - Functionaris politie SDG's",
+    "title": "Een beleidsfunctionaris van de politie interviewen over duurzaamheid",
     "tags": [
       "Les",
       "Student"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Deze prompt gaat in gesprek als beleidsfunctionaris duurzaamheid van de politie in Deventer "
+    "summary": "Laat studenten een interview oefenen met een fictieve beleidsfunctionaris van de politie over duurzaamheid en de Sustainable Development Goals. "
   },
   {
     "slug": "LesRollenspelOnlineCoachStudentcoach",
-    "title": "Rollenspel - Studiecoach sAxI",
+    "title": "Een studiegesprek met sAxI voeren",
     "tags": [
       "Les"
     ],
     "image": "images/Les.png",
-    "summary": "sAxI_Studentcoach is een empathische AI-coach die speciaal ontwikkeld is voor studenten van Saxion Hogeschool. Deze coach richt zich op het verbeteren van het w"
+    "summary": "Helpt Saxionstudenten bij vragen over planning, welzijn, motivatie en passende begeleiding. "
+  },
+  {
+    "slug": "LesSpelBerenjacht",
+    "title": "Berenjacht als dobbelspel",
+    "tags": [
+      "Les",
+      "Voorbeeld"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFFNUrV1ytmdNLwd3JGpT1hwqTOv69vhyC5KaoOryGzYe_i8JXZ-9K7xwRdmhAqWfHrLKLauOqfuq6N0hhqYMKIgnTML7zDDhrcfTZkieOaumdDvyus2HUHVdFJYjwb2vepBAL-BhDV0YqZEtxCdcwg6qvi_hUV_RH0Dm_bkaaZDeYBqsn5HG85Lg3oWM/w200-h200/Beren.png",
+    "summary": "Begeleidt een fictief dobbelspel waarin studenten de uitkomsten van vier rondes bijhouden en de invloed van toeval bespreken. "
+  },
+  {
+    "slug": "LesVijfFasen",
+    "title": "Les in vijf fasen plannen",
+    "tags": [
+      "Curriculumontwikkeling"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Verdeelt een bijeenkomst van 175 minuten over vijf fasen en koppelt de activiteiten van docent en student aan toetscriteria. "
   },
   {
     "slug": "LesWerkvormenOntwikkelen",
-    "title": "Werkvormen ontwikkelen",
+    "title": "Een werkvorm kiezen en uitwerken",
     "tags": [
       "Onderwijs"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWmd3tiW2Pqx5r6Tqja0JV_nw2AuitW_lbDAAnPIj4ywxIs5uvEpSQJ88i38o8HVMpsW0tnlVmGKkcpJlAIzgEegTFXuUE_TZR0gLWmkXEKiPn1IVOUVq63Vvlw4EOzBgWYuSR-NRLihr-cNXVay5-CVGUWFofeaOqqVawpfPD5oKJFDPEyf0IlUz3JnQ/w200-h200/Documenten%20en%20Innovatie%20Idee%C3%ABn.png",
-    "summary": "De prompt werkvormen ontwikkelen ondersteunt docenten en onderwijskundigen in het ontwerpen van didactisch onderbouwde leeractiviteiten—gebaseerd op vooraf vast"
+    "summary": "Stelt drie passende werkvormen voor op basis van cursusdoelen en werkt de gekozen werkvorm uit met instructies voor ontwerp, uitvoering en beoordeling. "
   },
   {
     "slug": "LesWerkvormenOntwikkelenB",
-    "title": "Werkvormen ontwikkelen",
+    "title": "Een werkvorm voor online onderwijs uitwerken",
     "tags": [
       "Les"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWmd3tiW2Pqx5r6Tqja0JV_nw2AuitW_lbDAAnPIj4ywxIs5uvEpSQJ88i38o8HVMpsW0tnlVmGKkcpJlAIzgEegTFXuUE_TZR0gLWmkXEKiPn1IVOUVq63Vvlw4EOzBgWYuSR-NRLihr-cNXVay5-CVGUWFofeaOqqVawpfPD5oKJFDPEyf0IlUz3JnQ/w200-h200/Documenten%20en%20Innovatie%20Idee%C3%ABn.png",
-    "summary": "De prompt werkvormen ontwikkelen ondersteunt docenten en onderwijskundigen in het ontwerpen van didactisch onderbouwde leeractiviteiten—gebaseerd op vooraf vast"
+    "summary": "Werkt een gekozen werkvorm uit voor online onderwijs met digitale hulpmiddelen en aandacht voor verantwoord gebruik van AI. "
   },
   {
     "slug": "LesplanOntwikkelen",
-    "title": "Lesplan ontwikkelaar",
+    "title": "Een lesplan ontwikkelen",
     "tags": [
       "Les"
     ],
     "image": "images/Les.png",
-    "summary": "De \"Lesplan ontwikkelaar\" is bedoeld voor docenten in het middelbaar en hoger onderwijs die op zoek zijn naar een systematische en effectieve manier om blended "
+    "summary": "Begeleidt docenten bij het ontwerpen van een samenhangend lesplan met concrete leerdoelen, activerende werkvormen, een tijdsplanning en formatieve evaluatie. "
+  },
+  {
+    "slug": "OnderwijsOntwerpenBOO",
+    "title": "Basiskwalificatie Onderwijs Ontwerpen (BOO)",
+    "tags": [
+      "Instelling"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinql5ivDaMijvraBQIpl26rcTnR_xKYUN1qykHs2D7O11tBl8Z38cOIwf38HYP_1JSdd9PBtkU6Kc2-6nHQK0eT4PvELWvN_Ge_L7PaDD6lNOKgO_ntwItspY1LBYQBZk-_pB8ntz4WlPufDFk0GckUFNMxxE4KwvqSJmxxEgZZ1-yesiNOdqy3Rk8ZUo/w200-h200/Onderwijs%20en%20kennis%20in%20pictogrammen.png",
+    "summary": "Begeleidt docenten bij het ontwerpen, onderbouwen en evalueren van onderwijs voor hun basiskwalificatie. "
   },
   {
     "slug": "OnderzoekGegevensAnalyseren-2",
-    "title": "Onderzoeksgegevens analyseren",
+    "title": "Onderzoeksgegevens analyseren en rapporteren",
     "tags": [
       "Onderzoek"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Analyseer de resultaten van een onderzoek en kwantificeer de aantallen. "
+    "summary": "Controleert aantallen en percentages, analyseert open antwoorden en schrijft een onderzoeksrapport met managementsamenvatting. "
   },
   {
     "slug": "OnderzoekGegevensAnalyseren",
-    "title": "Onderzoeksgegevens analyseren",
+    "title": "Onderzoeksgegevens per kolom analyseren",
     "tags": [
       "Onderzoek"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5zbGVclpb8JxtoT3nPnAaFgT7C4L6A6lNZx4tDX3cLZaNpD3iv9QJRk9bpo4a02SRZFPrzfq9ndzEX0j1-oWKTrYksWcw8-5VRdi6S4gX7QsYLpSQenUBu1w38osEOcl6TIKca1z0jGlSG13nVpj7lOHLmbtmiY7lsHpG61Ok5PL3opKS1Klv_3GjBws/s1600/image.png",
-    "summary": "De gebruiker wil een dataset analyseren volgens een strikt, kolom-voor-kolom proces. Elke variabele wordt afzonderlijk descriptief geanalyseerd (frequenties, pe"
+    "summary": "Analyseert per kolom de aantallen, percentages en open antwoorden en laat de onderzoeker de resultaten tussentijds controleren. "
+  },
+  {
+    "slug": "OpleidingBachelorOntwikkelen",
+    "title": "Een bachelorcurriculum ontwerpen",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUcdLFcU-G1dEuYsRiP9IOx4MUgl_wV3TJ5N29U3Dt14Gh0V46EwLA7dV8_aMbFARBtWuWIpr5Px8x0wA4LjxhVOtBHdUgw7V3j1HsVlqgIXagomklk8amAMLnZ8QyNQuWGM4CCus3YN9US9evxgrDEsblYZvXFc2-1DmUv2ngFBdF61onUHbqorwT3Po/w200-h200/Les%20ontwikkelaar.png",
+    "summary": "Werkt vanuit een beroepsprofiel toe naar een samenhangend programma met kerntaken, deeltaken, modules en studiepunten. "
+  },
+  {
+    "slug": "OpleidingCurriculumStartplan",
+    "title": "Startplan voor curriculumontwikkeling",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "images/Les.png",
+    "summary": "Inventariseert welke kaders en documenten beschikbaar zijn en maakt een checklist voor samenwerking, planning en versiebeheer. "
   },
   {
     "slug": "OpleidingCurriculumontwikkeling",
-    "title": "Curriculumontwikkeling met AI-competenties voor het HBO",
+    "title": "AI integreren in het curriculum",
     "tags": [
       "Opleiding"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqaPUa-bckqDWZstNlg_5mUF2VvfTAji-XJIIFbmFM4-qY_1UoH1ulLH03k-sV250EHdH1kV88bj98NWjKxfbV2YIgwP-QXiEhHrTI8PpQT_0hiashwYjQPJVHnSlwBY4QKCKkGwRzbhh8zC8iGXk5vYNe80vh6V8Cju4N22D2ll1LxUqhbqbyFoLqF70/w200-h200/93BE939B-BF76-4A8A-99AF-EB56DF35AF6E.png",
-    "summary": "Deze prompt ondersteunt onderwijsprofessionals in het Hoger Beroepsonderwijs bij het herontwerpen en verrijken van opleidingsdoelen, lessen of cursussen, door d"
+    "summary": "Koppelt competenties voor het gebruik van AI aan opleidingsdoelen, cursussen en lessen. "
   },
   {
     "slug": "OpleidingDeeltakenOntwikkelen",
-    "title": "Deeltaken per Kerntaak ontwikkelen",
+    "title": "Deeltaken per kerntaak ontwikkelen",
     "tags": [
       "Opleiding"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": ""
+    "summary": "Vertaalt iedere kerntaak uit een landelijk opleidingsprofiel naar concrete deeltaken en controleert de samenhang met strategische thema’s en beroepsvereisten. "
+  },
+  {
+    "slug": "OpleidingKadersVisieMissie",
+    "title": "Visie, missie en beroepsopdracht formuleren",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Verbindt opleidingskaders met een visie in vier delen, een missie, een strategie en een centrale beroepsopdracht. "
+  },
+  {
+    "slug": "OpleidingKerntaken",
+    "title": "Kerntaken uit een beroepsprofiel afleiden",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Vertaalt een landelijk opleidingsprofiel naar kerntaken op eindniveau en verbindt die met de strategische thema’s van de opleiding. "
   },
   {
     "slug": "OpleidingNVAOControle",
-    "title": "Stap 11: NVAO Accreditatie & Kwaliteitsborging",
+    "title": "Een zelfevaluatie voor accreditatie voorbereiden",
     "tags": [
       "Opleiding"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
-    "summary": "Geef per standaard: een beargumenteerd oordeel ( Goed / Voldoende ), sterke punten (good practices), ontwikkelpunten en de lijst met concrete bewijsstukken. "
+    "summary": "Helpt een opleiding om per standaard bewijs te verzamelen, ontbrekende informatie te benoemen en een zelfevaluatie te schrijven. "
+  },
+  {
+    "slug": "OpleidingPrestatiesEindniveau",
+    "title": "Prestaties op eindniveau formuleren",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Formuleert per deeltaak maximaal drie toetscriteria die laten zien wat een startbekwame beroepsbeoefenaar moet kunnen. "
+  },
+  {
+    "slug": "OpleidingStrategischeThemas",
+    "title": "Strategische thema’s uit beleidsdocumenten afleiden",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Selecteert twee tot vijf thema’s uit beleidsdocumenten en laat zien hoe deze richting geven aan het curriculum. "
+  },
+  {
+    "slug": "OpleidingThemasWerkveld",
+    "title": "Strategische thema’s verbinden met het werkveld",
+    "tags": [
+      "Curriculumontwikkeling"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Verbindt twee tot vier thema’s uit de onderwijsvisie met beroepsontwikkelingen en het beoogde eindniveau. "
+  },
+  {
+    "slug": "OpleidingVerpleegkundeKerntaken",
+    "title": "Kerntaken voor de bachelor Verpleegkunde herzien",
+    "tags": [
+      "Opleiding"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5zbGVclpb8JxtoT3nPnAaFgT7C4L6A6lNZx4tDX3cLZaNpD3iv9QJRk9bpo4a02SRZFPrzfq9ndzEX0j1-oWKTrYksWcw8-5VRdi6S4gX7QsYLpSQenUBu1w38osEOcl6TIKca1z0jGlSG13nVpj7lOHLmbtmiY7lsHpG61Ok5PL3opKS1Klv_3GjBws/s1600/image.png",
+    "summary": "Helpt een opleiding Verpleegkunde om kerntaken te herzien en de complexiteit en zelfstandigheid per taak te onderbouwen. "
+  },
+  {
+    "slug": "OpleidingsToetsProgrammaOntwikkelen",
+    "title": "Een opleidingsprogramma en toetsprogramma ontwerpen",
+    "tags": [
+      "Curriculumontwikkeling"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Verdeelt cursussen, studiepunten, deeltaken en strategische thema’s over de leerjaren en koppelt deze aan toetsing. "
   },
   {
     "slug": "OpleidingsprofielKerntakenDeeltakenPrestaties",
@@ -301,54 +448,81 @@
       "Opleiding"
     ],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhApyVKtKfL7VUG-iWDhUa_MpYhpZed85bzl3dGVvGyq3MPvPvE5lFUriIZ9soqVcc7_Yp7267qureVggeOBO9GGdY3PP9LSGjaa0ePt4cxKdmd5Os0zAOEVjTwZDT2HoAokUzFGCQXpR6O1oLM3rhbiAN7f_4NQY92LGAHlhwrn3WeZB27eR9pEBGQ_As/w200-h200/Prestatie%20indicatoren.png",
-    "summary": "Deze prompt ondersteunt onderwijsprofessionals in het hoger beroepsonderwijs bij het vertalen van een opleidingsprofiel naar een gestructureerde set kerntaken, "
+    "summary": "Vertaalt een landelijk opleidingsprofiel naar kerntaken, deeltaken, beroepsprestaties en leeruitkomsten voor het curriculum. "
+  },
+  {
+    "slug": "PromptBlogpagina",
+    "title": "Een prompt publiceren op Google Sites",
+    "tags": [
+      "Voorbeeld"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5zbGVclpb8JxtoT3nPnAaFgT7C4L6A6lNZx4tDX3cLZaNpD3iv9QJRk9bpo4a02SRZFPrzfq9ndzEX0j1-oWKTrYksWcw8-5VRdi6S4gX7QsYLpSQenUBu1w38osEOcl6TIKca1z0jGlSG13nVpj7lOHLmbtmiY7lsHpG61Ok5PL3opKS1Klv_3GjBws/s1600/image.png",
+    "summary": "Schrijft een blogpagina die uitlegt voor wie een prompt geschikt is, hoe je hem gebruikt en welke invoer nodig is. "
+  },
+  {
+    "slug": "PromptOntwikkelen",
+    "title": "Een opdracht omzetten in een prompt",
+    "tags": [
+      "Voorbeeld"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnnRovFVtvO9M8CMhzRIWc1hq0r13zlQx06fWjQZOWFhhk0tiBxY0iP-apwfWqEGfB485T-gbdD9CzOyxZESU6RT2Bc3tkC0_AZu69P7zEkTw7dRg0amlJW50f7wbS4ztMojcYwpokdjO2V3_OqjAl42R55bMcGzPoQ63NUlX6ql1ff2gnIJBUWAzJJFA/w200-h200/2F49011E-5163-476F-AAB4-2E5504569D6F.png",
+    "summary": "Zet een losse opdracht om in een gestructureerde prompt met doelen, randvoorwaarden, voorbeelden en een kwaliteitscontrole. "
   },
   {
     "slug": "ToetsAdaptieveToetsAIAct",
-    "title": "Adaptieve toets AI ACT",
+    "title": "Adaptieve kennistoets over de AI Act",
     "tags": [
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Deze prompt transformeert de AI tot een adaptieve toetsapplicatie en toetsconstructieassistent voor het hbo (EQF 6). De applicatie neemt een kennistoets van zev"
+    "summary": "Neemt een adaptieve toets over de AI Act af, geeft studieadvies en maakt een CSV met vragen die aansluiten bij de aangeleverde kaders. "
   },
   {
     "slug": "ToetsCasusOntwikkelen",
-    "title": "Casustoets ontwikkelen",
+    "title": "Een casustoets ontwikkelen",
     "tags": [
       "Toetsing",
       "Cursus"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Helpt docenten om een casustoets te ontwikkelen op basis van cursusdoelen zoals prestatieindicatoren, toetscriteria. Ook wordt er een beoordelingsformulier gege"
+    "summary": "Ontwerpt een beroepscasus met toetsvragen en beoordelingscriteria waarmee studenten hun toepassing van kennis en keuzes onderbouwen. "
   },
   {
     "slug": "ToetsCriteriumGerichtInterviewOntwikkelen",
-    "title": "Criterium Gericht Interview ontwikkelen",
+    "title": "Een criteriumgericht interview ontwikkelen",
     "tags": [
       "Toetsing",
       "Cursus"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Helpt docenten om een CGI te ontwikkelen op basis van cursusdoelen zoals prestatieindicatoren, toetscriteria. Ook wordt er een beoordelingsformulier gegeven. "
+    "summary": "Maakt interviewvragen, vervolgvragen en beoordelingscriteria waarmee een docent de beheersing van leerdoelen kan onderzoeken. "
+  },
+  {
+    "slug": "ToetsDrieVarianten",
+    "title": "Drie toetsvormen vergelijken bij gebruik van AI",
+    "tags": [
+      "Toetsing"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6sR48hgfU4slu1HC2MUhRq6UASmpYQy_DrrAsUZEjCOSLSpdYvzXupyA8DfyD_0tRnIa6VgdPQ-UVqRd9OyYUoemI8nv7xSpBLFaGqZA-toYxegbhe87486qELf_-udGfDP5fB7H7LKRrxqRbeTqWUlTGyXrip53tLc63lcMdyaXOcdIWiKs433Z2tjU/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_36_34.png",
+    "summary": "Vergelijkt drie toetsvormen voor het eerste jaar en werkt de gekozen vorm uit met twee feedbackmomenten en een eindbeoordeling. "
   },
   {
     "slug": "ToetsEntreetoetsAIAct",
-    "title": "Entreetoets AI‑ACT",
+    "title": "Entreetoets over de AI Act",
     "tags": [
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Entreetoets AI‑ACT is ontworpen voor hbo‑studenten die zich willen voorbereiden op de EU AI‑Verordening. De prompt ontwikkelt een meerkeuze‑toets van 25 vragen,"
+    "summary": "Brengt met 25 meerkeuzevragen de voorkennis over de Europese AI Act in kaart en geeft feedback op de antwoorden en het bereikte kennisniveau. "
   },
   {
     "slug": "ToetsItemsTestvisionOntwikkelen",
-    "title": "Toets items genereren voor Testvision",
+    "title": "Toetsvragen voor TestVision maken",
     "tags": [
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Deze prompt helpt docenten in het hoger beroepsonderwijs om gesloten toetsvragen te maken op basis van aangeleverde leerdoelen, inhoud en niveau. De gebruiker l"
+    "summary": "Genereert gesloten toetsvragen op basis van leerdoelen en lesmateriaal en levert deze aan in een gestructureerd CSV bestand voor verwerking in TestVision. "
   },
   {
     "slug": "ToetsMeerkeuzevragenOntwikkelen",
@@ -357,16 +531,16 @@
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "De prompt \"Meerkeuzevragen ontwikkelen\" ondersteunt docenten in het hoger beroepsonderwijs bij het maken van kwalitatieve gesloten toetsvragen. Deze prompt werk"
+    "summary": "Ontwikkelt meerkeuzevragen op basis van leerdoelen en vakinhoud, met een duidelijke vraagstelling, een correct antwoord en geloofwaardige afleiders. "
   },
   {
     "slug": "ToetsNulMetingAIAct",
-    "title": "AI Act - 0 Meting ",
+    "title": "Nulmeting over de AI Act",
     "tags": [
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Met deze toets krijg je een idee wat de inhoud is van de AI act en waar je je op zou moeten richten "
+    "summary": "Brengt het beginniveau van deelnemers over de AI Act en aanverwante regelgeving in kaart met adaptieve meerkeuzevragen en gerichte feedback. "
   },
   {
     "slug": "ToetsOefenen",
@@ -376,62 +550,80 @@
       "Student"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Stel toepassingsvragen over een bepaald onderwerp "
+    "summary": "Laat studenten gericht oefenen met toepassingsvragen over de leerstof en geeft na ieder antwoord inhoudelijke feedback op basis van het aangeleverde materiaal. "
   },
   {
     "slug": "ToetsOntwikkelen",
-    "title": "Toetsontwikkelaar",
+    "title": "Een toets ontwikkelen",
     "tags": [
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "De prompt Toetsontwikkelaar helpt docenten en onderwijsprofessionals bij het ontwikkelen van toetsen voor het hoger beroepsonderwijs, specifiek op het niveau va"
+    "summary": "Ontwikkelt een toets op het gewenste niveau met passende vraagvormen, zoals meerkeuzevragen, casusvragen en open vragen, inclusief antwoorden en onderbouwing. "
   },
   {
     "slug": "ToetsplanEnInstructie",
-    "title": "Toetsplan & toetsinstructie ontwikkelen",
+    "title": "Een toetsplan en toetsinstructie ontwikkelen",
     "tags": [
       "Cursus",
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": ""
+    "summary": "Ontwikkelt een toetsplan en toetsinstructie met beoordelingscriteria, cesuurbepaling, berekening van het resultaat en afspraken over de evaluatie van de toets. "
+  },
+  {
+    "slug": "ToetsplanKwaliteitControleren",
+    "title": "Een toetsplan op kwaliteit en samenhang controleren",
+    "tags": [
+      "Toetsing"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXhvV8InG-_IPO03dwz1jzbMy-2lXR16TRwz4cXIYjJyvAeYw6Q_z09d3ZT8B0-BQy2GcQlI9M1tAkp4oXjvD_bSk0B21zTNDxXp-C-UUM-KMGWzOeFMCuYDeaIavl0EhCHxryq4DttrCD5SeSWGQ3enGv6ijkHy_F7Qcl_LpP6e4174gqNP5NVwGmuHU/w200-h200/Docent.png",
+    "summary": "Analyseert een bestaand toetsplan op onderwijskundige samenhang, toetskwaliteit, beheersingsniveau, academische integriteit en risico’s van generatieve AI. "
   },
   {
     "slug": "ToetsplanOntwikkelen",
-    "title": "Toetsplan ontwikkelen",
+    "title": "Stap voor stap een toetsplan maken",
     "tags": [
       "Toetsing",
       "Cursus"
     ],
     "image": "images/Toetsing.png",
-    "summary": "De prompt \"Toetsplan ontwikkelen\" is ontwikkeld om docenten en toetsontwikkelaars in het hoger onderwijs stap voor stap te begeleiden bij het opstellen van een "
+    "summary": "Begeleidt docenten stapsgewijs bij het opstellen van een toetsplan waarin leerdoelen, toetsvormen, opdrachten en beoordeling op elkaar worden afgestemd. "
+  },
+  {
+    "slug": "ToetsvormAIAnalyse",
+    "title": "Toetsvormen beoordelen op gevoeligheid voor AI",
+    "tags": [
+      "Toetsing"
+    ],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiP8EmlRu3pdli9x-GsFnF65JwQNyUvtiKDiYxvf9AlE322cH0UKj8Rpx9y3_2n3NEm0NuD3c4Z5hht7Oq79LSvBWauZXAYIpKkDFfEN9f9-wGkXsoiPGZ78xceQs5rpOtjREHj3XLQEwsYaMtPJ47iFyZa3QV_K8cUEHA_fSIFDUzy0Z6nuznMKpHsogg/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_40_22.png",
+    "summary": "Onderzoekt waar AI het werk van studenten kan overnemen en adviseert hoe hun eigen prestaties zichtbaar blijven. "
   },
   {
     "slug": "ToetsvormAIRobuustOntwikkelen",
-    "title": "Toetsvormgenerator AI Robuust",
+    "title": "Toetsvormen ontwerpen die eigen prestaties zichtbaar maken",
     "tags": [
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Ontwikkel alternatieve toetsvormen niet vatbaar voor generatieve AI "
+    "summary": "Ontwerpt alternatieve toetsvormen waarmee studenten bij gebruik van generatieve AI hun eigen kennis en beroepsmatig handelen kunnen aantonen. "
   },
   {
     "slug": "ToetsvormenOntwikkelen",
-    "title": "Toetsvormen ontwikkelen",
+    "title": "Toetsvormen vergelijken",
     "tags": [
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "De prompt met de naam Toetsvormen is speciaal ontwikkeld om docenten en onderwijsprofessionals in het hoger beroepsonderwijs te ondersteunen bij het kiezen en t"
+    "summary": "Beschrijft verschillende toetsvormen en geeft per toetsvorm aan in welke mate deze geschikt is voor het beoordelen van kennis, vaardigheden en gedrag. "
   },
   {
     "slug": "ToetsvormenToegankelijkheid",
-    "title": "Toetsvormen toegankelijkheid",
+    "title": "De toegankelijkheid van toetsvormen beoordelen",
     "tags": [
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "De prompt \"Toetsvormen toegankelijkheid\" is ontworpen voor onderwijskundig adviseurs, toetsontwikkelaars en docenten die hun toetsen willen verbeteren op het ge"
+    "summary": "Analyseert de toegankelijkheid van toetsvormen voor studenten met een functiebeperking en adviseert over passende aanpassingen en gelijkwaardige alternatieven. "
   }
 ]
