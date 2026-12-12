@@ -1,7 +1,7 @@
 ---
 title: "Een hbo module van vijf studiepunten ontwerpen"
 model: gemini-3.5-flash-lite
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgm8QP30Buo8H0UGd3PWjk_nX69ZpK5Bo-3xyerI39NfHSVBdE3PHR81SaJqHkZN0_l7FgmhSlewZlO9w9z4RmzGdRQkoXz-1vcCpOVIsgq1G7t_6Ehb8MQQlDBlQj8mE4l1q0bKrhxyN9JIMtol7fxj2iNApZlkTuDgMuWH5z_ZIsbX0eJs1dLXmFr1cM/w200-h200/Docent.png"
+image: "images/Cursus.png"
 tags:
   - "Cursus"
 wat_doet_het: |

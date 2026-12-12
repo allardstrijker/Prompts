@@ -1,7 +1,7 @@
 ---
 title: "AI integreren in het curriculum"
 model: gemini-3.5-flash-lite
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqaPUa-bckqDWZstNlg_5mUF2VvfTAji-XJIIFbmFM4-qY_1UoH1ulLH03k-sV250EHdH1kV88bj98NWjKxfbV2YIgwP-QXiEhHrTI8PpQT_0hiashwYjQPJVHnSlwBY4QKCKkGwRzbhh8zC8iGXk5vYNe80vh6V8Cju4N22D2ll1LxUqhbqbyFoLqF70/w200-h200/93BE939B-BF76-4A8A-99AF-EB56DF35AF6E.png"
+image: "images/Opleiding.png"
 tags:
   - "Opleiding"
 wat_doet_het: |

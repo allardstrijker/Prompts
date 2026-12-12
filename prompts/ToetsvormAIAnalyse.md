@@ -1,7 +1,7 @@
 ---
 title: "Toetsvormen beoordelen op gevoeligheid voor AI"
 model: gemini-3.5-flash-lite
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiP8EmlRu3pdli9x-GsFnF65JwQNyUvtiKDiYxvf9AlE322cH0UKj8Rpx9y3_2n3NEm0NuD3c4Z5hht7Oq79LSvBWauZXAYIpKkDFfEN9f9-wGkXsoiPGZ78xceQs5rpOtjREHj3XLQEwsYaMtPJ47iFyZa3QV_K8cUEHA_fSIFDUzy0Z6nuznMKpHsogg/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_40_22.png"
+image: "images/Toetsing.png"
 tags:
   - "Toetsing"
 wat_doet_het: |

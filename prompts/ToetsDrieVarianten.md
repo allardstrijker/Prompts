@@ -1,7 +1,7 @@
 ---
 title: "Drie toetsvormen vergelijken bij gebruik van AI"
 model: gemini-3.5-flash-lite
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6sR48hgfU4slu1HC2MUhRq6UASmpYQy_DrrAsUZEjCOSLSpdYvzXupyA8DfyD_0tRnIa6VgdPQ-UVqRd9OyYUoemI8nv7xSpBLFaGqZA-toYxegbhe87486qELf_-udGfDP5fB7H7LKRrxqRbeTqWUlTGyXrip53tLc63lcMdyaXOcdIWiKs433Z2tjU/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_36_34.png"
+image: "images/Toetsing.png"
 tags:
   - "Toetsing"
 wat_doet_het: |

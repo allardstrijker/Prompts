@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Prompt Bibliotheek</title>
-  <link rel="stylesheet" href="style.css?v=72ex">
+  <link rel="stylesheet" href="style.css?v=73nav">
   <script src="vendor/mammoth.browser.min.js"></script>
-  <script>if(location.protocol==='file:')document.write('<script src="lokaal.js?v=72ex"><\/script>')</script>
+  <script>if(location.protocol==='file:')document.write('<script src="lokaal.js?v=73nav"><\/script>')</script>
 </head>
 <body>
 
@@ -29,7 +29,8 @@
   <!-- KOLOM 1 (25%): Menublokken -->
   <aside class="col-sidebar" id="sidebar">
     <div class="sidebar-controls">
-      <input type="text" id="zoekbalk" placeholder="Zoek prompt..." oninput="filterPrompts()">
+      <div class="zoekregel"><input type="search" name="promptfilter" id="zoekbalk" aria-label="Zoek prompt" autocomplete="off" placeholder="Zoek prompt..." oninput="filterPrompts()"><button type="button" class="btn-sec" onclick="wisZoektekst()">Wis</button></div>
+      <div id="aantal" role="status"></div>
       <div class="tags" id="tag-filters"></div>
     </div>
     <div id="prompts-menu">Prompts laden...</div>
@@ -132,7 +133,7 @@
   <div class="modal">
     <h3 style="margin-top:0;">Google Gemini API-sleutel instellen</h3>
     <p style="font-size:0.88rem; color:#64748b;">Gebruik alleen je eigen sleutel. Deze blijft in het geheugen tot je de pagina sluit of vernieuwt. Bij uitvoeren gaan de prompt, je invoer en bijlagen naar Google Gemini. Gebruik geen persoonsgegevens.</p>
-    <input type="password" id="api-key-veld" placeholder="Google Gemini API key">
+    <input type="password" id="api-key-veld" autocomplete="new-password" placeholder="Google Gemini API key">
     <div style="display:flex; justify-content:flex-end; gap:0.5rem; margin-top:1rem;">
       <button class="btn-sec" onclick="sluitApiModal()">Annuleren</button>
       <button class="btn" onclick="slaApiKeyOp()">Toepassen</button>
@@ -140,7 +141,7 @@
   </div>
 </div>
 
-<script src="app.js?v=72ex"></script>
+<script src="app.js?v=73nav"></script>
 <dialog id="handmatig"><h3>Handmatig kopiëren</h3><p>De browser blokkeert automatisch kopiëren. Gebruik Ctrl+C, Cmd+C of kies Kopieer op je telefoon.</p><textarea aria-label="Tekst om te kopiëren" readonly rows="9"></textarea><form method="dialog"><button class="btn">Sluiten</button></form></dialog>
 </body>
 </html>

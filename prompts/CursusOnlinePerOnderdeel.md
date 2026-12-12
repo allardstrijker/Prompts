@@ -1,7 +1,7 @@
 ---
 title: "Online cursus per onderdeel ontwikkelen"
 model: gemini-3.5-flash-lite
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh22OULn5ChcD0NCi7HJRrvkJbFQZjLTK7oNzOPIcV8dRyOdhE3HIybiFpnzL1tpQDugz1vE8sQnaJ5NlnMyhwznJhfYXdYearfl-pJLn37ibdYmdMEbaFJPLUSERqrgTe6gn18BwvnFGGQHc2SbWQVbwRVNtv8QIH7xn5OcEeMbsmmBLUZgec_kmOufw8/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_28_52.png"
+image: "images/Onderwijs.png"
 tags:
   - "Onderwijs"
   - "Toetsing"

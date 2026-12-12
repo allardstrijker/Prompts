@@ -1,7 +1,7 @@
 ---
 title: "Een beroepsgerichte opdracht ontwikkelen"
 model: gemini-3.5-flash-lite
-image: "images/Les.png"
+image: "images/Toetsing.png"
 tags:
   - "Toetsing"
 wat_doet_het: |

@@ -1,7 +1,7 @@
 ---
 title: "Van opleidingsprofiel naar kerntaken, deeltaken en prestaties"
 model: gemini-3.5-flash-lite
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhApyVKtKfL7VUG-iWDhUa_MpYhpZed85bzl3dGVvGyq3MPvPvE5lFUriIZ9soqVcc7_Yp7267qureVggeOBO9GGdY3PP9LSGjaa0ePt4cxKdmd5Os0zAOEVjTwZDT2HoAokUzFGCQXpR6O1oLM3rhbiAN7f_4NQY92LGAHlhwrn3WeZB27eR9pEBGQ_As/w200-h200/Prestatie%20indicatoren.png"
+image: "images/Opleiding.png"
 tags:
   - "Opleiding"
 wat_doet_het: |

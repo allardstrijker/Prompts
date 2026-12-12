@@ -1,7 +1,7 @@
 ---
 title: "Een online cursus ontwikkelen"
 model: gemini-3.5-flash-lite
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjd1hE15t80bkGMATlAEc53PbFMfnDHYmujgam8leN-9q-7QilJSMhos_wdGiNYMhGBMXW-Bmoheat6RtpY0RR3XKlEh0y5JD2hUmHuFnis2vKo-V7Tq01SM-iKmd0feATu037zrNRwUodkT5_kKa0mEPUpkjWYTHha_Kui6AIAZZlbdTyF0ZO0VGavQOk/w200-h200/ChatGPT%20Image%2019%20mei%202025,%2014_37_31.png"
+image: "images/Cursus.png"
 tags:
   - "Cursus"
 wat_doet_het: |

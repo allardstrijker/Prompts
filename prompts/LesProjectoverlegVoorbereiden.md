@@ -1,7 +1,7 @@
 ---
 title: "Een projectoverleg voorbereiden"
 model: gemini-3.5-flash-lite
-image: "images/Les.png"
+image: "images/Voorbeeld.png"
 tags:
   - "Voorbeeld"
   - "Student"

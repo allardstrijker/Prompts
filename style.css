@@ -133,3 +133,8 @@ textarea.code{line-height:1.38}
 #weergave a{color:#304aad;text-decoration:underline}
 
 #detail-voorbeeld{max-height:68vh;overflow:auto}#detail-voorbeeld table{display:block;overflow:auto;font-size:.83rem}#detail-voorbeeld td,#detail-voorbeeld th{border:1px solid #cbd5e1;padding:.2rem}
+
+.zoekregel{display:flex;gap:.45rem;width:100%}
+#zoekbalk{flex:1;min-width:0;padding:.65rem;border:1px solid #cbd5e1;border-radius:8px;font-size:1rem}
+#aantal{font-size:.85rem;color:#475569;margin:.45rem 0}
+#prompts-menu .btn-sec{display:block;margin-top:.7rem}

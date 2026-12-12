@@ -21,6 +21,9 @@ window.addEventListener('DOMContentLoaded', async () => {
     const res = window.lokaleSite ? Response.json(lokaleSite.index) : await fetch('prompts/index.json',{cache:'no-cache'});
     if (!res.ok) throw new Error('HTTP ' + res.status);
     allePrompts = await res.json();
+    for(const item of allePrompts) item.image='images/'+encodeURIComponent(item.tags[0])+'.png';
+    el('zoekbalk').value='';
+    el('aantal').textContent=allePrompts.length+' prompts';
     gefilterdePrompts = [...allePrompts].sort((a, b) => a.title.localeCompare(b.title));
     bouwTagFilters();
     renderMenu(gefilterdePrompts);
@@ -87,20 +90,27 @@ function bouwTagFilters() {
   });
 }
 
+function wisZoektekst(){
+  el('zoekbalk').value='';
+  filterPrompts();
+  el('zoekbalk').focus();
+}
 function kiesTag(tag) {
+  el('zoekbalk').value='';
   actieveTag = tag;
   bouwTagFilters();
   filterPrompts();
 }
 
 function filterPrompts() {
-  const zoek = document.getElementById('zoekbalk').value.toLowerCase();
+  const zoek = el('zoekbalk').value.trim().toLowerCase();
   gefilterdePrompts = allePrompts
     .filter(p =>
       (actieveTag === 'Alles' || (p.tags && p.tags.includes(actieveTag))) &&
       (p.title.toLowerCase().includes(zoek) || (p.summary && p.summary.toLowerCase().includes(zoek)))
     )
     .sort((a, b) => a.title.localeCompare(b.title));
+  el('aantal').textContent=gefilterdePrompts.length===1?'1 prompt':gefilterdePrompts.length+' prompts';
   renderMenu(gefilterdePrompts);
   bijwerkenNavKnoppen();
 }
@@ -120,7 +130,12 @@ function renderMenu(lijst) {
   const menu = document.getElementById('prompts-menu');
   menu.innerHTML = '';
   if (!lijst.length) {
-    menu.textContent = 'Geen prompts gevonden.';
+    menu.textContent = 'Geen prompts gevonden. Wis de zoektekst of kies een categorie.';
+    const reset=document.createElement('button');
+    reset.className='btn-sec';
+    reset.textContent='Toon alle prompts';
+    reset.onclick=()=>kiesTag('Alles');
+    menu.appendChild(reset);
     return;
   }
 
@@ -175,17 +190,18 @@ function renderMenu(lijst) {
 }
 
 function bijwerkenNavKnoppen() {
-  const idx = gefilterdePrompts.findIndex(p => p.slug === huidigeSlug);
-  document.getElementById('btn-vorige').disabled = (idx <= 0);
-  document.getElementById('btn-volgende').disabled = (idx === -1 || idx >= gefilterdePrompts.length - 1);
+  const idx=gefilterdePrompts.findIndex(p=>p.slug===huidigeSlug);
+  const n=gefilterdePrompts.length;
+  el('btn-vorige').disabled=!n || idx===0;
+  el('btn-volgende').disabled=!n || idx===n-1;
+  el('btn-vorige').title=idx<0 && n?'Laatste zoekresultaat':'Vorige prompt';
+  el('btn-volgende').title=idx<0 && n?'Eerste zoekresultaat':'Volgende prompt';
 }
-
 function navigeer(stap) {
-  const idx = gefilterdePrompts.findIndex(p => p.slug === huidigeSlug);
-  const nieuw = idx + stap;
-  if (nieuw >= 0 && nieuw < gefilterdePrompts.length) {
-    openPrompt(gefilterdePrompts[nieuw].slug);
-  }
+  const idx=gefilterdePrompts.findIndex(p=>p.slug===huidigeSlug);
+  const nieuw=idx<0 ? (stap>0?0:gefilterdePrompts.length-1) : idx+stap;
+  const doel=gefilterdePrompts[nieuw];
+  if(doel) openPrompt(doel.slug);
 }
 
 function pasHoogteAan(el) {

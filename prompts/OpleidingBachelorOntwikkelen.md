@@ -1,7 +1,7 @@
 ---
 title: "Een bachelorcurriculum ontwerpen"
 model: gemini-3.5-flash-lite
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUcdLFcU-G1dEuYsRiP9IOx4MUgl_wV3TJ5N29U3Dt14Gh0V46EwLA7dV8_aMbFARBtWuWIpr5Px8x0wA4LjxhVOtBHdUgw7V3j1HsVlqgIXagomklk8amAMLnZ8QyNQuWGM4CCus3YN9US9evxgrDEsblYZvXFc2-1DmUv2ngFBdF61onUHbqorwT3Po/w200-h200/Les%20ontwikkelaar.png"
+image: "images/Opleiding.png"
 tags:
   - "Opleiding"
 wat_doet_het: |

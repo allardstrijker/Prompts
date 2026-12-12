@@ -1,7 +1,7 @@
 ---
 title: "Basiskwalificatie Onderwijs Ontwerpen (BOO)"
 model: gemini-3.5-flash-lite
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinql5ivDaMijvraBQIpl26rcTnR_xKYUN1qykHs2D7O11tBl8Z38cOIwf38HYP_1JSdd9PBtkU6Kc2-6nHQK0eT4PvELWvN_Ge_L7PaDD6lNOKgO_ntwItspY1LBYQBZk-_pB8ntz4WlPufDFk0GckUFNMxxE4KwvqSJmxxEgZZ1-yesiNOdqy3Rk8ZUo/w200-h200/Onderwijs%20en%20kennis%20in%20pictogrammen.png"
+image: "images/Instelling.png"
 tags:
   - "Instelling"
 wat_doet_het: |

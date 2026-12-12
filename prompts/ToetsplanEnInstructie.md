@@ -1,7 +1,7 @@
 ---
 title: "Een toetsplan en toetsinstructie ontwikkelen"
 model: gemini-3.5-flash-lite
-image: "images/Toetsing.png"
+image: "images/Cursus.png"
 tags:
   - "Cursus"
   - "Toetsing"

@@ -1,7 +1,7 @@
 ---
 title: "Startplan voor curriculumontwikkeling"
 model: gemini-3.5-flash-lite
-image: "images/Les.png"
+image: "images/Opleiding.png"
 tags:
   - "Opleiding"
 wat_doet_het: |

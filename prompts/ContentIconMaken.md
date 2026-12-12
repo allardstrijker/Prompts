@@ -1,7 +1,7 @@
 ---
 title: "Een icoon voor lesmateriaal ontwerpen"
 model: gemini-3.5-flash-lite
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4tYfljmihIlhbIJ7lZrpfaibKlXu6zjgvAp1weqt5mWnPU8jtQzpVPjRZcgY_CYTtcG8UGabNqkrcGBKjSYC1laG_4p-TEAJ694TnLqClZV3QrdlRg6sIYD3hCW08VfnHl24IJYFAlm0isthnV_dCMLEckWtgS8beRe3QfElRH9h4aEQtNw9OknKDuRQ/w200-h200/Designer.png"
+image: "images/Voorbeeld.png"
 tags:
   - "Voorbeeld"
 wat_doet_het: |
