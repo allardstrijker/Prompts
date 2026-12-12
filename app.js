@@ -9,7 +9,7 @@ function meld(bericht){el('melding').textContent=bericht}
 let allePrompts = [], gefilterdePrompts = [], actieveTag = 'Alles', huidigeSlug = '', geextraheerdeBestandstekst = '', gesprekBerichten = [];
 
 function renderMd(txt) {
-  return window.marked && window.DOMPurify ? DOMPurify.sanitize(marked.parse(txt)) : txt.replaceAll('&','&amp;').replaceAll('<','&lt;').replace(/\n/g, '<br>');
+  return window.marked && window.DOMPurify ? DOMPurify.sanitize(marked.parse(txt,{breaks:true})) : txt.replaceAll('&','&amp;').replaceAll('<','&lt;').replace(/\n/g, '<br>');
 }
 
 window.addEventListener('DOMContentLoaded', async () => {
@@ -43,12 +43,12 @@ function toggleZijbalk() {
 function updateApiStatus() {
   const key = sleutel;
   const badge = document.getElementById('api-status');
-  if (key && key.startsWith('sk-')) {
-    badge.textContent = '✓ API-key actief';
+  if (key) {
+    badge.textContent = 'Gemini ingesteld';
     badge.style.background = '#d1fae5';
     badge.style.color = '#065f46';
   } else {
-    badge.textContent = 'Geen API-key';
+    badge.textContent = 'Geen Gemini sleutel';
     badge.style.background = '#fef3c7';
     badge.style.color = '#92400e';
   }
@@ -311,7 +311,7 @@ async function openPrompt(slug) {
   document.getElementById('resultaat-kaart').classList.add('hidden');
   document.getElementById('chat-geschiedenis').innerHTML = '';
 
-  pasHoogteAan(editorEl);
+  toonTekst(leesstand);
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -368,7 +368,7 @@ async function verwerkBestanden(event) {
 
 function bouwVolledigePromptTekst(metVoorbeeld=false) {
   let p = document.getElementById('prompt-editor').value.trim();
-  if(metVoorbeeld && voorbeeldTekst) p+='\n\n## Voorbeeldinvoer\n\n'+voorbeeldTekst;
+  if(metVoorbeeld && voorbeeldTekst) p+='\n\n## Voorbeeldinvoer\n'+voorbeeldTekst;
   const extra = document.getElementById('extra-input').value.trim();
   if (extra) p += '\n\n### Aanvullende input:\n' + extra;
   if (geextraheerdeBestandstekst) p += '\n\n### Bijgevoegde documenten:\n' + geextraheerdeBestandstekst;
@@ -405,11 +405,12 @@ async function voerPromptUit(metVoorbeeld=false) {
   gesprekBerichten = [{ role: 'user', content: bouwVolledigePromptTekst(metVoorbeeld) }];
   document.getElementById('resultaat-kaart').classList.remove('hidden');
   document.getElementById('chat-geschiedenis').innerHTML = '';
-  await stuurNaarOpenAI();
+  await stuurNaarGemini();
 }
 
 async function stuurVervolgvraag() {
   if(bezig)return;
+  if(!sleutel){openApiModal();return;}
   const el = document.getElementById('vervolg-input');
   const tekst = el.value.trim();
   if (!tekst) return;
@@ -421,10 +422,10 @@ async function stuurVervolgvraag() {
   document.getElementById('chat-geschiedenis').appendChild(userDiv);
   
   el.value = '';
-  await stuurNaarOpenAI();
+  await stuurNaarGemini();
 }
 
-async function stuurNaarOpenAI() {
+async function stuurNaarGemini() {
   const id=versie; bezig=true; knoppen();
   
   const laadP = document.createElement('p');
@@ -433,23 +434,24 @@ async function stuurNaarOpenAI() {
   document.getElementById('chat-geschiedenis').appendChild(laadP);
 
   try {
-    const res = await fetch('https://api.openai.com/v1/chat/completions', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'Authorization': 'Bearer ' + sleutel
-      },
-      body: JSON.stringify({
-        model: document.getElementById('model-keuze').value,
-        messages: gesprekBerichten
-      })
+    const model = encodeURIComponent(el('model-keuze').value);
+    const contents = gesprekBerichten.map(m => ({
+      role: m.role === 'assistant' ? 'model' : 'user',
+      parts: m.parts || [{text:m.content}]
+    }));
+    const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent', {
+      method:'POST',
+      headers:{'Content-Type':'application/json','x-goog-api-key':sleutel},
+      body:JSON.stringify({contents})
     });
-    const data = await res.json();
+    const data=await res.json();
     if(id!==versie)return;
     laadP.remove();
-    if (data.error) throw new Error(data.error.message);
-    const antw = data.choices[0].message.content;
-    gesprekBerichten.push({ role: 'assistant', content: antw });
+    if (!res.ok || data.error) throw Error(data.error?.message || 'Gemini gaf foutcode '+res.status);
+    const parts=data.candidates?.[0]?.content?.parts || [];
+    const antw=parts.filter(p=>p.text && !p.thought).map(p=>p.text).join('\n').trim();
+    if(!antw)throw Error('Gemini gaf geen tekst terug. Controleer de invoer en probeer opnieuw.');
+    gesprekBerichten.push({ role: 'assistant', content: antw, parts });
 
     const aiDiv = document.createElement('div');
     aiDiv.className = 'chat-ai';
@@ -466,4 +468,16 @@ async function stuurNaarOpenAI() {
   } finally {
     if(id===versie){bezig=false;knoppen()}
   }
+}
+
+let leesstand=false;
+function toonTekst(opgemaakt){
+  leesstand=opgemaakt;
+  const bron=el('prompt-editor'), tekst=el('weergave');
+  el('bron').setAttribute('aria-pressed',String(!opgemaakt));
+  el('lees').setAttribute('aria-pressed',String(opgemaakt));
+  bron.classList.toggle('hidden',opgemaakt);
+  tekst.classList.toggle('hidden',!opgemaakt);
+  if(opgemaakt) tekst.innerHTML=renderMd(bron.value);
+  else pasHoogteAan(bron);
 }

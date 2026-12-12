@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Prompt Bibliotheek</title>
-  <link rel="stylesheet" href="style.css?v=68b">
+  <link rel="stylesheet" href="style.css?v=70gemini">
   <script src="vendor/marked.min.js"></script>
   <script src="vendor/purify.min.js"></script>
   <script src="vendor/mammoth.browser.min.js"></script>
@@ -22,8 +22,8 @@
     </div>
   </div>
   <div style="display:flex; align-items:center; gap:0.6rem;">
-    <span id="api-status" class="badge">Geen API-key</span>
-    <button class="btn-sec" onclick="openApiModal()">🔑 OpenAI Sleutel</button>
+    <span id="api-status" class="badge">Geen Gemini sleutel</span>
+    <button class="btn-sec" onclick="openApiModal()">Gemini sleutel</button>
   </div>
 </header>
 
@@ -62,6 +62,11 @@
           <button class="btn" id="kopie-plus" disabled onclick="kopieerPrompt(true)">Kopieer met voorbeeld</button>
         </div>
       </div>
+      <div class="weergave" role="group" aria-label="Weergave van de prompt">
+        <button id="bron" aria-pressed="true" onclick="toonTekst(false)">Markdown bewerken</button>
+        <button id="lees" aria-pressed="false" onclick="toonTekst(true)">Opgemaakte tekst</button>
+      </div>
+      <article id="weergave" aria-label="Opgemaakte prompt" class="hidden"></article>
       <div role="status" id="melding"></div>
       <textarea aria-label="Promptsjabloon" id="prompt-editor" class="code" oninput="pasHoogteAan(this)"></textarea>
 
@@ -85,11 +90,10 @@
 
       <div style="margin-top: 1.25rem; display:flex; gap:0.75rem; align-items:center; flex-wrap:wrap;">
         <select id="model-keuze" style="max-width: 240px;">
-          <option value="gpt-4o">Model: GPT-4o (Aanbevolen)</option>
-          <option value="gpt-4o-mini">Model: GPT-4o-mini (Snel)</option>
-          <option value="o3-mini">Model: o3-mini</option>
+          <option value="gemini-3.5-flash-lite">Gemini 3.5 Flash Lite</option>
+          <option value="gemini-3.8-flash">Gemini 3.8 Flash</option>
         </select>
-        <button disabled id="uitvoer-knop" class="btn" onclick="voerPromptUit()">Uitvoeren met AI</button>
+        <button disabled id="uitvoer-knop" class="btn" onclick="voerPromptUit()">Uitvoeren met Gemini</button>
         <button id="uitvoer-plus" class="btn" disabled onclick="voerPromptUit(true)">Uitvoeren met voorbeeld</button>
       </div>
     </div>
@@ -127,9 +131,9 @@
 <!-- API-sleutel Modal -->
 <div id="api-modal" class="modal-bg hidden">
   <div class="modal">
-    <h3 style="margin-top:0;">OpenAI API-sleutel instellen</h3>
-    <p style="font-size:0.88rem; color:#64748b;">Gebruik alleen je eigen sleutel. Deze blijft in het geheugen tot je de pagina sluit of vernieuwt. Bij uitvoeren gaan de prompt, je invoer en bijlagen naar OpenAI. Gebruik geen persoonsgegevens.</p>
-    <input type="password" id="api-key-veld" placeholder="sk-...">
+    <h3 style="margin-top:0;">Google Gemini API-sleutel instellen</h3>
+    <p style="font-size:0.88rem; color:#64748b;">Gebruik alleen je eigen sleutel. Deze blijft in het geheugen tot je de pagina sluit of vernieuwt. Bij uitvoeren gaan de prompt, je invoer en bijlagen naar Google Gemini. Gebruik geen persoonsgegevens.</p>
+    <input type="password" id="api-key-veld" placeholder="Google Gemini API key">
     <div style="display:flex; justify-content:flex-end; gap:0.5rem; margin-top:1rem;">
       <button class="btn-sec" onclick="sluitApiModal()">Annuleren</button>
       <button class="btn" onclick="slaApiKeyOp()">Toepassen</button>
@@ -137,7 +141,7 @@
   </div>
 </div>
 
-<script src="app.js?v=68b"></script>
+<script src="app.js?v=70gemini"></script>
 <dialog id="handmatig"><h3>Handmatig kopiëren</h3><p>De browser blokkeert automatisch kopiëren. Gebruik Ctrl+C, Cmd+C of kies Kopieer op je telefoon.</p><textarea aria-label="Tekst om te kopiëren" readonly rows="9"></textarea><form method="dialog"><button class="btn">Sluiten</button></form></dialog>
 </body>
 </html>

@@ -1,12 +1,19 @@
 ---
 title: "Toetsvragen voor TestVision maken"
-model: gpt-4o
+model: gemini-3.5-flash-lite
 image: "images/Toetsing.png"
 tags:
   - "Toetsing"
 wat_doet_het: |
   Genereert gesloten toetsvragen op basis van leerdoelen en lesmateriaal en levert deze aan in een gestructureerd CSV bestand voor verwerking in TestVision.
 voorbeeld: |
+  **Context en niveau**
+  Onderzoek, propedeuse.
+  **Doel**
+  De student selecteert de juiste teller en noemer en berekent de respons in een nieuwe situatie.
+  **Inhoud en voorwaarden**
+  Gebruik bijvoorbeeld 240 uitnodigingen, 96 reacties en 72 positieve beoordelingen. Laat de afleiders herkenbare verwisselingen van deze aantallen weerspiegelen.
+  **Opdracht**
   Maak vier gesloten vragen voor TestVision op toepassingsniveau. Leerstof voor jaar 1 is dat respons gelijk is aan het aantal respondenten gedeeld door het aantal uitgenodigden maal 100%. Studenten kiezen de juiste noemer in een casus. Gebruik als map Onderzoek.
 gespreksopeningen: |
   Maak tien meerkeuzevragen op basis van deze leerdoelen.
@@ -32,75 +39,42 @@ bronnen: |
   Using constructive alignment in your education. Geraadpleegd via Radboud University. (Radboud Universiteit)
    Van den Boom Muilenburg, E., Friso van den Bos, I., Renkema, M., Schildkamp, K., Theelen, H., Wopereis, I., van As, M., Dijk, Q., Goudeau, M. L., Hölzken, A., Saçan, E., Thompson, J., & van Zomeren, P. (2025).  AI GO! Een raamwerk voor AI geletterdheid in het onderwijs. Npuls. (Open Universiteit research portal)
 ---
-
 # Toetsvragen voor TestVision maken
 
 ## Opdracht
-
-Geef eerst een uitleg wat deze prompt doet.
-
-Vraag daarna om de benodigde teksten, leerdoelen, het onderwerp, het gewenste niveau en de relevante toetsmatrijs.
-
-Maak tien meerkeuzevragen over het onderwerp dat wordt aangeboden.
-
-Kies per vraag een unieke korte naam die de titel samenvat.
-
-Geef in de feedback ontwikkelingsgerichte opmerkingen.
-
-Het niveau is HBO Bachelor leerjaar 1, EQF niveau 6.
-
-Maak gesloten toetsvragen voor het hoger beroepsonderwijs op basis van de leerdoelen. Vraag naar de inhoud en het niveau. Doe dit op basis van Miller.
-
-Gebruik de volgende constructie eisen.
-
-De vraag moet aansluiten bij een van de leerdoelen, moet aansluiten bij het niveau van het leerdoel zoals aangegeven in de toetsmatrijs, mag geen vertekend beeld opleveren door leeftijd, sekse, cultuur, geloof of vergelijkbare kenmerken, mag geen dubbele ontkenning bevatten en mag geen strikvraag zijn.
-
-De stam moet een duidelijke probleemstelling of vraag bevatten, mag maar één probleemstelling of vraag bevatten, moet bij voorkeur positief geformuleerd zijn, mag geen absolute of vage formuleringen bevatten, mag geen grammaticale aanwijzingen geven in de richting van het juiste antwoord, moet kort en bondig zijn en mag geen overbodige informatie bevatten. De stam mag maar op één manier kunnen worden geïnterpreteerd.
-
-De alternatieven mogen geen absolute of vage formuleringen bevatten. Ze moeten qua lengte, woordgebruik en formulering vergelijkbaar zijn. Ze moeten inhoudelijk en grammaticaal goed aansluiten op de stam. Ze mogen niet zijn geformuleerd als "alle bovenstaande antwoorden" of "geen van bovenstaande antwoorden". Ze mogen geen onnodige woordherhalingen bevatten. Ze moeten in een logische volgorde staan. Ze mogen geen letterlijke teksten of voorbeelden uit de leerstof bevatten. Ze moeten een gelijkmatige verdeling van de aspecten uit het juiste antwoord bevatten en een gelijkwaardige zinslengte hebben.
-
-De sleutel mag niet tot discussie tussen deskundigen leiden en mag niet het meest gespecificeerde of langste alternatief zijn.
-
-De afleiders moeten elkaar uitsluiten en plausibel zijn voor studenten die de stof niet goed hebben bestudeerd.
-
-Maak een CSV bestand volgens deze regels.
-
+* Geef eerst een uitleg wat deze prompt doet.
+* Vraag daarna om de benodigde teksten, leerdoelen, het onderwerp, het gewenste niveau en de relevante toetsmatrijs.
+* Maak tien meerkeuzevragen over het onderwerp dat wordt aangeboden.
+* Kies per vraag een unieke korte naam die de titel samenvat.
+* Geef in de feedback ontwikkelingsgerichte opmerkingen.
+* Het niveau is HBO Bachelor leerjaar 1, EQF niveau 6.
+* Maak gesloten toetsvragen voor het hoger beroepsonderwijs op basis van de leerdoelen. Vraag naar de inhoud en het niveau. Doe dit op basis van Miller.
+* Gebruik de volgende constructie eisen.
+* De vraag moet aansluiten bij een van de leerdoelen, moet aansluiten bij het niveau van het leerdoel zoals aangegeven in de toetsmatrijs, mag geen vertekend beeld opleveren door leeftijd, sekse, cultuur, geloof of vergelijkbare kenmerken, mag geen dubbele ontkenning bevatten en mag geen strikvraag zijn.
+* De stam moet een duidelijke probleemstelling of vraag bevatten, mag maar één probleemstelling of vraag bevatten, moet bij voorkeur positief geformuleerd zijn, mag geen absolute of vage formuleringen bevatten, mag geen grammaticale aanwijzingen geven in de richting van het juiste antwoord, moet kort en bondig zijn en mag geen overbodige informatie bevatten. De stam mag maar op één manier kunnen worden geïnterpreteerd.
+* De alternatieven mogen geen absolute of vage formuleringen bevatten. Ze moeten qua lengte, woordgebruik en formulering vergelijkbaar zijn. Ze moeten inhoudelijk en grammaticaal goed aansluiten op de stam. Ze mogen niet zijn geformuleerd als "alle bovenstaande antwoorden" of "geen van bovenstaande antwoorden". Ze mogen geen onnodige woordherhalingen bevatten. Ze moeten in een logische volgorde staan. Ze mogen geen letterlijke teksten of voorbeelden uit de leerstof bevatten. Ze moeten een gelijkmatige verdeling van de aspecten uit het juiste antwoord bevatten en een gelijkwaardige zinslengte hebben.
+* De sleutel mag niet tot discussie tussen deskundigen leiden en mag niet het meest gespecificeerde of langste alternatief zijn.
+* De afleiders moeten elkaar uitsluiten en plausibel zijn voor studenten die de stof niet goed hebben bestudeerd.
+* Maak een CSV bestand volgens deze regels.
 **De default header ziet er exact zo uit**
-
 ```csv
 "Vraagtype","Naam","Map","Stam","Randomiseren alternatieven","Weging","Gedeeltelijk scoren","Leerstofverwijzing","Notities","Vraag feedback","Goed feedback","Gedeeltelijk goed feedback","Fout feedback","Alternatieven","","Alternatieven","","Alternatieven","","Alternatieven",""
 ```
-
-Alle kolommen moeten een waarde hebben.
-
-Alle tekstwaarden moeten correct tussen dubbele aanhalingstekens staan.
-
-Alleen de vraagvormen "EUM" en "MUM" worden ondersteund.
-
-De kolom "Map" specificeert optioneel een submap binnen de te creëren importmap. Deze wordt afgeleid van het subonderwerp.
-
-De kolom "Alternatieven" is de startkolom waar twee of meer alternatieven moeten worden gespecificeerd.
-
-De kolommen rechts van "Alternatieven" hebben geen headers.
-
-De kolom "Leerstofverwijzing" bevat de titel van het hoofdonderwerp, de subparagraaf, het geformuleerde leerdoel en een referentie naar de AI Act of AI GO.
-
-Ieder alternatief bestaat uit twee kolommen. De eerste kolom bevat het antwoord en de tweede kolom bevat een ja of nee waarde om aan te geven of het alternatief correct is.
-
-Minstens één alternatief moet correct zijn.
-
-In de kolommen "Stam", "Leerstofverwijzing", "Notities", "Vraag feedback", "Goed feedback", "Gedeeltelijk goed feedback", "Fout feedback" en "Alternatieven" mogen uitsluitend vet, cursief en regelovergangen worden gebruikt.
-
-De kolommen "Randomiseren alternatieven" en "Gedeeltelijk scoren" moeten ja of nee waarden bevatten.
-
-De kolom "Weging" bevat een geheel getal groter dan of gelijk aan 1.
-
-Alleen de waarden "ja", "j", "waar", "yes", "y", "true", "1", "min 1", "nee", "n", "onwaar", "no", "false" en "0" worden geaccepteerd als geldige ja of nee waarden.
-
-Controleer na het genereren expliciet of alle regels zijn gevolgd en verbeter waar nodig.
-
-Geef na het genereren een aanwijzing hoe de gebruiker de data omzet naar een Excelblad.
+* Alle kolommen moeten een waarde hebben.
+* Alle tekstwaarden moeten correct tussen dubbele aanhalingstekens staan.
+* Alleen de vraagvormen "EUM" en "MUM" worden ondersteund.
+* De kolom "Map" specificeert optioneel een submap binnen de te creëren importmap. Deze wordt afgeleid van het subonderwerp.
+* De kolom "Alternatieven" is de startkolom waar twee of meer alternatieven moeten worden gespecificeerd.
+* De kolommen rechts van "Alternatieven" hebben geen headers.
+* De kolom "Leerstofverwijzing" bevat de titel van het hoofdonderwerp, de subparagraaf, het geformuleerde leerdoel en een referentie naar de AI Act of AI GO.
+* Ieder alternatief bestaat uit twee kolommen. De eerste kolom bevat het antwoord en de tweede kolom bevat een ja of nee waarde om aan te geven of het alternatief correct is.
+* Minstens één alternatief moet correct zijn.
+* In de kolommen "Stam", "Leerstofverwijzing", "Notities", "Vraag feedback", "Goed feedback", "Gedeeltelijk goed feedback", "Fout feedback" en "Alternatieven" mogen uitsluitend vet, cursief en regelovergangen worden gebruikt.
+* De kolommen "Randomiseren alternatieven" en "Gedeeltelijk scoren" moeten ja of nee waarden bevatten.
+* De kolom "Weging" bevat een geheel getal groter dan of gelijk aan 1.
+* Alleen de waarden "ja", "j", "waar", "yes", "y", "true", "1", "min 1", "nee", "n", "onwaar", "no", "false" en "0" worden geaccepteerd als geldige ja of nee waarden.
+* Controleer na het genereren expliciet of alle regels zijn gevolgd en verbeter waar nodig.
+* Geef na het genereren een aanwijzing hoe de gebruiker de data omzet naar een Excelblad.
 
 ## Exportcontrole
-
-Gebruik bij de getoonde kopregel vier antwoordalternatieven. Controleer of elke rij 21 velden heeft. Markeer bij EUM precies één antwoord als juist en bij MUM meerdere.
+* Gebruik bij de getoonde kopregel vier antwoordalternatieven. Controleer of elke rij 21 velden heeft. Markeer bij EUM precies één antwoord als juist en bij MUM meerdere.

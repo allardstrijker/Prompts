@@ -103,3 +103,19 @@ dialog::backdrop {background:#15193899}
 #detail-voorbeeld p{margin:0}
 @media(max-width:1024px){.workspace,.workspace.sidebar-collapsed{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){header{position:static;padding:.75rem}.workspace{padding:.75rem}.panel{padding:.8rem}.detail-header-bar{flex-wrap:wrap}.acties{width:100%}.acties button{flex:auto;min-height:44px}.col-center,.col-right,.col-sidebar{min-width:0}}
+
+.weergave{display:inline-flex;flex-wrap:wrap;background:#eef2f8;padding:4px;border-radius:10px;margin-bottom:.75rem;gap:3px}
+.weergave button{border:0;border-radius:7px;background:transparent;color:#334155;cursor:pointer;font-size:.88rem;font-weight:600;padding:.6rem .8rem}
+.weergave button[aria-pressed=true]{color:white;background:#4338ca}
+#weergave{overflow-wrap:anywhere;line-height:1.42;font-size:.96rem}
+#weergave h1{font-size:1.25rem;margin:0}
+#weergave h2{font-size:1.08rem;margin:1em 0 0;color:#253976}
+#weergave h3,#weergave h4{font-size:1rem;margin:.25rem 0 0}
+#weergave :is(p,ol,ul,li),#detail-voorbeeld p{margin:0}
+#weergave :is(ul,ol){padding-left:1.45rem}
+#weergave table{border-collapse:collapse;display:block;overflow:auto}
+#weergave :is(th,td){border:1px solid #d5dfea;text-align:left;padding:.25rem .4rem}
+#weergave pre,#detail-voorbeeld pre{overflow:auto;white-space:pre;background:#edf2f7;padding:.45rem;margin:.2rem 0}
+#detail-voorbeeld{white-space:normal;line-height:1.42}
+#detail-voorbeeld strong{color:#253976}
+textarea.code{line-height:1.38}
