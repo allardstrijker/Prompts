@@ -7,14 +7,17 @@ tags:
 wat_doet_het: |
   Verbindt opleidingskaders met een visie in vier delen, een missie, een strategie en een centrale beroepsopdracht.
 voorbeeld: |
-  **Context en niveau**
-  Facility Management, curriculumteam.
-  **Doel**
-  Het team wil vanuit de beroepsopdracht keuzes maken over praktijkleren en maatschappelijke verantwoordelijkheid.
-  **Inhoud en voorwaarden**
-  Gebruik als voorbeeld een wijkcentrum dat veilig en energiezuinig moet functioneren. Scheid de meegegeven uitgangspunten van nieuwe ontwerpvoorstellen.
-  **Opdracht**
-  Ontwerp een conceptvisie voor een fictieve bachelor Facility Management. Het profiel noemt veilige dienstverlening, de instelling stimuleert duurzaamheid en de opleiding kiest voor leren in de wijk. Maak expliciet welke onderbouwing nog ontbreekt.
+  Onderwijs: Hoger Beroeps Onderwijs
+  Opleidingsnaam: Facility Management
+  Domein: Economie
+  TotaalEC: 240
+  Variant: Voltijd
+  Niveau: NLQF6
+  Landelijk opleidingsdocument: https://www.vereniginghogescholen.nl/system/profiles/documents/000/000/351/original/LOP_Facility_Management.pdf?1751364224
+  Visie stukken instelling: https://cms.web.hva.nl/sites/default/files/imported/2025-04/hva-instellingsplan-2021-2026.pdf
+  Visie stukken opleiding: https://www.han.nl/opleidingen/hbo/facility-management/voltijd/praktische-info/fm-opleidingsstatuut-en-onderwijs-en-examenregeling-bacheloropleiding-facility-management.pdf
+  
+  Gebruik de genoemde stukken van de HvA en de HAN als afzonderlijke voorbeelden. Vraag welk instellingskader leidend is en welke passages beschikbaar zijn. Presenteer ze niet als gezamenlijk vastgesteld beleid.
 gespreksopeningen: ""
 bronnen: |
   Landelijk opleidingsprofiel, instellingsstrategie, onderwijsvisie, toetsbeleid, afspraken over AI, OER en toepasselijk beoordelingskader.

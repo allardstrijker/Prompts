@@ -7,14 +7,7 @@ tags:
 wat_doet_het: |
   Ontwerpt een herkenbaar en visueel consistent icoon voor een cursus, les, onderwerp of leeractiviteit volgens een vaste grafische stijl.
 voorbeeld: |
-  **Context en niveau**
-  Docentenworkshop formatief handelen.
-  **Doel**
-  Deelnemers herkennen de cyclus van feedback geven en opnieuw proberen.
-  **Inhoud en voorwaarden**
-  Het beeld moet op een cursustegel van 200 bij 200 pixels ook op een telefoon herkenbaar blijven.
-  **Opdracht**
-  Ontwerp een vierkant cursusicoon voor formatief handelen. Gebruik twee tekstballonnen en een terugkerende pijl om feedback zichtbaar te maken. Laat tekst weg.
+  Maak een vierkant icoon voor de cursus Digitale Geletterdheid en AI. Behoud de centrale gloeilamp met tandwiel en de voorgeschreven kleuren. Verbeeld in de vier cirkels broncontrole, een gesprek met AI, privacy en kritisch denken. Gebruik geen tekst.
 gespreksopeningen: ""
 bronnen: ""
 ---

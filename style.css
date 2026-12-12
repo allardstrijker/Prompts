@@ -131,3 +131,5 @@ textarea.code{line-height:1.38}
 #weergave th{background:#eef2ff;text-align:left}
 #weergave tbody tr:nth-child(even){background:#f8fafc}
 #weergave a{color:#304aad;text-decoration:underline}
+
+#detail-voorbeeld{max-height:68vh;overflow:auto}#detail-voorbeeld table{display:block;overflow:auto;font-size:.83rem}#detail-voorbeeld td,#detail-voorbeeld th{border:1px solid #cbd5e1;padding:.2rem}

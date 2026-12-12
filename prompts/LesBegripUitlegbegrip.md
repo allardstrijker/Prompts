@@ -8,14 +8,10 @@ tags:
 wat_doet_het: |
   Legt een moeilijk begrip begrijpelijk uit aan de hand van een voorbeeld en controleert met een vervolgvraag of de student het begrip beheerst.
 voorbeeld: |
-  **Context en niveau**
-  Tourism Management, eerste jaar zonder voorkennis.
-  **Doel**
-  Ik wil een oorzaak, een gevolg en een terugkoppeling kunnen onderscheiden in een toeristisch systeem.
-  **Inhoud en voorwaarden**
-  Gebruik bezoekersdrukte, leefbaarheid en aantrekkelijkheid van de binnenstad. Leg elk begrip uit voordat je mij vraagt het toe te passen.
-  **Opdracht**
-  Leg systeemdenken uit aan een eerstejaarsstudent Tourism Management. Gebruik een drukke binnenstad als voorbeeld en laat mij daarna zelf een terugkoppeling tussen bezoekersdrukte en leefbaarheid beschrijven.
+  Living systems thinking in het kader van HBS tourism management
+  
+  Studiejaar: eerste jaar. Mijn eigen uitleg: ik denk dat meer toeristen altijd tot meer inkomsten leiden.
+  Fictieve oefenpassage: meer bezoekers leveren extra bestedingen op, maar drukte kan de aantrekkelijkheid van een bestemming verminderen. Dat kan weer invloed hebben op het aantal bezoekers. Gebruik deze passage voor de uitleg en de controlevraag.
 gespreksopeningen: ""
 bronnen: ""
 ---

@@ -22,6 +22,8 @@ voorbeeld: |
   Ja,Goed
   Nee,Goed
   ```
+  
+  Onderzoeksvraag: hoe verschilt de gerapporteerde ervaring tussen respondenten die wel en geen proeftoets maakten?
 gespreksopeningen: ""
 bronnen: ""
 ---

@@ -7,14 +7,30 @@ tags:
 wat_doet_het: |
   Ontwikkelt meerkeuzevragen op basis van leerdoelen en vakinhoud, met een duidelijke vraagstelling, een correct antwoord en geloofwaardige afleiders.
 voorbeeld: |
-  **Context en niveau**
-  Hotelmanagement, propedeuse.
-  **Doel**
-  De student past de formule voor bezettingsgraad zelfstandig toe en kiest de beschikbare capaciteit als noemer.
-  **Inhoud en voorwaarden**
-  Neem een hotel met 120 kamers waarvan 20 buiten gebruik zijn en 75 bezet. Vermeld expliciet dat kamers buiten gebruik niet beschikbaar zijn.
-  **Opdracht**
-  Maak één meerkeuzevraag met vier alternatieven voor eerstejaarsstudenten. Leerdoel is het berekenen van de gemiddelde bezetting. Geef als leerstof dat de bezettingsgraad het aantal bezette kamers gedeeld door het aantal beschikbare kamers maal 100% is.
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  1. Begrip van basisprincipes en technologieën van AI -Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.
+  2. Ontwikkelen van digitale vaardigheden en AI - Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.
+  3. Toepassen van generatieve AI in beroep -AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.
+  4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI - Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.
+  5. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  6. Innovatie met generatieve AI - AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.
+  7. Ontwikkelen en uitvoeren van visie en beleid - AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing.
+  
+  Behandelde leerstof bij kritisch omgaan met AI: een bronvermelding is een aanwijzing, geen bewijs. Controleer auteur, titel en datum bij de uitgever. Vergelijk de bewering met de oorspronkelijke passage. Een bestaande publicatie kan iets anders beweren dan de samenvatting. Is de passage niet te vinden, markeer de claim als onbevestigd. Een vrijwillige enquête onder één klas rechtvaardigt geen conclusie over alle studenten.
+  Selectie uit de toetsmatrijs: één toepassingsvraag op Knows How bij doel 5 over de reikwijdte van een conclusie. Gebruik vier antwoordmogelijkheden met één juiste keuze.
 gespreksopeningen: ""
 bronnen: ""
 ---

@@ -7,14 +7,28 @@ tags:
 wat_doet_het: |
   Werkt een leeractiviteit uit voor de klas en online, met instructies, didactische onderbouwing en alternatieven.
 voorbeeld: |
-  **Context en niveau**
-  Social Work, eerste jaar.
-  **Doel**
-  De student markeert feitelijke observaties en herschrijft een interpretatie als toetsbare observatie.
-  **Inhoud en voorwaarden**
-  Gebruik “De bezoeker keek drie keer op zijn telefoon en had geen interesse”. Laat duo’s de formulering vergelijken en kort feedback geven.
-  **Opdracht**
-  Ontwerp een activiteit van 30 minuten voor 20 studenten om feit en interpretatie in observatieverslagen te onderscheiden. Geef een klassikale en een online uitvoering met dezelfde leeropbrengst.
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  4. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  Lesdoelen: 
+  4.1. Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
+  4.2. Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
+  4.3. Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
+  4.4. Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
+  
+  Nummering: lees 4 en 4.1 tot en met 4.4 hier als lokale nummers van dit voorbeeld. Koppel de inhoud aan cursusdoel 5, Kritisch omgaan met AI, uit het volledige cursusoverzicht. Gebruik de lestitels voor de koppeling.
 gespreksopeningen: ""
 bronnen: |
   http://dgai.allardstrijker.nl

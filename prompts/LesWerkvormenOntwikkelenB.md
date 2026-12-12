@@ -7,14 +7,28 @@ tags:
 wat_doet_het: |
   Werkt een gekozen werkvorm uit voor online onderwijs met digitale hulpmiddelen en aandacht voor verantwoord gebruik van AI.
 voorbeeld: |
-  **Context en niveau**
-  Online onderzoeksonderwijs, tweede jaar.
-  **Doel**
-  De student formuleert bruikbare feedback over de aansluiting tussen onderzoeksvraag, steekproef en methode.
-  **Inhoud en voorwaarden**
-  Laat tweetallen een concept over studentmotivatie beoordelen. De onderzoeker wil alleen de actiefste studenten interviewen. Vraag om een concreet verbeteradvies.
-  **Opdracht**
-  Bedenk drie online werkvormen voor 18 studenten die een onderzoeksopzet van een medestudent beoordelen. Er zijn 20 minuten zelfstandig werk en 30 minuten online overleg beschikbaar.
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  4. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  Lesdoelen: 
+  4.1. Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
+  4.2. Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
+  4.3. Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
+  4.4. Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
+  
+  Nummering: lees 4 en 4.1 tot en met 4.4 hier als lokale nummers van dit voorbeeld. Koppel de inhoud aan cursusdoel 5, Kritisch omgaan met AI, uit het volledige cursusoverzicht. Gebruik de lestitels voor de koppeling.
 gespreksopeningen: ""
 bronnen: |
   http://dgai.allardstrijker.nl

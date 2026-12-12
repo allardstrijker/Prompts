@@ -15,6 +15,8 @@ voorbeeld: |
   Gebruik alleen de twee fictieve fragmenten. Vermeld per thema de relevante passage en één ontwerpvraag voor het curriculumteam.
   **Opdracht**
   Gebruik deze fictieve beleidsfragmenten. De instelling wil de regionale samenwerking versterken. De opleiding wil studenten laten ontwerpen met bewoners en de milieuimpact laten verantwoorden. Leid hieruit twee strategische thema’s af.
+  
+  Opleiding: fictieve bachelor Facility Management, domein Economie. Samenvatting van stap 1: de opleiding wil voorzieningen samen met bewoners verbeteren. De missie is toegankelijke dienstverlening met een kleinere ecologische voetafdruk. Behandel de twee beleidsfragmenten als oefenmateriaal.
 gespreksopeningen: ""
 bronnen: |
   Instellingsstrategie, onderwijsvisie en beleid voor toetsing en AI.

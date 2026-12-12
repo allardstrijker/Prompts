@@ -7,14 +7,30 @@ tags:
 wat_doet_het: |
   Begeleidt docenten bij het ontwerpen van een samenhangend lesplan met concrete leerdoelen, activerende werkvormen, een tijdsplanning en formatieve evaluatie.
 voorbeeld: |
-  **Context en niveau**
-  Onderzoeksvaardigheden, eerste jaar.
-  **Doel**
-  De student kiest bij een responsberekening de juiste noemer en verklaart het verschil tussen respons en tevredenheid.
-  **Inhoud en voorwaarden**
-  Van 200 uitgenodigde studenten antwoorden er 50, waarvan 40 tevreden zijn. Oefen met één vergelijkbaar voorbeeld voordat de student zelfstandig rekent.
-  **Opdracht**
-  Maak een lesplan van 90 minuten voor 22 eerstejaarsstudenten die percentages kennen maar moeite hebben met verschillende noemers. Laat hen twee responspercentages berekenen en uitleggen waarom deze verschillen.
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  4. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  Lesdoelen: 
+  4.1. Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
+  4.2. Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
+  4.3. Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
+  4.4. Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
+  
+  De les is op locatie met 24 studenten in groepjes van vier. Beschikbaar zijn 30 minuten individuele voorbereiding, 120 minuten bijeenkomst en 30 minuten individuele verwerking.
+  
+  Nummering: lees 4 en 4.1 tot en met 4.4 hier als lokale nummers van dit voorbeeld. Koppel de inhoud aan cursusdoel 5, Kritisch omgaan met AI, uit het volledige cursusoverzicht. Gebruik de lestitels voor de koppeling.
 gespreksopeningen: |
   Maak een lessenserie
   Geef een voorbeeld van een les

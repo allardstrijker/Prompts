@@ -7,14 +7,30 @@ tags:
 wat_doet_het: |
   Onderzoekt waar AI het werk van studenten kan overnemen en adviseert hoe hun eigen prestaties zichtbaar blijven.
 voorbeeld: |
-  **Context en niveau**
-  Bestuurskunde, tweede jaar.
-  **Doel**
-  De student weegt belangen van bewoners, ondernemers en gemeente en licht toe waarom één belang zwaarder weegt.
-  **Inhoud en voorwaarden**
-  Het onderwerp is een autovrij centrum. AI mag worden gebruikt voor brainstormen. Geef aan welk aanvullend bewijs de zelfstandige afweging zichtbaar kan maken.
-  **Opdracht**
-  Analyseer deze toetsopdracht. “Schrijf thuis een advies van 1500 woorden over een fictieve gemeente. Alleen het eindproduct telt.” Het leerdoel is zelfstandig belangen afwegen. Waar ontbreekt bewijs van de eigen afweging?
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  4. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  Lesdoelen: 
+  4.1. Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
+  4.2. Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
+  4.3. Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
+  4.4. Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
+  
+  Analyseer deze fictieve toetsopdracht bij de vier lesdoelen: “Beoordeel de betrouwbaarheid van een gegenereerd nieuwsbericht aan de hand van twee bronnen en adviseer de redactie.” Alleen het eindadvies wordt ingeleverd. Onderzoek welk deel van het controleproces daarmee zichtbaar is.
+  
+  Nummering: lees 4 en 4.1 tot en met 4.4 hier als lokale nummers van dit voorbeeld. Koppel de inhoud aan cursusdoel 5, Kritisch omgaan met AI, uit het volledige cursusoverzicht. Gebruik de lestitels voor de koppeling.
 gespreksopeningen: |
   Analyseer dit toetsplan op risico's m.b.t. generatieve AI
   In hoeverre is deze toets nog valide in het AI-tijdperk?

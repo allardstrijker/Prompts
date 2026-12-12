@@ -15,6 +15,8 @@ voorbeeld: |
   Ga uit van 60 EC per jaar. Toon per jaar een samenhangende reeks leeractiviteiten en toetsmomenten en controleer de optelling van de studiepunten.
   **Opdracht**
   Verdeel 240 EC over vier leerjaren voor een fictieve bachelor met de deeltaken analyseren, ontwerpen, uitvoeren en evalueren. Geef per cursus de toetsvorm en laat de zelfstandigheid toenemen.
+  
+  Strategische thema’s: toegankelijke dienstverlening en duurzaam ontwerpen. Verbind de deeltaken aan deze thema’s. Reserveer in jaar 3 een interdisciplinaire cursus van 30 EC. Gebruik de vier deeltaken als hoofdcategorieën en verfijn ze voor de verdeling per 5 EC.
 gespreksopeningen: ""
 bronnen: ""
 ---

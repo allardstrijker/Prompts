@@ -7,14 +7,9 @@ tags:
 wat_doet_het: |
   Neemt een adaptieve toets over de AI Act af, geeft studieadvies en maakt een CSV met vragen die aansluiten bij de aangeleverde kaders.
 voorbeeld: |
-  **Context en niveau**
-  Docentprofessionalisering, bachelorniveau.
-  **Doel**
-  Ik wil kunnen beredeneren welke vragen over risico’s en menselijk toezicht bij een toepassing in het onderwijs relevant zijn.
-  **Inhoud en voorwaarden**
-  Gebruik als oefensituatie een docent die gegenereerde feedback controleert. Gebruik de aangeleverde kaders voor de precieze onderwerpen en verwijzingen.
-  **Opdracht**
-  Ik wil mijn kennis van de AI Act toetsen op bachelorniveau. Gebruik zeven adaptieve vragen. Controleer eerst of de kaders DGAI en AI GO beschikbaar zijn en vraag mij ontbrekende documenten te uploaden voordat je begint.
+  http://dgai.allardstrijker.nl
+  
+  Gebruik de zeven hoofdonderwerpen van Digitale Geletterdheid en AI voor een diagnostische toets op bachelorniveau. Vraag eerst om de bestanden met de kaders DGAI en AI GO en een controleerbare versie van de AI Act. Begin pas met toetsen als de benodigde passages beschikbaar zijn.
 gespreksopeningen: ""
 bronnen: |
   NPULS 2025 AI GO Raamwerk AI Geletterdheid in het Onderwijs.pdf

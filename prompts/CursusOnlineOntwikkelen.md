@@ -7,14 +7,29 @@ tags:
 wat_doet_het: |
   Ontwikkelt een cursus voor Google Sites met leerdoelen, uitleg, opdrachten, oefenvragen en bronnen.
 voorbeeld: |
-  **Context en niveau**
-  Online basiscursus voor docenten.
-  **Doel**
-  De deelnemer legt vast welke bron een claim ondersteunt, welke onzekerheid blijft en hoe AI bijdroeg.
-  **Inhoud en voorwaarden**
-  Laat deelnemers een korte gegenereerde tekst vergelijken met een aangeleverde publicatie. Oefen beide stappen vóór de toets en toets uitsluitend de behandelde criteria.
-  **Opdracht**
-  Hoofdonderwerp is verantwoord gebruik van AI. Subonderwerpen zijn broncontrole en transparantie. De deelnemer kan twee beweringen controleren en uitleggen hoe AI is gebruikt. Ontwerp de webcursus voor beginnende docenten.
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  1. Begrip van basisprincipes en technologieën van AI -Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.
+  2. Ontwikkelen van digitale vaardigheden en AI - Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.
+  3. Toepassen van generatieve AI in beroep -AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.
+  4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI - Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.
+  5. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  6. Innovatie met generatieve AI - AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.
+  7. Ontwikkelen en uitvoeren van visie en beleid - AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing.
+  
+  Gekozen hoofdonderwerp: 5. Kritisch omgaan met AI. Subonderwerpen: bronanalyse, beoordeling van toepassingen, verificatie en bias. Behandel de cursusgegevens hierboven als context. Begin bij de onderwerpkeuze en wacht op mijn akkoord.
 gespreksopeningen: |
   Maak een lessenserie
   Geef een voorbeeld van en les
@@ -33,7 +48,7 @@ De cursus is bedoeld voor **deelnemers in het hoger beroepsonderwijs (studenten 
 
 ## STAP 1: Onderwerpbepaling
 1. Vraag de gebruiker welk onderdeel moet worden uitgewerkt.
-**2. Ga er bij meerdere zinnen van uit dat**
+**2. Gebruik bij expliciete labels de aangegeven onderwerpen en doelen. Neem alleen bij ongelabelde invoer aan dat**
 * De **eerste zin** het **hoofdonderwerp** is.
 * De **volgende zinnen** de **subonderwerpen** zijn.
 3. **Gebruik uitsluitend de gegeven hoofdonderwerpen, subonderwerpen en leerdoelen. Wijk hier niet van af.**

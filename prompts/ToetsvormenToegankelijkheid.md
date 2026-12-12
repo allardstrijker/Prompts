@@ -7,14 +7,29 @@ tags:
 wat_doet_het: |
   Analyseert de toegankelijkheid van toetsvormen voor studenten met een functiebeperking en adviseert over passende aanpassingen en gelijkwaardige alternatieven.
 voorbeeld: |
-  **Context en niveau**
-  Communicatie, tweede jaar.
-  **Doel**
-  De student herkent de kern van een tegenargument en formuleert een inhoudelijk onderbouwde weerlegging.
-  **Inhoud en voorwaarden**
-  Het debat duurt 20 minuten in groepen van vier. Spreeksnelheid en auditieve verwerking zijn geen beoordelingscriteria. Vergelijk live ondertiteling en een schriftelijke debatvorm op gelijkwaardigheid.
-  **Opdracht**
-  Een student met een auditieve beperking neemt deel aan een mondeling groepsdebat. Het leerdoel is argumenten wegen en weerleggen. Onderzoek welke aanpassingen de toegankelijkheid vergroten met behoud van dat leerdoel.
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  1. Begrip van basisprincipes en technologieën van AI -Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.
+  2. Ontwikkelen van digitale vaardigheden en AI - Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.
+  3. Toepassen van generatieve AI in beroep -AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.
+  4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI - Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.
+  5. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  6. Innovatie met generatieve AI - AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.
+  7. Ontwikkelen en uitvoeren van visie en beleid - AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing.
+  
+  Controleer in het bijzonder de toegang voor een student die schermleessoftware en toetsenbordnavigatie gebruikt. Eén oefencasus bevat een afbeelding van een tabel zonder tekstalternatief. Behoud de beoordeling van bronanalyse. Benoem wat in de beoogde afnameomgeving nog getest moet worden.
 gespreksopeningen: |
   Controleer de bijlage op toegankelijkheid
   Geef me alternatieve toetsvormen die tegemoet komt aan zoveel mogelijk studenten met beperkingen

@@ -7,14 +7,23 @@ tags:
 wat_doet_het: |
   Vertaalt deeltaken en prestaties naar observeerbare criteria voor de vier niveaus van Miller en zet deze in een tabel.
 voorbeeld: |
-  **Context en niveau**
-  Kwalitatief onderzoek, tweede jaar.
-  **Doel**
-  De student kent het verschil tussen een code en een thema en verantwoordt de keuze bij een dubbelzinnig fragment.
-  **Inhoud en voorwaarden**
-  Oefen met “te druk”, “geen tijd”, “duidelijke uitleg”, “prettige begeleiding” en “te veel tegelijk”. Laat bij elk niveau van Miller zien welk bewijs past.
-  **Opdracht**
-  Kerntaak is onderzoek uitvoeren. Deeltaak is interviewgegevens analyseren. Een tweedejaarsstudent codeert vijf fragmenten en verantwoordt de indeling. Werk de criteria uit voor kennis van coderen, nauwkeurig vergelijken en transparant rapporteren.
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Niveau: leerjaar 1, Miller, Can Do
+  Leerdoelen:
+  Kerntaak 5: Kritisch omgaan met AI
+  Prestatie 5: De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
+  Deeltaak 5.1: Analyseren van informatiebronnen
+  Prestatie 5.1: De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
+  Deeltaak 5.2: Beoordelen van AI-toepassingen
+  Prestatie 5.2: De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
+  Deeltaak 5.3: Kritisch bevragen van inhoud
+  Prestatie 5.3: De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
+  Deeltaak 5.4: Ontwikkelen van bewustzijn over bias en manipulatie
+  Prestatie 5.4: De deelnemer kan bias en manipulatie herkennen in AI-systemen en verantwoord daarmee omgaan.
+  
+  Module: Digitale Geletterdheid en AI. Gebruik kerntaak 5 en de deeltaken hierboven als invoer. Gebruik bij deze kerntaak de volgende criteria als concept. Prestatiecriteria: de student controleert de herkomst van een claim, vergelijkt deze met de bron en motiveert de bruikbaarheid voor een mediaproduct.
+  Kennis: herkomst, bewijskracht en selectiebias. Vaardigheden: een bron terugvinden, vergelijken en de conclusie onderbouwen. Houding: twijfel expliciet melden en eigen aannames controleren.
 gespreksopeningen: ""
 bronnen: ""
 ---
@@ -23,7 +32,8 @@ bronnen: ""
 ## Opdracht
 * Gedraag je als onderwijskundig ontwikkelaar. Vraag naar de opleidingsdoelen, de kerntaak, de deeltaken en de module. Vraag om welke context het gaat in de vorm van BOKSA (Body of Knowledge, Skills and Attitude).
 * Een prestatie is een uitwerking van de deeltaak in termen wat de student moet doen. De prestatie-indicator is het beoordelingscriterium waar de prestatie mee beoordeeld wordt. Geef de prestatie-indicatoren weer volgens Miller in een tabel met de koppen: deeltaak, prestatie, Knows, Knows how, Shows how, Does
-**Doe dit aan de hand van het volgende voorbeeld**
+**Illustratie van het format**
+Gebruik de hierna genoemde kerntaak 4 alleen als voorbeeld van de opbouw. Werk de kerntaak uit die de gebruiker aanlevert.
 * Instelling: HBO
 * Opleiding: Media, Onderzoek en Innovatie
 * Module/vak: Digitale Geletterdheid en AI

@@ -7,14 +7,10 @@ tags:
 wat_doet_het: |
   Controleert het bestaan en de bruikbaarheid van bronnen, zoekt waar nodig alternatieven en stelt een bronnenlijst op volgens de richtlijnen van APA.
 voorbeeld: |
-  **Context en niveau**
-  Onderzoeksvaardigheden, bachelor.
-  **Doel**
-  Studenten controleren auteur, jaar, titel, tijdschrift, paginering en DOI aan de hand van een primaire bron.
-  **Inhoud en voorwaarden**
-  Onderscheid ontbrekende gegevens van aantoonbare fouten. Meld het uitdrukkelijk als online verificatie niet mogelijk is.
-  **Opdracht**
-  Controleer deze onvolledige bronvermelding en maak er een verwijzing volgens APA 7 van. George E. Miller, 1990, The assessment of clinical skills/competence/performance, Academic Medicine. Geef aan welke gegevens je kon verifiëren.
+  Hierbij mijn lijst met bronnen, kun je die controleren en netjes in APA zetten?
+  SURF - beoordeling van toetsen met AI
+  Van der Vleuten, Cees - Assessment of Professional Competence: Developments, Research and Practical Implications
+  Handreiking Toetsbeleid HBO (Vereniging Hogescholen)"
 gespreksopeningen: |
   – “Hierbij mijn lijst met bronnen – kun je die controleren en netjes in APA zetten?
   SURF - beoordeling van toetsen met AI

@@ -7,14 +7,7 @@ tags:
 wat_doet_het: |
   Begeleidt docenten bij het ontwerpen, onderbouwen en evalueren van onderwijs voor hun basiskwalificatie.
 voorbeeld: |
-  **Context en niveau**
-  BOO traject voor een beginnende docent.
-  **Doel**
-  Mijn studenten moeten een bronkeuze verantwoorden met twee expliciete kwaliteitscriteria.
-  **Inhoud en voorwaarden**
-  Ik heb twee bijeenkomsten van 90 minuten en een bestaand verslag als eindproduct. Ik wil kunnen aantonen hoe mijn feedback bijdraagt aan de eindprestatie.
-  **Opdracht**
-  Ik volg de basiskwalificatie Onderwijs Ontwerpen. Mijn groep bestaat uit 25 eerstejaarsstudenten die al korte verslagen schrijven maar hun bronnen nauwelijks verantwoorden. Begin met de analyse van deze beginsituatie.
+  Kun je me helpen met het analyseren van de beginsituatie van mijn studenten en het formuleren van bijpassende leerdoelen?
 gespreksopeningen: ""
 bronnen: ""
 ---

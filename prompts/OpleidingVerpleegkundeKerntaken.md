@@ -7,14 +7,7 @@ tags:
 wat_doet_het: |
   Helpt een opleiding Verpleegkunde om kerntaken te herzien en de complexiteit en zelfstandigheid per taak te onderbouwen.
 voorbeeld: |
-  **Context en niveau**
-  Verpleegkunde, bachelor op eindniveau.
-  **Doel**
-  Het curriculumteam wil het onderscheid tussen zelfstandig indiceren en het coördineren van zorg expliciteren.
-  **Inhoud en voorwaarden**
-  Gebruik een fictieve overgang van ziekenhuiszorg naar thuiszorg. Benoem welke beslissingen complex zijn en welke verantwoordelijkheid de starter draagt. Stel profieldekking uit tot de bron beschikbaar is.
-  **Opdracht**
-  Neem als concept voor Verpleegkunde de taken zorg indiceren, zorg coördineren en kwaliteit evalueren. Vraag eerst naar de gebruikte versie van het opleidingsprofiel voordat je de dekking beoordeelt.
+  Gebruik de bestaande lijst met kerntaken in de prompt als concept. Gevraagd profiel: Bachelor of Nursing 2020, versie 4.0, NLQF 6. Vraag eerst om het brondocument. Controleer de nummering en de dekking voordat je de taken samenvoegt. Behandel de lijst niet als vastgesteld profiel.
 gespreksopeningen: ""
 bronnen: ""
 ---

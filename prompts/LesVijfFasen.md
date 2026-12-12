@@ -15,6 +15,8 @@ voorbeeld: |
   Gebruik “De cliënt miste twee afspraken en is ongemotiveerd”. Beoordeel op traceerbaarheid van de feiten en terughoudendheid bij conclusies.
   **Opdracht**
   Ontwerp een bijeenkomst van 175 minuten voor tweedejaarsstudenten Social Work. De student onderscheidt feiten en interpretaties in een cliëntverslag. Laat studenten hun analyse formatief vergelijken met die van een medestudent.
+  
+  Prestatiecriteria PI 1 tot en met PI 3, in volgorde: de student wijst de feitelijke observatie aan, benoemt de aanname en herschrijft de zin zonder een motief in te vullen. Koppel elk criterium aan de relevante fase.
 gespreksopeningen: ""
 bronnen: ""
 ---

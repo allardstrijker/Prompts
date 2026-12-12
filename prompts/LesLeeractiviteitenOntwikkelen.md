@@ -7,14 +7,30 @@ tags:
 wat_doet_het: |
   Koppelt de activiteiten van docent en student in vijf lesfasen aan leerdoelen en toetscriteria.
 voorbeeld: |
-  **Context en niveau**
-  Argumenteren, eerste jaar.
-  **Doel**
-  Studenten onderscheiden een standpunt, onderliggende aanname en tegenargument en beoordelen de relevantie van een bron.
-  **Inhoud en voorwaarden**
-  Gebruik de stelling dat aanwezigheid bij hoorcolleges verplicht moet zijn. Plan een les van 90 minuten met een korte individuele slotopdracht.
-  **Opdracht**
-  Plan een bijeenkomst over argumenteren voor 24 studenten. De student herkent een aanname en onderbouwt een tegenargument met een bron. Laat studenten feedback geven aan de hand van die twee criteria.
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  4. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  Lesdoelen: 
+  4.1. Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
+  4.2. Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
+  4.3. Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
+  4.4. Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
+  
+  Beoordeel of de student bij een gegenereerde claim de oorspronkelijke bron vindt, een afwijking aanwijst en de bruikbaarheid voor een publicatie beargumenteert. Gebruik deze criteria bij het feedbackmoment in fase 4.
+  
+  Nummering: lees 4 en 4.1 tot en met 4.4 hier als lokale nummers van dit voorbeeld. Koppel de inhoud aan cursusdoel 5, Kritisch omgaan met AI, uit het volledige cursusoverzicht. Gebruik de lestitels voor de koppeling.
 gespreksopeningen: ""
 bronnen: ""
 ---

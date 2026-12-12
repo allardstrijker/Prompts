@@ -15,6 +15,8 @@ voorbeeld: |
   Een reisorganisatie verliest klanten die het boekingsformulier niet begrijpen. Benoem bij elk thema een werkveldvraag en een observeerbare eindprestatie.
   **Opdracht**
   Onze fictieve onderwijsvisie benoemt inclusieve dienstverlening en digitale innovatie. Werkgevers vragen om toegankelijke reserveringssystemen. Koppel beide thema’s aan het werkveld van Tourism Management en het eindniveau.
+  
+  Fictief visiefragment Tourism Management: “Afgestudeerden ontwerpen boekingsprocessen die ook zonder digitale routine toegankelijk zijn.” Werk vanuit dit fragment en de genoemde werkgeversvraag.
 gespreksopeningen: ""
 bronnen: |
   Landelijk opleidingsprofiel vereniging hogescholen -

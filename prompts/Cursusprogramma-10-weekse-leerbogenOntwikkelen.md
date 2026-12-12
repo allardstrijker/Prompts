@@ -7,14 +7,38 @@ tags:
 wat_doet_het: |
   Verdeelt de studielast over tien weken en verbindt opeenvolgende leeractiviteiten met feedback en toetsing.
 voorbeeld: |
-  **Context en niveau**
-  Bestuurskunde, tweede jaar.
-  **Doel**
-  De student vergelijkt twee beleidsopties en motiveert de keuze vanuit minstens twee belangen.
-  **Inhoud en voorwaarden**
-  De gemeente wil een autoluw centrum. Laat studenten eerst samen belangen inventariseren, vervolgens conceptadviezen bespreken en ten slotte individueel verdedigen.
-  **Opdracht**
-  Plan tien weken van 5 EC rond beleidsadvies. De student onderscheidt belangen, weegt alternatieven en verdedigt een advies. Bouw de begeleiding af van een gezamenlijke casusanalyse naar zelfstandig adviseren.
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  1. Begrip van basisprincipes en technologieën van AI -Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.
+  2. Ontwikkelen van digitale vaardigheden en AI - Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.
+  3. Toepassen van generatieve AI in beroep -AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.
+  4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI - Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.
+  5. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  6. Innovatie met generatieve AI - AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.
+  7. Ontwikkelen en uitvoeren van visie en beleid - AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing.
+  
+  Werk binnen de cursus met doel 5. Prestatiecriteria: de student controleert de herkomst van een claim, vergelijkt deze met de bron en motiveert de bruikbaarheid voor een mediaproduct.
+  Kennis: herkomst, bewijskracht en selectiebias. Vaardigheden: een bron terugvinden, vergelijken en de conclusie onderbouwen. Houding: twijfel expliciet melden en eigen aannames controleren.
+  Aanvullende oefengegevens voor de andere doelen, telkens met kennis, toepassing en houding:
+  1. Leg met een voorbeeld het verschil uit tussen een vaste beslisregel en een gegenereerde tekst. Benoem onzekerheid.
+  2. Formuleer een zoekvraag en een prompt. Vergelijk de resultaten en documenteer de stappen.
+  3. Kies een toepassing voor een redactie en motiveer welke menselijke controle nodig is.
+  4. Signaleer een privacyrisico, gebruik de meegegeven regel en verantwoord de keuze voor minimale gegevens.
+  6. Vergelijk twee gegenereerde concepten aan de hand van de doelgroep en verwerk feedback.
+  7. Vertaal een meegegeven beleidsregel naar een transparante werkinstructie en benoem wie beslist.
+  Plan voor de negen onderwijsweken elk drie contacturen en verdeel de overige uren over voorbereiding, verwerking, toetsing en evaluatie.
 gespreksopeningen: ""
 bronnen: ""
 ---

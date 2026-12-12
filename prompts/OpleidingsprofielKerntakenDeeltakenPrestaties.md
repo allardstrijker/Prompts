@@ -7,14 +7,7 @@ tags:
 wat_doet_het: |
   Vertaalt een landelijk opleidingsprofiel naar kerntaken, deeltaken, beroepsprestaties en leeruitkomsten voor het curriculum.
 voorbeeld: |
-  **Context en niveau**
-  Bedrijfskunde, beoogd eindniveau bachelor.
-  **Doel**
-  De student moet een veranderadvies onderbouwen met een analyse van het probleem en belangen van betrokkenen.
-  **Inhoud en voorwaarden**
-  Gebruik een fictieve organisatie met lange doorlooptijden. Benoem per deeltaak een concreet beroepsproduct en markeer ontbrekende profielinformatie.
-  **Opdracht**
-  Gebruik dit fictieve profielfragment. Een beginnend adviseur onderzoekt een organisatievraag, vergelijkt oplossingen en begeleidt de invoering. Leid kerntaken, deeltaken en toetsbare prestaties af en geef aan hoe je de dekking controleert.
+  Kun je voor het profiel Verpleegkunde de kerntaken, deeltaken, prestaties en leeruitkomsten in een overzicht maken?
 gespreksopeningen: |
   Start
 bronnen: |

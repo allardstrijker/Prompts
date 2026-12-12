@@ -8,14 +8,27 @@ tags:
 wat_doet_het: |
   Helpt een docententeam een toetsplan te maken en beoordeelt de samenhang, uitvoerbaarheid en risico’s van ongewenst gebruik van AI.
 voorbeeld: |
-  **Context en niveau**
-  Projectmanagement, jaar 2.
-  **Doel**
-  De student schat kans en impact in en verdedigt een maatregel bij een vertraagde levering.
-  **Inhoud en voorwaarden**
-  Beoordeel risicoanalyse, planning en argumentatie. Reken per gesprek ook vijf minuten beoordelingstijd en rapporteer de benodigde docenturen.
-  **Opdracht**
-  Ons docententeam ontwikkelt een toetsplan voor Projectmanagement, jaar 2, 5 EC. Studenten analyseren risico’s en verdedigen een planning. Voorstel is een individueel plan en een gesprek van 15 minuten. Controleer de haalbaarheid voor 60 studenten en twee beoordelaars.
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  1. Begrip van basisprincipes en technologieën van AI -Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.
+  2. Ontwikkelen van digitale vaardigheden en AI - Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.
+  3. Toepassen van generatieve AI in beroep -AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.
+  4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI - Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.
+  5. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  6. Innovatie met generatieve AI - AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.
+  7. Ontwikkelen en uitvoeren van visie en beleid - AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing.
 gespreksopeningen: |
   "Ik wil een Toetsplan maken voor een summatieve toets in leerjaar 1."
   "Welke toetsvorm past bij mijn leerdoelen binnen AI-ethiek?"

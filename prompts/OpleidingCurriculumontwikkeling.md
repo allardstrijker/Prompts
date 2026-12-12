@@ -7,14 +7,48 @@ tags:
 wat_doet_het: |
   Koppelt competenties voor het gebruik van AI aan opleidingsdoelen, cursussen en lessen.
 voorbeeld: |
-  **Context en niveau**
-  Bachelor Communicatie, tweede jaar.
-  **Doel**
-  De student vergelijkt twee gegenereerde claims met oorspronkelijke bronnen en verantwoordt correcties in een logboek.
-  **Inhoud en voorwaarden**
-  De campagne betreft duurzaam reizen. Gebruik één onderbouwde en één onbevestigde claim en geef aan hoe de docent de controle kan beoordelen.
-  **Opdracht**
-  In onze fictieve opleiding Communicatie analyseren studenten doelgroepen en schrijven ze campagnes. Voeg aan de deeltaak bronnen beoordelen een leeruitkomst toe over het controleren van gegenereerde beweringen. Vraag naar het competentiekader als dat nodig is.
+  https://www.vereniginghogescholen.nl/profielenbank
+  https://www.vereniginghogescholen.nl/system/profiles/documents/000/000/116/original/LOP_bedrijfskunde.pdf?1738928790
+  Kerntaak 1: Leiderschap tonen en professioneel handelen
+  Leeruitkomst 1: De bedrijfskundige professional toont persoonlijk leiderschap en werkt zelfstandig vanuit professioneel vakmanschap en moreel kompas en reflecteert hierop om doelen voor (samenwerkende) organisaties te realiseren.
+  Deeltaken:
+  1.1 Zelfbewust en zelfsturend handelen
+  1.2 Reflecteren op professioneel handelen
+  1.3 Ethische afwegingen maken in complexe situaties
+  Bijbehorende prestaties:
+  Ontwikkelt een persoonlijk ontwikkelplan met reflectie op drijfveren en leerdoelen
+  Toont initiatief in projecten en neemt verantwoordelijkheid voor resultaten
+  Formuleert ethische dilemma's en beargumenteert keuzes in moreel complexe contexten
+  Kerntaak 2: Analyseren van ontwikkelingen en creëren van toekomstscenario's
+  Leeruitkomst 2: De bedrijfskundige professional analyseert met behulp van bedrijfskundige modellen en data relevante ontwikkelingen in de maatschappij, tussen organisaties en in organisaties en creëert, in interactie met stakeholders, scenario's voor de toekomst.
+  Deeltaken:
+  2.1 Verzamelen en interpreteren van interne en externe data
+  2.2 Identificeren van relevante trends en risico's
+  2.3 Ontwikkelen van scenario's en visies op de toekomst
+  Bijbehorende prestaties:
+  Maakt een omgevingsanalyse met behulp van modellen zoals PESTLE, SWOT
+  Voert data-analyse uit op basis van kwantitatieve en kwalitatieve bronnen
+  Ontwerpt en presenteert toekomstscenario's met impactanalyse voor de organisatie
+  Kerntaak 3: Verbinden van mensen en processen over grenzen heen
+  Leeruitkomst 3: De bedrijfskundige professional bouwt aan afstemming op en over de grenzen van functionele gebieden en organisaties om met mensen met verschillende expertises, culturele achtergronden, perspectieven en belangen te komen tot meervoudige waardevolle oplossingen.
+  Deeltaken:
+  3.1 Stakeholderanalyse en belangenafweging
+  3.2 Bevorderen van samenwerking in multidisciplinaire teams
+  3.3 Creëren van meervoudige waarde in verandertrajecten
+  Bijbehorende prestaties:
+  Maakt een stakeholderanalyse met gespreksplan
+  Fungeert als verbindende kracht in projectgroep met diverse deelnemers
+  Ontwikkelt een integraal projectvoorstel gericht op meervoudige waardecreatie
+  Kerntaak 4: Methodisch werken aan organisatieontwikkeling
+  Leeruitkomst 4: De bedrijfskundige professional handelt op methodische wijze om een onderbouwde (evidence based) probleemidentificatie, diagnose, ontwerp, verandering en evaluatie te realiseren voor bedrijfskundige vraagstukken.
+  Deeltaken:
+  4.1 Vaststellen en diagnosticeren van organisatievraagstukken
+  4.2 Ontwerpen van oplossingen en plannen van aanpak
+  4.3 Implementeren en evalueren van veranderingen
+  Bijbehorende prestaties:
+  Voert een diagnose uit en maakt een oorzaak-gevolg analyse
+  Ontwerpt een veranderplan met projectstructuur en KPI's
+  Voert een evaluatie uit en schrijft een verbeteradvies
 gespreksopeningen: |
   Welke leerdoelen wil je herformuleren met oog op AI-integratie?
   Wat zijn de belangrijkste competenties binnen jouw opleiding die mogelijk beïnvloed worden door AI?

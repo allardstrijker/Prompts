@@ -7,14 +7,11 @@ tags:
 wat_doet_het: |
   Inventariseert welke kaders en documenten beschikbaar zijn en maakt een checklist voor samenwerking, planning en versiebeheer.
 voorbeeld: |
-  **Context en niveau**
-  Opleidingscoördinator, herziening van een bachelor.
-  **Doel**
-  Het team wil binnen zes weken besluiten welke onderdelen van het curriculum aan herziening toe zijn.
-  **Inhoud en voorwaarden**
-  Plan een documentanalyse, een werkveldsessie en een besluitmoment. Maak duidelijk welke beslissingen pas na externe feedback mogelijk zijn.
-  **Opdracht**
-  We herzien de voltijdopleiding Bedrijfskunde. Het opleidingsprofiel is aanwezig, de toetsvisie is in concept en werkveldfeedback ontbreekt. Maak een startplan voor de opleidingscoördinator en drie docenten.
+  Onderwijs: Hoger Beroeps Onderwijs
+  Opleiding: Facility Management
+  Domein: Economie
+  TotaalEC: 240
+  Landelijk opleidingsdocument: https://www.vereniginghogescholen.nl/system/profiles/documents/000/000/351/original/LOP_Facility_Management.pdf?1751364224
 gespreksopeningen: ""
 bronnen: |
   Opgeslagen curricula uit de lokale projectbibliotheek en Google Drive (Curriculum Planner HBO Projecten/<Opleiding>/Brondocumenten).

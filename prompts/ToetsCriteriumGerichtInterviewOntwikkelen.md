@@ -8,14 +8,30 @@ tags:
 wat_doet_het: |
   Maakt interviewvragen, vervolgvragen en beoordelingscriteria waarmee een docent de beheersing van leerdoelen kan onderzoeken.
 voorbeeld: |
-  **Context en niveau**
-  Projectonderwijs, derde jaar.
-  **Doel**
-  De student verdedigt een ontwerpbeslissing en laat met eigen bewijs zien wat na feedback is aangepast.
-  **Inhoud en voorwaarden**
-  Het fictieve portfolio bevat een eerste schets, een testverslag en een definitief ontwerp. De opdrachtgever wilde snelheid en gebruikers wilden meer uitleg.
-  **Opdracht**
-  Ontwerp een interview van 20 minuten bij een projectportfolio. De student moet aantonen hoe die conflicterende eisen afwoog en feedback verwerkte. Vraag door op de eigen bijdrage aan het groepsproduct.
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: individueel criteriumgericht interview over de eerder gemaakte casustoets.
+  Toetsduur: 30 minuten.
+  Afnamevorm: mondeling op locatie. Toetsapplicatie: geen voor het gesprek. TestVision bevat de schriftelijke casusuitwerking.
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: opnieuw een interview bij een gelijkwaardige casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  1. Begrip van basisprincipes en technologieën van AI -Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.
+  2. Ontwikkelen van digitale vaardigheden en AI - Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.
+  3. Toepassen van generatieve AI in beroep -AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.
+  4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI - Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.
+  5. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  6. Innovatie met generatieve AI - AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.
+  7. Ontwikkelen en uitvoeren van visie en beleid - AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing.
+  
+  Gebruik het interview om de afwegingen in de casus te onderzoeken. De student liet een bron weg omdat de AI een artikel noemde waarvan de oorspronkelijke tekst niet te vinden was. Vraag door naar die keuze en de controle van alternatieven.
 gespreksopeningen: ""
 bronnen: |
   http://dgai.allardstrijker.nl

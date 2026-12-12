@@ -23,6 +23,8 @@ voorbeeld: |
   Goed,Geen
   Matig,Meer oefentijd
   ```
+  
+  Wijze van afname: een vrijwillige digitale vragenlijst na het afsluitende college. De vijf regels zijn de volledige fictieve dataset.
 gespreksopeningen: ""
 bronnen: |
   Upload een Excel bestand met onderzoekgegegevens

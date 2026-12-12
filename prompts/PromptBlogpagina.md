@@ -7,14 +7,13 @@ tags:
 wat_doet_het: |
   Schrijft een blogpagina die uitlegt voor wie een prompt geschikt is, hoe je hem gebruikt en welke invoer nodig is.
 voorbeeld: |
-  **Context en niveau**
-  Docenten die voor het eerst een les met AI voorbereiden.
-  **Doel**
-  De lezer kan de prompt invullen en beoordelen of de gekozen activiteit bij het lesdoel past.
-  **Inhoud en voorwaarden**
-  Werk als voorbeeld met een les van 45 minuten over het onderscheiden van vaste en variabele kosten. Laat de oorspronkelijke prompt herkenbaar staan.
-  **Opdracht**
-  Maak een pagina voor Google Sites over deze prompt voor docenten. “Vraag om een leerdoel en de beschikbare lestijd. Geef drie activerende werkvormen en laat de docent kiezen. Werk alleen de gekozen vorm uit.”
+  Gedraag je als cursusontwikkelaar. Help met het maken van een opdracht voor het hoger beroepsonderwijs voor docenten en studenten die geen enkele ervaring hebben met het onderwerp. Benoem de doelgroep als deelnemers. Vermijd jargon, afkortingen of leg ze uit.
+  Neem als uitgangspunt het niveau Miller "Can Do" niveau voor hoger beroepsonderwijs. Start met een samenvatting van de uitgangspunten. Vraag voordat je begint om onderwerpen en leerdoelen. Voer de volgende stappen stuk voor stuk uit. Laat de resultaten per stap eerst beoordelen voordat je verder gaat.
+  Maak een opdracht die past bij het onderwerp en leerdoel. Geef een duidelijke omschrijving met activiteiten, opbrengsten en instructies voor docenten en studenten. Maak een opdracht waarbij de kennis moet worden toegepast. Zorg dat de opdracht niet te maken is met generatieve AI. Gebruik geen tabellen. Een beschrijving van de opdracht die studenten moeten uitvoeren, inclusief doelstellingen, instructies en verwachte resultaten.
+  Geef toetscriteria om de opdracht te beoordelen.
+  Geef een antwoordmodel en passende feedback bij het modelantwoord.
+  Geef een single point rubric om tot een score te komen.
+  Maak een beoordelingsformulier.
 gespreksopeningen: ""
 bronnen: ""
 ---

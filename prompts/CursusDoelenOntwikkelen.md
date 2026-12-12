@@ -7,14 +7,29 @@ tags:
 wat_doet_het: |
   Ontwikkelt concrete en toetsbare cursusdoelen op basis van deeltaken, beroepsprestaties en de benodigde kennis, vaardigheden en attitudes.
 voorbeeld: |
-  **Context en niveau**
-  Tourism Management, eerste jaar.
-  **Doel**
-  De student combineert tellingen en interviews en benoemt een beperking van de gegevens.
-  **Inhoud en voorwaarden**
-  Op zaterdag telden studenten 420 bezoekers, op dinsdag 160. Vier bewoners noemen overlast. De gemeente overweegt een andere looproute.
-  **Opdracht**
-  Opleiding Tourism Management, jaar 1. Deeltaak is bezoekersstromen analyseren. Studenten gebruiken tellingen en interviews om een advies aan de gemeente te onderbouwen. Formuleer drie observeerbare cursusdoelen.
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  1. Begrip van basisprincipes en technologieën van AI -Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.
+  2. Ontwikkelen van digitale vaardigheden en AI - Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.
+  3. Toepassen van generatieve AI in beroep -AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.
+  4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI - Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.
+  5. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  6. Innovatie met generatieve AI - AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.
+  7. Ontwikkelen en uitvoeren van visie en beleid - AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing.
+  
+  Gebruik voor cursusdoel 5 deze gekoppelde deeltaken uit het voorbeeld Kritisch omgaan met AI: informatiebronnen analyseren, toepassingen beoordelen, de inhoud verifiëren en bias herkennen. Formuleer hiervoor de prestatiecriteria.
 gespreksopeningen: ""
 bronnen: |
   https://www.vereniginghogescholen.nl/system/profiles/documents/000/000/351/original/LOP_Facility_Management.pdf?1751364224

@@ -7,14 +7,28 @@ tags:
 wat_doet_het: |
   Stelt drie passende werkvormen voor op basis van cursusdoelen en werkt de gekozen werkvorm uit met instructies voor ontwerp, uitvoering en beoordeling.
 voorbeeld: |
-  **Context en niveau**
-  Adviesvaardigheden, tweede jaar.
-  **Doel**
-  Studenten wegen twee bronnen en laten zien welke bevinding hun aanbeveling ondersteunt.
-  **Inhoud en voorwaarden**
-  Een klanttevredenheidsenquête is positief, maar het klachtenregister laat meer vertragingen zien. Laat groepen het verschil bespreken en individueel adviseren.
-  **Opdracht**
-  Mijn cursusdoel is dat studenten een advies onderbouwen met twee verschillende bronnen. Ik heb een groep van 28 studenten en 40 minuten. Geef drie werkvormen waaruit ik kan kiezen.
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  4. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  Lesdoelen: 
+  4.1. Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
+  4.2. Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
+  4.3. Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
+  4.4. Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
+  
+  Nummering: lees 4 en 4.1 tot en met 4.4 hier als lokale nummers van dit voorbeeld. Koppel de inhoud aan cursusdoel 5, Kritisch omgaan met AI, uit het volledige cursusoverzicht. Gebruik de lestitels voor de koppeling.
 gespreksopeningen: ""
 bronnen: ""
 ---

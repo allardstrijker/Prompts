@@ -7,14 +7,7 @@ tags:
 wat_doet_het: |
   Vergelijkt drie toetsvormen voor het eerste jaar en werkt de gekozen vorm uit met twee feedbackmomenten en een eindbeoordeling.
 voorbeeld: |
-  **Context en niveau**
-  Bronbeoordeling, eerste jaar.
-  **Doel**
-  De student vergelijkt de herkomst, actualiteit en controleerbaarheid van twee bronnen en licht de eigen keuze toe.
-  **Inhoud en voorwaarden**
-  Gebruik een commerciële blog en een onderzoeksrapport over dezelfde interventie. Reken met 30 studenten en één examinator. Neem twee oefenmomenten op.
-  **Opdracht**
-  Vergelijk drie toetsvormen voor eerstejaarsstudenten die bronnen leren beoordelen. Kennis betreft betrouwbaarheid, vaardigheid is bronvergelijking en houding is openheid over twijfel. Laat mij kiezen voordat je de toets uitwerkt.
+  Onderwerpen: samenwerking in teams, leerdoel: effectief communiceren in groepsopdrachten.
 gespreksopeningen: |
   Wat zijn de leerdoelen en onderwerpen van jouw cursus?
   Wil je een voorstel voor BoKSA of heb je deze al klaar?

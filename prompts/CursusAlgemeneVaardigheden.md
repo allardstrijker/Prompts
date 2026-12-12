@@ -7,14 +7,15 @@ tags:
 wat_doet_het: |
   Schrijft een webpagina over het belang en de toepassing van een algemene vaardigheid in studie en beroep.
 voorbeeld: |
-  **Context en niveau**
-  Verpleegkunde, propedeuse.
-  **Doel**
-  De student scheidt een waarneming van een interpretatie en formuleert een controlevraag.
-  **Inhoud en voorwaarden**
-  Gebruik de overdracht “De cliënt liet het ontbijt staan en is vast somber”. Laat de student aangeven wat nader onderzocht moet worden.
-  **Opdracht**
-  Hoofdonderwerp is kritisch denken in het eerste jaar Verpleegkunde. Behandel het onderscheiden van feiten en aannames bij de overdracht van een fictieve patiënt.
+  Kritisch denken
+    Effectief redeneren en formuleren
+    Informatie interpreteren en analyseren
+    Hiaten in kennis signaleren
+    Betekenisvolle vragen stellen
+    Reflecteren op het leerproces
+    Openstaan voor andere standpunten
+  
+  Werk eerst Effectief redeneren en formuleren uit. Leerdoel: de deelnemer onderbouwt een standpunt en geeft aan hoe de argumenten de conclusie ondersteunen.
 gespreksopeningen: ""
 bronnen: ""
 ---

@@ -8,14 +8,29 @@ tags:
 wat_doet_het: |
   Ontwikkelt een toetsplan en toetsinstructie met beoordelingscriteria, cesuurbepaling, berekening van het resultaat en afspraken over de evaluatie van de toets.
 voorbeeld: |
-  **Context en niveau**
-  Tourism Management, tweede jaar.
-  **Doel**
-  De student vergelijkt twee routes op prijs, reistijd en milieuimpact en verdedigt een passende keuze voor de reiziger.
-  **Inhoud en voorwaarden**
-  De opdrachtgever reist met vijf personen en heeft een beperkt budget. De presentatie is individueel. Vermeld wat studenten moeten inleveren en hoe de twee scores worden gecombineerd.
-  **Opdracht**
-  Ontwerp een toetsplan en studentinstructie voor een individuele presentatie van tien minuten over een duurzaam reisadvies. Vergelijking van alternatieven telt 60% en onderbouwing van de keuze 40%. Doe een voorstel voor de cesuur.
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  1. Begrip van basisprincipes en technologieën van AI -Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.
+  2. Ontwikkelen van digitale vaardigheden en AI - Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.
+  3. Toepassen van generatieve AI in beroep -AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.
+  4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI - Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.
+  5. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  6. Innovatie met generatieve AI - AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.
+  7. Ontwikkelen en uitvoeren van visie en beleid - AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing.
+  
+  Gebruik als oefenformat de onderdelen onder Kaders in de prompt. Toetsduur: 90 minuten. Het voorbeeldtoetsplan bevat zeven open vragen, elk maximaal twee punten. Voor een voldoende zijn minstens zeven punten totaal nodig en minstens één punt op zowel vraag 4 als vraag 6. Onderscheid dit van een nieuw voorstel voor een rubric.
 gespreksopeningen: ""
 bronnen: ""
 ---

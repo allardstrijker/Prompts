@@ -7,14 +7,7 @@ tags:
 wat_doet_het: |
   Beschrijft verschillende toetsvormen en geeft per toetsvorm aan in welke mate deze geschikt is voor het beoordelen van kennis, vaardigheden en gedrag.
 voorbeeld: |
-  **Context en niveau**
-  Leidinggeven, derde jaar.
-  **Doel**
-  Studenten leggen een feedbackmodel uit, voeren een gesprek en reageren professioneel op weerstand.
-  **Inhoud en voorwaarden**
-  Ze hebben geoefend met concreet gedrag benoemen, het effect bespreken en afspraken maken. Licht voor de meest passende vormen toe welk bewijs de docent verzamelt.
-  **Opdracht**
-  Vergelijk de toetsvormen voor een cursus leidinggeven. Geef aan welke vormen kennis van feedbackmodellen, het voeren van een gesprek of professioneel gedrag zichtbaar maken.
+  Welke van de genoemde toetsvormen zijn geschikt om vaardigheden van studenten in een onderwijskundige context te meten? Beschrijf per vorm wat je kunt beoordelen aan kennis, vaardigheden en gedrag.
 gespreksopeningen: |
   "Geef een korte beschrijving van de arbeidsproef als toetsvorm in het hoger beroepsonderwijs."
   "Welke toetsvormen zijn geschikt om gedrag van studenten te toetsen?"

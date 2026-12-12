@@ -7,14 +7,27 @@ tags:
 wat_doet_het: |
   Begeleidt het volledige ontwerpproces van een cursus, van de analyse van beroepsgerichte taken tot de ontwikkeling van lesmateriaal, opdrachten en toetsing.
 voorbeeld: |
-  **Context en niveau**
-  Bedrijfskunde, tweede jaar.
-  **Doel**
-  De student berekent de gemiddelde wachttijd en onderbouwt een procesaanpassing met metingen.
-  **Inhoud en voorwaarden**
-  Gebruik drie wachttijden van 6, 9 en 12 minuten en na een proef 5, 7 en 9 minuten. Bespreek welke conclusies deze kleine steekproef toelaat.
-  **Opdracht**
-  Ontwerp voor tweedejaarsstudenten Bedrijfskunde een cursus procesverbetering. Studenten brengen een wachtrij in kaart, bepalen de oorzaak en toetsen één verbetervoorstel aan observaties.
+  Instelling: HBO
+  Opleiding: Media, Onderzoek en Innovatie
+  Cursus: Digitale Geletterdheid en AI
+  Niveau: Propedeuse (jaar 1) HBO
+  Miller: Knows How
+  Zelcom: Laag
+  Studiepunten (EC): 5 EC
+  Toetsvorm: Casustoets (met realistische beroepssituatie)
+  Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
+  Toetscode: 2025DGAI
+  Afnameperiode: Start 1 september, studiejaar 2026–2027
+  Herkansingsvorm: Casus
+  Beoordeling: Individueel, op basis van rubric
+  Cursusdoelen: 
+  1. Begrip van basisprincipes en technologieën van AI -Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.
+  2. Ontwikkelen van digitale vaardigheden en AI - Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.
+  3. Toepassen van generatieve AI in beroep -AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.
+  4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI - Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.
+  5. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+  6. Innovatie met generatieve AI - AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.
+  7. Ontwikkelen en uitvoeren van visie en beleid - AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing.
 gespreksopeningen: ""
 bronnen: ""
 ---

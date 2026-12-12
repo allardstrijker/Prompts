@@ -7,14 +7,8 @@ tags:
 wat_doet_het: |
   Ontwikkelt een beroepsgerichte leeropdracht waarin studenten kennis en vaardigheden toepassen in een herkenbare praktijksituatie.
 voorbeeld: |
-  **Context en niveau**
-  Facility Management, propedeuse.
-  **Doel**
-  De student herkent toegankelijkheidsproblemen en motiveert een prioriteit op basis van gebruikersbehoefte en haalbaarheid.
-  **Inhoud en voorwaarden**
-  De balie is hoog, de bewegwijzering is klein en het budget is 500 euro. Laat studenten hun advies individueel op één pagina toelichten.
-  **Opdracht**
-  Ontwikkel voor eerstejaarsstudenten Facility Management een opdracht om de toegankelijkheid van een fictieve receptie te beoordelen. Laat hen twee knelpunten prioriteren en een haalbare verbetering onderbouwen.
+  Maak een opdracht voor:
+  Begrip van ethiek, wetgeving en maatschappelijke impact van AI – De deelnemer kan ethische, juridische en maatschappelijke aspecten van AI herkennen en er in handelen.
 gespreksopeningen: |
   Maak een opdracht voor Begrip van ethiek, wetgeving en maatschappelijke impact van AI – De deelnemer kan ethische, juridische en maatschappelijke aspecten van AI herkennen en er in handelen.
 bronnen: ""
