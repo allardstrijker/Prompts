@@ -138,3 +138,25 @@ textarea.code{line-height:1.38}
 #zoekbalk{flex:1;min-width:0;padding:.65rem;border:1px solid #cbd5e1;border-radius:8px;font-size:1rem}
 #aantal{font-size:.85rem;color:#475569;margin:.45rem 0}
 #prompts-menu .btn-sec{display:block;margin-top:.7rem}
+
+#maak{width:100%;margin-bottom:.7rem}
+#nieuwePrompt{width:min(94vw,740px);max-height:90vh;padding:0 1.25rem}
+#sjabloon label{display:block;font-weight:600;margin:.8rem 0}
+#sjabloon :is(input,textarea,select){margin-top:.25rem;font-weight:400}
+#andereTags{display:flex;flex-wrap:wrap;gap:.45rem}
+#andereTags label{font-size:.84rem;margin:.25rem}
+#sjabloon p, .bestandrij{font-size:.88rem;line-height:1.45;color:#475569}
+.bestandrij{margin-top:.8rem}
+.formulierknoppen{position:sticky;bottom:0;background:white;text-align:right;padding:.85rem 0;border-top:1px solid #ddd}
+#formulierstatus{color:#973b21;margin-bottom:.3rem}
+.bestandrij [role=status]{min-width:0;overflow-wrap:anywhere;max-width:100%}
+
+#detail-voorbeeld{display:grid;gap:14px;max-height:none;overflow:visible;white-space:normal;padding:0;background:transparent;margin-top:12px}
+#detail-voorbeeld article,.rijen fieldset{min-width:0;border:1px solid #d6dfea;border-radius:10px;padding:10px;overflow-wrap:anywhere;margin:8px 0}
+#detail-voorbeeld article:has(:checked){border-color:#5146df;background:#f6f7ff}
+#detail-voorbeeld label{display:block;cursor:pointer;font-weight:650;color:#354491}
+#detail-voorbeeld input{width:auto;accent-color:#5146df}
+#detail-voorbeeld article div,#materiaal{max-height:52vh;overflow:auto;line-height:1.5}
+.rijen :is(input,textarea){display:block;width:100%;margin-bottom:8px}
+#gekozen,#blok-voorbeeld>p{font-size:.875rem;color:#475569}
+#beheer{max-height:88vh;overflow:auto}

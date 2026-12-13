@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Prompt Bibliotheek</title>
-  <link rel="stylesheet" href="style.css?v=73nav">
+  <link rel="stylesheet" href="style.css?v=81agent">
   <script src="vendor/mammoth.browser.min.js"></script>
-  <script>if(location.protocol==='file:')document.write('<script src="lokaal.js?v=73nav"><\/script>')</script>
+  <script>if(location.protocol==='file:')document.write('<script src="lokaal.js?v=81agent"><\/script>')</script>
 </head>
 <body>
 
@@ -29,6 +29,7 @@
   <!-- KOLOM 1 (25%): Menublokken -->
   <aside class="col-sidebar" id="sidebar">
     <div class="sidebar-controls">
+      <button class="btn" id="maak" onclick="startSjabloon()">Nieuwe prompt</button>
       <div class="zoekregel"><input type="search" name="promptfilter" id="zoekbalk" aria-label="Zoek prompt" autocomplete="off" placeholder="Zoek prompt..." oninput="filterPrompts()"><button type="button" class="btn-sec" onclick="wisZoektekst()">Wis</button></div>
       <div id="aantal" role="status"></div>
       <div class="tags" id="tag-filters"></div>
@@ -68,7 +69,7 @@
       
       <div role="status" id="melding"></div>
       <article id="weergave" aria-label="Opgemaakte prompt"></article>
-      <textarea aria-label="Promptsjabloon" id="prompt-editor" class="code hidden" oninput="pasHoogteAan(this)"></textarea>
+      <p id="gekozen" aria-live="polite"></p><textarea aria-label="Promptsjabloon" id="prompt-editor" class="code hidden" oninput="pasHoogteAan(this)"></textarea>
 
       <div style="margin-top: 1rem;">
         <label class="btn-sec" style="display:inline-block;">
@@ -122,8 +123,8 @@
       <div id="detail-bronnen" style="font-size:0.9rem; line-height:1.5;"></div>
     </div>
     <div id="blok-voorbeeld" class="panel hidden">
-      <h4 style="margin-top:0;">Voorbeeldinvoer</h4>
-      <div id="detail-voorbeeld" class="voorbeeld-box"></div>
+      <h4 style="margin-top:0;">Voorbeelden</h4><p>Alleen het gekozen voorbeeld gaat mee bij kopiëren of uitvoeren met voorbeeld.</p><button class="btn-sec" id="wijzig">Voorbeelden bewerken</button><button class="btn-sec" id="herstelvb">Uit bestand herstellen</button>
+      <div id="detail-voorbeeld" class="voorbeeld-box"></div><details id="ref"><summary>Referentiemateriaal bekijken</summary><div id="materiaal"></div></details>
     </div>
   </aside>
 </main>
@@ -141,7 +142,22 @@
   </div>
 </div>
 
-<script src="app.js?v=73nav"></script>
+<dialog id="nieuwePrompt" aria-labelledby="formulierkop">
+<form id="sjabloon">
+<h2 id="formulierkop">Nieuwe prompt</h2>
+<p>Vul de velden met * in. Lege onderdelen worden weggelaten. De eerste tag bepaalt de afbeelding.</p>
+<label>Titel *<input type="text" name="title" maxlength="130" required></label>
+<label>Eerste tag<select id="eersteTag"></select></label>
+<details><summary>Extra tags</summary><div id="andereTags"></div></details>
+<label>Korte omschrijving *<textarea rows="2" name="summary" required maxlength="159"></textarea></label>
+<div id="rubrieken"></div>
+<label>Vereiste informatie<textarea name="vragen" placeholder="Eén vraag per regel"></textarea></label><h3>Voorbeelden</h3><div class="rijen" id="nieuweRijen"></div><button type="button" class="btn-sec" onclick="voegToe('nieuweRijen').focus()">Voorbeeld toevoegen</button>
+<label>Gespreksopeningen<textarea rows="2" name="openingen" placeholder="Eén per regel"></textarea></label>
+<label>Benodigde bronnen<textarea rows="2" name="bronnen"></textarea></label>
+<p>Je krijgt een Markdownbestand en een kopie in het menu van deze browser. Er wordt niets naar GitHub of Gemini gestuurd. Bij openen vervangt de nieuwe prompt het huidige gesprek.</p>
+<div class="formulierknoppen"><div role="status" id="formulierstatus"></div><button class="btn-sec" type="button" onclick="el('nieuwePrompt').close()">Annuleren</button> <button class="btn" type="submit">Opslaan als .md</button></div>
+</form></dialog>
+<dialog id="beheer" aria-label="Voorbeelden bewerken"><h2>Voorbeelden bewerken</h2><p>Je bewaart de voorbeelden in deze browser en in een kopie van het volledige bronbestand. Tijdelijke wijzigingen in de prompteditor gaan niet mee.</p><div class="rijen" id="wijzigingen"></div><button type="button" class="btn-sec" onclick="voegToe('wijzigingen').focus()">Voorbeeld toevoegen</button><div class="formulierknoppen"><span id="wijzigstatus"></span><button class="btn-sec" onclick="el('beheer').close()">Annuleren</button> <button class="btn" id="opslaanlijst">Opslaan als .md</button></div></dialog><script src="app.js?v=81agent"></script>
 <dialog id="handmatig"><h3>Handmatig kopiëren</h3><p>De browser blokkeert automatisch kopiëren. Gebruik Ctrl+C, Cmd+C of kies Kopieer op je telefoon.</p><textarea aria-label="Tekst om te kopiëren" readonly rows="9"></textarea><form method="dialog"><button class="btn">Sluiten</button></form></dialog>
 </body>
 </html>

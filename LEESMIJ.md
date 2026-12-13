@@ -15,3 +15,16 @@ De twee uitvoerknoppen sturen dezelfde combinaties naar Google Gemini. Gebruik a
 ## Controle
 
 Getest in Chromium met 68 prompts, met en zonder voorbeeld, met geweigerde klembordtoegang, lokale weergave, tekst, Word en PDF. De API is gesimuleerd. Directe uitvoering vereist een geldige sleutel, beschikbaar model en tegoed.
+
+## Markdown opslaan
+
+Kies bij een antwoord voor Antwoord opslaan als .md. Alleen de tekst van dat antwoord wordt opgeslagen. Als de browser geen bestandskiezer biedt, wordt een download gestart.
+
+Kies Nieuwe prompt. Vul minimaal titel, korte omschrijving en taak in. Optionele velden blijven weg uit de instructie als ze leeg zijn. Kies voor een eigen prompt het pictogram naast de titel om het sjabloon opnieuw te openen. Bewaar het bestand voor eigen gebruik. De vermelding in het menu hoort bij deze browser en dit webadres. Na het wissen van sitegegevens kan die verdwijnen.
+
+Voor publicatie in de bestaande repository plaats je het bestand in prompts en verwerk je het in Git. De bestaande workflow bouwt de online index opnieuw na een push. Het lokale bestand lokaal.js is een momentopname.
+
+## Voorbeelden beheren
+Selecteer één voorbeeld. Bij kopiëren en uitvoeren met voorbeeld gaat alleen die tekst mee. Kies Voorbeelden bewerken om per situatie een titel en invoer toe te voegen. De knop Opslaan als .md maakt een bestand met alle voorbeelden. Bij een bestaande collectietekst blijft de originele instructie behouden. Kies Uit bestand herstellen om lokale aanpassingen aan de voorbeelden te wissen. Eigen prompts bewerk je via het formulier.
+## Opslag en controle
+Voorbeelden blijven in deze browser totdat je ze wist. Gebruik fictieve of geanonimiseerde gegevens. Publiceer alleen geschikte voorbeelden. Voor gedeeld gebruik vervang je het betreffende bestand in prompts via Git. Het veld voorbeelden is een lijst van titel en tekst. Het oude veld voorbeeld blijft leesbaar. Behoud de inspringing van de gegenereerde bestanden. ControleVoorbeelden.html bevat de vergelijking bij oplevering.
