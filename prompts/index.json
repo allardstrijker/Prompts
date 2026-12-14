@@ -6,7 +6,7 @@
       "Voorbeeld"
     ],
     "image": "images/Voorbeeld.png",
-    "summary": "Ontwerpt een herkenbaar en visueel consistent icoon voor een cursus, les, onderwerp of leeractiviteit volgens een vaste grafische stijl. "
+    "summary": "Ontwerpt een herkenbaar en visueel consistent icoon voor een cursus, les, onderwerp of leeractiviteit volgens een vaste grafische stijl."
   },
   {
     "slug": "CursusAlgemeneVaardigheden",
@@ -15,7 +15,7 @@
       "Instelling"
     ],
     "image": "images/Instelling.png",
-    "summary": "Schrijft een webpagina over het belang en de toepassing van een algemene vaardigheid in studie en beroep. "
+    "summary": "Schrijft een webpagina over het belang en de toepassing van een algemene vaardigheid in studie en beroep."
   },
   {
     "slug": "CursusBOKSA",
@@ -24,7 +24,7 @@
       "Cursus"
     ],
     "image": "images/Cursus.png",
-    "summary": "Vertaalt opleidingsdoelen naar benodigde kennis, vaardigheden en attitudes (BOKSA) en formuleert bijbehorende toetsbare prestatiecriteria. "
+    "summary": "Vertaalt opleidingsdoelen naar benodigde kennis, vaardigheden en attitudes (BOKSA) en formuleert bijbehorende toetsbare prestatiecriteria."
   },
   {
     "slug": "CursusDoelenOntwikkelen",
@@ -33,7 +33,7 @@
       "Cursus"
     ],
     "image": "images/Cursus.png",
-    "summary": "Ontwikkelt concrete en toetsbare cursusdoelen op basis van deeltaken, beroepsprestaties en de benodigde kennis, vaardigheden en attitudes. "
+    "summary": "Ontwikkelt concrete en toetsbare cursusdoelen op basis van deeltaken, beroepsprestaties en de benodigde kennis, vaardigheden en attitudes."
   },
   {
     "slug": "CursusHBOOntwikkelen",
@@ -42,16 +42,16 @@
       "Cursus"
     ],
     "image": "images/Cursus.png",
-    "summary": "Ontwikkelt stapsgewijs een beroepsgerichte cursus van 5 EC voor het hbo, met samenhangende leerdoelen, leeractiviteiten en toetsing volgens ADDIE en Miller. "
+    "summary": "Ontwikkelt stapsgewijs een beroepsgerichte cursus van 5 EC voor het hbo, met samenhangende leerdoelen, leeractiviteiten en toetsing volgens ADDIE en Miller."
   },
   {
     "slug": "CursusLessenserieOntwikkelen",
-    "title": "Een serie van vijf lessen ontwerpen",
+    "title": "Een lessenserie ontwerpen",
     "tags": [
       "Onderwijs"
     ],
     "image": "images/Onderwijs.png",
-    "summary": "Ontwerpt een samenhangende serie van vijf lessen met leerdoelen, voorbereiding, activiteiten tijdens de bijeenkomst en verwerking achteraf. "
+    "summary": "Ontwerpt een samenhangende lessenserie met leerdoelen, voorbereiding, bijeenkomst, verwerking en feedback."
   },
   {
     "slug": "CursusOnderwijskundigontwerperDocentOntwikkelen",
@@ -60,7 +60,7 @@
       "Onderwijs"
     ],
     "image": "images/Onderwijs.png",
-    "summary": "Ontwerpt opdrachten voor docenten en studenten zonder voorkennis die nieuwe kennis meteen in een beroepssituatie toepassen. "
+    "summary": "Ontwerpt opdrachten voor docenten en studenten zonder voorkennis die nieuwe kennis meteen in een beroepssituatie toepassen."
   },
   {
     "slug": "CursusOnlineOntwikkelen",
@@ -69,7 +69,7 @@
       "Cursus"
     ],
     "image": "images/Cursus.png",
-    "summary": "Ontwikkelt een cursus voor Google Sites met leerdoelen, uitleg, opdrachten, oefenvragen en bronnen. "
+    "summary": "Ontwikkelt een cursus voor Google Sites met leerdoelen, uitleg, opdrachten, oefenvragen en bronnen."
   },
   {
     "slug": "CursusOnlinePerOnderdeel",
@@ -79,7 +79,7 @@
       "Toetsing"
     ],
     "image": "images/Onderwijs.png",
-    "summary": "Laat de docent per onderwerp kiezen tussen leerdoelen, inleiding, uitleg, opdracht en toets en werkt de gekozen onderdelen uit. "
+    "summary": "Laat de docent per onderwerp kiezen tussen leerdoelen, inleiding, uitleg, opdracht en toets en werkt de gekozen onderdelen uit."
   },
   {
     "slug": "CursusOntwikkelaar",
@@ -88,7 +88,7 @@
       "Cursus"
     ],
     "image": "images/Cursus.png",
-    "summary": "Ontwikkelt een individuele cursus van 5 EC voor eerstejaarsstudenten in het hbo, verdeeld over tien weken en opgebouwd vanuit beroepsgerichte taken. "
+    "summary": "Ontwikkelt een individuele cursus van 5 EC voor eerstejaarsstudenten in het hbo, verdeeld over tien weken en opgebouwd vanuit beroepsgerichte taken."
   },
   {
     "slug": "CursusOntwikkelen",
@@ -97,7 +97,7 @@
       "Cursus"
     ],
     "image": "images/Cursus.png",
-    "summary": "Begeleidt het volledige ontwerpproces van een cursus, van de analyse van beroepsgerichte taken tot de ontwikkeling van lesmateriaal, opdrachten en toetsing. "
+    "summary": "Begeleidt het volledige ontwerpproces van een cursus, van de analyse van beroepsgerichte taken tot de ontwikkeling van lesmateriaal, opdrachten en toetsing."
   },
   {
     "slug": "CursusPrestatieIndicatorenMiller",
@@ -106,7 +106,7 @@
       "Curriculumontwikkeling"
     ],
     "image": "images/Curriculumontwikkeling.png",
-    "summary": "Vertaalt deeltaken en prestaties naar observeerbare criteria voor de vier niveaus van Miller en zet deze in een tabel. "
+    "summary": "Vertaalt deeltaken en prestaties naar observeerbare criteria voor de vier niveaus van Miller en zet deze in een tabel."
   },
   {
     "slug": "CursusToetsplanOntwikkelen",
@@ -116,16 +116,16 @@
       "Opleiding"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Helpt een docententeam een toetsplan te maken en beoordeelt de samenhang, uitvoerbaarheid en risico’s van ongewenst gebruik van AI. "
+    "summary": "Helpt een docententeam een toetsplan te maken en beoordeelt de samenhang, uitvoerbaarheid en risico’s van ongewenst gebruik van AI."
   },
   {
     "slug": "Cursusprogramma-10-weekse-leerbogenOntwikkelen",
-    "title": "Een leerboog van tien weken ontwerpen",
+    "title": "Een leerboog met formatieve feedback ontwerpen",
     "tags": [
       "Cursus"
     ],
     "image": "images/Cursus.png",
-    "summary": "Verdeelt de studielast over tien weken en verbindt opeenvolgende leeractiviteiten met feedback en toetsing. "
+    "summary": "Verbindt cursusdoelen, studiebelasting, wekelijkse feedback en toetsing in een leerboog."
   },
   {
     "slug": "CursusprogrammaOntwikkelen",
@@ -134,7 +134,7 @@
       "Cursus"
     ],
     "image": "images/Cursus.png",
-    "summary": "Vertaalt cursusdoelen en BOKSA naar een concreet weekprogramma met contacttijd, zelfstudie, leeractiviteiten, feedbackmomenten en afsluitende toetsing. "
+    "summary": "Vertaalt cursusdoelen en BOKSA naar een concreet weekprogramma met contacttijd, zelfstudie, leeractiviteiten, feedbackmomenten en afsluitende toetsing."
   },
   {
     "slug": "LesAPABronnenControleren",
@@ -143,7 +143,7 @@
       "Onderwijs"
     ],
     "image": "images/Onderwijs.png",
-    "summary": "Controleert het bestaan en de bruikbaarheid van bronnen, zoekt waar nodig alternatieven en stelt een bronnenlijst op volgens de richtlijnen van APA. "
+    "summary": "Controleert het bestaan en de bruikbaarheid van bronnen, zoekt waar nodig alternatieven en stelt een bronnenlijst op volgens de richtlijnen van APA."
   },
   {
     "slug": "LesActiviteitenOntwikkelenB",
@@ -152,7 +152,7 @@
       "Les"
     ],
     "image": "images/Les.png",
-    "summary": "Werkt een leeractiviteit uit voor de klas en online, met instructies, didactische onderbouwing en alternatieven. "
+    "summary": "Werkt een leeractiviteit uit voor de klas en online, met instructies, didactische onderbouwing en alternatieven."
   },
   {
     "slug": "LesBegripUitlegbegrip",
@@ -162,7 +162,7 @@
       "Student"
     ],
     "image": "images/Voorbeeld.png",
-    "summary": "Legt een moeilijk begrip begrijpelijk uit aan de hand van een voorbeeld en controleert met een vervolgvraag of de student het begrip beheerst. "
+    "summary": "Legt een moeilijk begrip begrijpelijk uit aan de hand van een voorbeeld en controleert met een vervolgvraag of de student het begrip beheerst."
   },
   {
     "slug": "LesBeroepsgesprekOefenen",
@@ -172,7 +172,7 @@
       "Student"
     ],
     "image": "images/Les.png",
-    "summary": "Simuleert een gesprek met een fictieve cliënt, klant of opdrachtgever en geeft achteraf gerichte feedback op de gespreksvaardigheden van de student. "
+    "summary": "Simuleert een gesprek met een fictieve cliënt, klant of opdrachtgever en geeft achteraf gerichte feedback op de gespreksvaardigheden van de student."
   },
   {
     "slug": "LesBlogtekstenMaken",
@@ -181,7 +181,7 @@
       "Les"
     ],
     "image": "images/Les.png",
-    "summary": "Zet een bestaande prompt om in een overzichtelijke blogpagina met een aantrekkelijke opmaak en begrijpelijke uitleg voor onderwijsprofessionals. "
+    "summary": "Zet een bestaande prompt om in een overzichtelijke blogpagina met een aantrekkelijke opmaak en begrijpelijke uitleg voor onderwijsprofessionals."
   },
   {
     "slug": "LesBrightspacePaginas",
@@ -191,7 +191,7 @@
       "Les"
     ],
     "image": "images/Cursus.png",
-    "summary": "Vertaalt een toetsplan naar studentgerichte Brightspacepagina’s met cursusinformatie, toetsinformatie, leeractiviteiten en instructies. "
+    "summary": "Vertaalt een toetsplan naar studentgerichte Brightspacepagina’s met cursusinformatie, toetsinformatie, leeractiviteiten en instructies."
   },
   {
     "slug": "LesFeedbackOpEigen-concept",
@@ -201,7 +201,7 @@
       "Student"
     ],
     "image": "images/Voorbeeld.png",
-    "summary": "Geeft studenten gerichte feedback op de opbouw en onderbouwing van hun eigen concepttekst en stimuleert hen om zelfstandig verbeteringen aan te brengen. "
+    "summary": "Geeft studenten gerichte feedback op de opbouw en onderbouwing van hun eigen concepttekst en stimuleert hen om zelfstandig verbeteringen aan te brengen."
   },
   {
     "slug": "LesLeeractiviteitenOntwikkelen",
@@ -210,7 +210,7 @@
       "Les"
     ],
     "image": "images/Les.png",
-    "summary": "Koppelt de activiteiten van docent en student in vijf lesfasen aan leerdoelen en toetscriteria. "
+    "summary": "Koppelt de activiteiten van docent en student in vijf lesfasen aan leerdoelen en toetscriteria."
   },
   {
     "slug": "LesOpdrachtOntwikkelen",
@@ -219,7 +219,7 @@
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Ontwikkelt een beroepsgerichte leeropdracht waarin studenten kennis en vaardigheden toepassen in een herkenbare praktijksituatie. "
+    "summary": "Ontwikkelt een beroepsgerichte leeropdracht waarin studenten kennis en vaardigheden toepassen in een herkenbare praktijksituatie."
   },
   {
     "slug": "LesProjectoverlegVoorbereiden",
@@ -229,7 +229,7 @@
       "Student"
     ],
     "image": "images/Voorbeeld.png",
-    "summary": "Helpt studenten een projectoverleg voor te bereiden met een duidelijke agenda, bespreekpunten, benodigde voorbereiding en te nemen besluiten. "
+    "summary": "Helpt studenten een projectoverleg voor te bereiden met een duidelijke agenda, bespreekpunten, benodigde voorbereiding en te nemen besluiten."
   },
   {
     "slug": "LesRollenspel-ai-fysiotherapeut",
@@ -239,7 +239,7 @@
       "Student"
     ],
     "image": "images/Les.png",
-    "summary": "Simuleert een consult met een fysiotherapeut waarin klachten worden besproken, aanvullende vragen worden gesteld en een behandelplan wordt toegelicht. "
+    "summary": "Simuleert een consult met een fysiotherapeut waarin klachten worden besproken, aanvullende vragen worden gesteld en een behandelplan wordt toegelicht."
   },
   {
     "slug": "LesRollenspelFunctionarisPolitieSDG",
@@ -249,7 +249,7 @@
       "Student"
     ],
     "image": "images/Les.png",
-    "summary": "Laat studenten een interview oefenen met een fictieve beleidsfunctionaris van de politie over duurzaamheid en de Sustainable Development Goals. "
+    "summary": "Laat studenten een interview oefenen met een fictieve beleidsfunctionaris van de politie over duurzaamheid en de Sustainable Development Goals."
   },
   {
     "slug": "LesRollenspelOnlineCoachStudentcoach",
@@ -258,7 +258,7 @@
       "Les"
     ],
     "image": "images/Les.png",
-    "summary": "Helpt Saxionstudenten bij vragen over planning, welzijn, motivatie en passende begeleiding. "
+    "summary": "Helpt Saxionstudenten bij vragen over planning, welzijn, motivatie en passende begeleiding."
   },
   {
     "slug": "LesSpelBerenjacht",
@@ -268,7 +268,7 @@
       "Voorbeeld"
     ],
     "image": "images/Les.png",
-    "summary": "Begeleidt een fictief dobbelspel waarin studenten de uitkomsten van vier rondes bijhouden en de invloed van toeval bespreken. "
+    "summary": "Begeleidt een fictief dobbelspel waarin studenten de uitkomsten van vier rondes bijhouden en de invloed van toeval bespreken."
   },
   {
     "slug": "LesVijfFasen",
@@ -277,7 +277,7 @@
       "Curriculumontwikkeling"
     ],
     "image": "images/Curriculumontwikkeling.png",
-    "summary": "Verdeelt een bijeenkomst van 175 minuten over vijf fasen en koppelt de activiteiten van docent en student aan toetscriteria. "
+    "summary": "Verdeelt een bijeenkomst van 175 minuten over vijf fasen en koppelt de activiteiten van docent en student aan toetscriteria."
   },
   {
     "slug": "LesWerkvormenOntwikkelen",
@@ -286,7 +286,7 @@
       "Onderwijs"
     ],
     "image": "images/Onderwijs.png",
-    "summary": "Stelt drie passende werkvormen voor op basis van cursusdoelen en werkt de gekozen werkvorm uit met instructies voor ontwerp, uitvoering en beoordeling. "
+    "summary": "Stelt drie passende werkvormen voor op basis van cursusdoelen en werkt de gekozen werkvorm uit met instructies voor ontwerp, uitvoering en beoordeling."
   },
   {
     "slug": "LesWerkvormenOntwikkelenB",
@@ -295,7 +295,7 @@
       "Les"
     ],
     "image": "images/Les.png",
-    "summary": "Werkt een gekozen werkvorm uit voor online onderwijs met digitale hulpmiddelen en aandacht voor verantwoord gebruik van AI. "
+    "summary": "Werkt een gekozen werkvorm uit voor online onderwijs met digitale hulpmiddelen en aandacht voor verantwoord gebruik van AI."
   },
   {
     "slug": "LesplanOntwikkelen",
@@ -304,7 +304,7 @@
       "Les"
     ],
     "image": "images/Les.png",
-    "summary": "Begeleidt docenten bij het ontwerpen van een samenhangend lesplan met concrete leerdoelen, activerende werkvormen, een tijdsplanning en formatieve evaluatie. "
+    "summary": "Begeleidt docenten bij het ontwerpen van een samenhangend lesplan met concrete leerdoelen, activerende werkvormen, een tijdsplanning en formatieve evaluatie."
   },
   {
     "slug": "OnderwijsOntwerpenBOO",
@@ -313,7 +313,7 @@
       "Instelling"
     ],
     "image": "images/Instelling.png",
-    "summary": "Begeleidt docenten bij het ontwerpen, onderbouwen en evalueren van onderwijs voor hun basiskwalificatie. "
+    "summary": "Begeleidt docenten bij het ontwerpen, onderbouwen en evalueren van onderwijs voor hun basiskwalificatie."
   },
   {
     "slug": "OnderzoekGegevensAnalyseren-2",
@@ -322,7 +322,7 @@
       "Onderzoek"
     ],
     "image": "images/Onderzoek.png",
-    "summary": "Controleert aantallen en percentages, analyseert open antwoorden en schrijft een onderzoeksrapport met managementsamenvatting. "
+    "summary": "Controleert aantallen en percentages, analyseert open antwoorden en schrijft een onderzoeksrapport met managementsamenvatting."
   },
   {
     "slug": "OnderzoekGegevensAnalyseren",
@@ -331,7 +331,7 @@
       "Onderzoek"
     ],
     "image": "images/Onderzoek.png",
-    "summary": "Analyseert per kolom de aantallen, percentages en open antwoorden en laat de onderzoeker de resultaten tussentijds controleren. "
+    "summary": "Analyseert per kolom de aantallen, percentages en open antwoorden en laat de onderzoeker de resultaten tussentijds controleren."
   },
   {
     "slug": "OpleidingBachelorOntwikkelen",
@@ -340,7 +340,7 @@
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Werkt vanuit een beroepsprofiel toe naar een samenhangend programma met kerntaken, deeltaken, modules en studiepunten. "
+    "summary": "Werkt vanuit een beroepsprofiel toe naar een samenhangend programma met kerntaken, deeltaken, modules en studiepunten."
   },
   {
     "slug": "OpleidingCurriculumStartplan",
@@ -349,7 +349,7 @@
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Inventariseert welke kaders en documenten beschikbaar zijn en maakt een checklist voor samenwerking, planning en versiebeheer. "
+    "summary": "Inventariseert welke kaders en documenten beschikbaar zijn en maakt een checklist voor samenwerking, planning en versiebeheer."
   },
   {
     "slug": "OpleidingCurriculumontwikkeling",
@@ -358,7 +358,7 @@
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Koppelt competenties voor het gebruik van AI aan opleidingsdoelen, cursussen en lessen. "
+    "summary": "Koppelt competenties voor het gebruik van AI aan opleidingsdoelen, cursussen en lessen."
   },
   {
     "slug": "OpleidingDeeltakenOntwikkelen",
@@ -367,7 +367,7 @@
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Vertaalt iedere kerntaak uit een landelijk opleidingsprofiel naar concrete deeltaken en controleert de samenhang met strategische thema’s en beroepsvereisten. "
+    "summary": "Vertaalt iedere kerntaak uit een landelijk opleidingsprofiel naar concrete deeltaken en controleert de samenhang met strategische thema’s en beroepsvereisten."
   },
   {
     "slug": "OpleidingKadersVisieMissie",
@@ -376,7 +376,7 @@
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Verbindt opleidingskaders met een visie in vier delen, een missie, een strategie en een centrale beroepsopdracht. "
+    "summary": "Verbindt opleidingskaders met een visie in vier delen, een missie, een strategie en een centrale beroepsopdracht."
   },
   {
     "slug": "OpleidingKerntaken",
@@ -385,7 +385,7 @@
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Vertaalt een landelijk opleidingsprofiel naar kerntaken op eindniveau en verbindt die met de strategische thema’s van de opleiding. "
+    "summary": "Vertaalt een landelijk opleidingsprofiel naar kerntaken op eindniveau en verbindt die met de strategische thema’s van de opleiding."
   },
   {
     "slug": "OpleidingNVAOControle",
@@ -394,7 +394,7 @@
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Helpt een opleiding om per standaard bewijs te verzamelen, ontbrekende informatie te benoemen en een zelfevaluatie te schrijven. "
+    "summary": "Helpt een opleiding om per standaard bewijs te verzamelen, ontbrekende informatie te benoemen en een zelfevaluatie te schrijven."
   },
   {
     "slug": "OpleidingPrestatiesEindniveau",
@@ -403,7 +403,7 @@
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Formuleert per deeltaak maximaal drie toetscriteria die laten zien wat een startbekwame beroepsbeoefenaar moet kunnen. "
+    "summary": "Formuleert per deeltaak maximaal drie toetscriteria die laten zien wat een startbekwame beroepsbeoefenaar moet kunnen."
   },
   {
     "slug": "OpleidingStrategischeThemas",
@@ -412,7 +412,7 @@
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Selecteert twee tot vijf thema’s uit beleidsdocumenten en laat zien hoe deze richting geven aan het curriculum. "
+    "summary": "Selecteert twee tot vijf thema’s uit beleidsdocumenten en laat zien hoe deze richting geven aan het curriculum."
   },
   {
     "slug": "OpleidingThemasWerkveld",
@@ -421,7 +421,7 @@
       "Curriculumontwikkeling"
     ],
     "image": "images/Curriculumontwikkeling.png",
-    "summary": "Verbindt twee tot vier thema’s uit de onderwijsvisie met beroepsontwikkelingen en het beoogde eindniveau. "
+    "summary": "Verbindt twee tot vier thema’s uit de onderwijsvisie met beroepsontwikkelingen en het beoogde eindniveau."
   },
   {
     "slug": "OpleidingVerpleegkundeKerntaken",
@@ -430,7 +430,7 @@
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Helpt een opleiding Verpleegkunde om kerntaken te herzien en de complexiteit en zelfstandigheid per taak te onderbouwen. "
+    "summary": "Helpt een opleiding Verpleegkunde om kerntaken te herzien en de complexiteit en zelfstandigheid per taak te onderbouwen."
   },
   {
     "slug": "OpleidingsToetsProgrammaOntwikkelen",
@@ -439,7 +439,7 @@
       "Curriculumontwikkeling"
     ],
     "image": "images/Curriculumontwikkeling.png",
-    "summary": "Verdeelt cursussen, studiepunten, deeltaken en strategische thema’s over de leerjaren en koppelt deze aan toetsing. "
+    "summary": "Verdeelt cursussen, studiepunten, deeltaken en strategische thema’s over de leerjaren en koppelt deze aan toetsing."
   },
   {
     "slug": "OpleidingsprofielKerntakenDeeltakenPrestaties",
@@ -448,7 +448,7 @@
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Vertaalt een landelijk opleidingsprofiel naar kerntaken, deeltaken, beroepsprestaties en leeruitkomsten voor het curriculum. "
+    "summary": "Vertaalt een landelijk opleidingsprofiel naar kerntaken, deeltaken, beroepsprestaties en leeruitkomsten voor het curriculum."
   },
   {
     "slug": "PromptBlogpagina",
@@ -457,7 +457,7 @@
       "Voorbeeld"
     ],
     "image": "images/Voorbeeld.png",
-    "summary": "Schrijft een blogpagina die uitlegt voor wie een prompt geschikt is, hoe je hem gebruikt en welke invoer nodig is. "
+    "summary": "Schrijft een blogpagina die uitlegt voor wie een prompt geschikt is, hoe je hem gebruikt en welke invoer nodig is."
   },
   {
     "slug": "PromptOntwikkelen",
@@ -466,7 +466,7 @@
       "Voorbeeld"
     ],
     "image": "images/Voorbeeld.png",
-    "summary": "Zet een losse opdracht om in een gestructureerde prompt met doelen, randvoorwaarden, voorbeelden en een kwaliteitscontrole. "
+    "summary": "Zet een losse opdracht om in een gestructureerde prompt met doelen, randvoorwaarden, voorbeelden en een kwaliteitscontrole."
   },
   {
     "slug": "ToetsAdaptieveToetsAIAct",
@@ -475,7 +475,7 @@
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Neemt een adaptieve toets over de AI Act af, geeft studieadvies en maakt een CSV met vragen die aansluiten bij de aangeleverde kaders. "
+    "summary": "Neemt een adaptieve toets over de AI Act af, geeft studieadvies en maakt een CSV met vragen die aansluiten bij de aangeleverde kaders."
   },
   {
     "slug": "ToetsCasusOntwikkelen",
@@ -485,7 +485,7 @@
       "Cursus"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Ontwerpt een beroepscasus met toetsvragen en beoordelingscriteria waarmee studenten hun toepassing van kennis en keuzes onderbouwen. "
+    "summary": "Ontwerpt een beroepscasus met toetsvragen en beoordelingscriteria waarmee studenten hun toepassing van kennis en keuzes onderbouwen."
   },
   {
     "slug": "ToetsCriteriumGerichtInterviewOntwikkelen",
@@ -495,7 +495,7 @@
       "Cursus"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Maakt interviewvragen, vervolgvragen en beoordelingscriteria waarmee een docent de beheersing van leerdoelen kan onderzoeken. "
+    "summary": "Maakt interviewvragen, vervolgvragen en beoordelingscriteria waarmee een docent de beheersing van leerdoelen kan onderzoeken."
   },
   {
     "slug": "ToetsDrieVarianten",
@@ -504,7 +504,7 @@
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Vergelijkt drie toetsvormen voor het eerste jaar en werkt de gekozen vorm uit met twee feedbackmomenten en een eindbeoordeling. "
+    "summary": "Vergelijkt drie toetsvormen voor het eerste jaar en werkt de gekozen vorm uit met twee feedbackmomenten en een eindbeoordeling."
   },
   {
     "slug": "ToetsEntreetoetsAIAct",
@@ -513,7 +513,7 @@
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Brengt met 25 meerkeuzevragen de voorkennis over de Europese AI Act in kaart en geeft feedback op de antwoorden en het bereikte kennisniveau. "
+    "summary": "Brengt met 25 meerkeuzevragen de voorkennis over de Europese AI Act in kaart en geeft feedback op de antwoorden en het bereikte kennisniveau."
   },
   {
     "slug": "ToetsItemsTestvisionOntwikkelen",
@@ -522,7 +522,7 @@
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Genereert gesloten toetsvragen op basis van leerdoelen en lesmateriaal en levert deze aan in een gestructureerd CSV bestand voor verwerking in TestVision. "
+    "summary": "Genereert gesloten toetsvragen op basis van leerdoelen en lesmateriaal en levert deze aan in een gestructureerd CSV bestand voor verwerking in TestVision."
   },
   {
     "slug": "ToetsMeerkeuzevragenOntwikkelen",
@@ -531,7 +531,7 @@
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Ontwikkelt meerkeuzevragen op basis van leerdoelen en vakinhoud, met een duidelijke vraagstelling, een correct antwoord en geloofwaardige afleiders. "
+    "summary": "Ontwikkelt meerkeuzevragen op basis van leerdoelen en vakinhoud, met een duidelijke vraagstelling, een correct antwoord en geloofwaardige afleiders."
   },
   {
     "slug": "ToetsNulMetingAIAct",
@@ -540,7 +540,7 @@
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Brengt het beginniveau van deelnemers over de AI Act en aanverwante regelgeving in kaart met adaptieve meerkeuzevragen en gerichte feedback. "
+    "summary": "Brengt het beginniveau van deelnemers over de AI Act en aanverwante regelgeving in kaart met adaptieve meerkeuzevragen en gerichte feedback."
   },
   {
     "slug": "ToetsOefenen",
@@ -550,7 +550,7 @@
       "Student"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Laat studenten gericht oefenen met toepassingsvragen over de leerstof en geeft na ieder antwoord inhoudelijke feedback op basis van het aangeleverde materiaal. "
+    "summary": "Laat studenten gericht oefenen met toepassingsvragen over de leerstof en geeft na ieder antwoord inhoudelijke feedback op basis van het aangeleverde materiaal."
   },
   {
     "slug": "ToetsOntwikkelen",
@@ -559,7 +559,7 @@
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Ontwikkelt een toets op het gewenste niveau met passende vraagvormen, zoals meerkeuzevragen, casusvragen en open vragen, inclusief antwoorden en onderbouwing. "
+    "summary": "Ontwikkelt een toets op het gewenste niveau met passende vraagvormen, zoals meerkeuzevragen, casusvragen en open vragen, inclusief antwoorden en onderbouwing."
   },
   {
     "slug": "ToetsplanEnInstructie",
@@ -569,7 +569,7 @@
       "Toetsing"
     ],
     "image": "images/Cursus.png",
-    "summary": "Ontwikkelt een toetsplan en toetsinstructie met beoordelingscriteria, cesuurbepaling, berekening van het resultaat en afspraken over de evaluatie van de toets. "
+    "summary": "Ontwikkelt een toetsplan en toetsinstructie met beoordelingscriteria, cesuurbepaling, berekening van het resultaat en afspraken over de evaluatie van de toets."
   },
   {
     "slug": "ToetsplanKwaliteitControleren",
@@ -578,7 +578,7 @@
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Analyseert een bestaand toetsplan op onderwijskundige samenhang, toetskwaliteit, beheersingsniveau, academische integriteit en risico’s van generatieve AI. "
+    "summary": "Analyseert een bestaand toetsplan op onderwijskundige samenhang, toetskwaliteit, beheersingsniveau, academische integriteit en risico’s van generatieve AI."
   },
   {
     "slug": "ToetsplanOntwikkelen",
@@ -588,7 +588,7 @@
       "Cursus"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Begeleidt docenten stapsgewijs bij het opstellen van een toetsplan waarin leerdoelen, toetsvormen, opdrachten en beoordeling op elkaar worden afgestemd. "
+    "summary": "Begeleidt docenten stapsgewijs bij het opstellen van een toetsplan waarin leerdoelen, toetsvormen, opdrachten en beoordeling op elkaar worden afgestemd."
   },
   {
     "slug": "ToetsvormAIAnalyse",
@@ -597,7 +597,7 @@
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Onderzoekt waar AI het werk van studenten kan overnemen en adviseert hoe hun eigen prestaties zichtbaar blijven. "
+    "summary": "Onderzoekt waar AI het werk van studenten kan overnemen en adviseert hoe hun eigen prestaties zichtbaar blijven."
   },
   {
     "slug": "ToetsvormAIRobuustOntwikkelen",
@@ -606,7 +606,7 @@
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Ontwerpt alternatieve toetsvormen waarmee studenten bij gebruik van generatieve AI hun eigen kennis en beroepsmatig handelen kunnen aantonen. "
+    "summary": "Ontwerpt alternatieve toetsvormen waarmee studenten bij gebruik van generatieve AI hun eigen kennis en beroepsmatig handelen kunnen aantonen."
   },
   {
     "slug": "ToetsvormenOntwikkelen",
@@ -615,7 +615,7 @@
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Beschrijft verschillende toetsvormen en geeft per toetsvorm aan in welke mate deze geschikt is voor het beoordelen van kennis, vaardigheden en gedrag. "
+    "summary": "Beschrijft verschillende toetsvormen en geeft per toetsvorm aan in welke mate deze geschikt is voor het beoordelen van kennis, vaardigheden en gedrag."
   },
   {
     "slug": "ToetsvormenToegankelijkheid",
@@ -624,6 +624,6 @@
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Analyseert de toegankelijkheid van toetsvormen voor studenten met een functiebeperking en adviseert over passende aanpassingen en gelijkwaardige alternatieven. "
+    "summary": "Analyseert de toegankelijkheid van toetsvormen voor studenten met een functiebeperking en adviseert over passende aanpassingen en gelijkwaardige alternatieven."
   }
 ]
