@@ -46,12 +46,12 @@
   },
   {
     "slug": "CursusLessenserieOntwikkelen",
-    "title": "Een serie van vijf lessen ontwerpen",
+    "title": "Een lessenserie ontwerpen",
     "tags": [
       "Onderwijs"
     ],
     "image": "images/Onderwijs.png",
-    "summary": "Ontwerpt een samenhangende serie van vijf lessen met leerdoelen, voorbereiding, activiteiten tijdens de bijeenkomst en verwerking achteraf. "
+    "summary": "Ontwerpt een samenhangende lessenserie met leerdoelen, voorbereiding, bijeenkomst, verwerking en feedback. "
   },
   {
     "slug": "CursusOnderwijskundigontwerperDocentOntwikkelen",
@@ -120,12 +120,12 @@
   },
   {
     "slug": "Cursusprogramma-10-weekse-leerbogenOntwikkelen",
-    "title": "Een leerboog van tien weken ontwerpen",
+    "title": "Een leerboog met formatieve feedback ontwerpen",
     "tags": [
       "Cursus"
     ],
     "image": "images/Cursus.png",
-    "summary": "Verdeelt de studielast over tien weken en verbindt opeenvolgende leeractiviteiten met feedback en toetsing. "
+    "summary": "Verbindt cursusdoelen, studiebelasting, wekelijkse feedback en toetsing in een leerboog. "
   },
   {
     "slug": "CursusprogrammaOntwikkelen",
