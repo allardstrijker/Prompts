@@ -1,9 +1,9 @@
 ---
 title: "Les in vijf fasen plannen"
 model: gemini-3.5-flash-lite
-image: "images/Curriculumontwikkeling.png"
+image: "images/Les.png"
 tags:
-  - "Curriculumontwikkeling"
+  - "Les"
 wat_doet_het: |
   Verdeelt een bijeenkomst van 175 minuten over vijf fasen en koppelt de activiteiten van docent en student aan toetscriteria.
 voorbeelden:
