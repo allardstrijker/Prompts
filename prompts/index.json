@@ -270,6 +270,15 @@
     "summary": "Begeleidt een fictief dobbelspel waarin studenten de uitkomsten van vier rondes bijhouden en de invloed van toeval bespreken. "
   },
   {
+    "slug": "LesTPACK",
+    "title": "TPACK gebruiken voor een werkvorm",
+    "tags": [
+      "Les"
+    ],
+    "image": "images/Les.png",
+    "summary": "Stelt drie passende werkvormen voor op basis van cursusdoelen en werkt de gekozen werkvorm uit met instructies voor ontwerp, uitvoering en beoordeling. "
+  },
+  {
     "slug": "LesVijfFasen",
     "title": "Les in vijf fasen plannen",
     "tags": [
