@@ -3,7 +3,6 @@ title: "Berenjacht als dobbelspel"
 model: gemini-3.5-flash-lite
 image: "images/Les.png"
 tags:
-  - "Les"
   - "Voorbeeld"
 wat_doet_het: |
   Begeleidt een fictief dobbelspel waarin studenten de uitkomsten van vier rondes bijhouden en de invloed van toeval bespreken.
