@@ -1,9 +1,9 @@
 ---
 title: "Prestatiecriteria uitwerken met Miller"
 model: gemini-3.5-flash-lite
-image: "images/Curriculumontwikkeling.png"
+image: "images/Opleiding.png"
 tags:
-  - "Curriculumontwikkeling"
+  - "Opleiding"
 wat_doet_het: |
   Vertaalt deeltaken en prestaties naar observeerbare criteria voor de vier niveaus van Miller en zet deze in een tabel.
 voorbeelden:

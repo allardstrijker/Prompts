@@ -1,9 +1,9 @@
 ---
 title: "Strategische thema’s verbinden met het werkveld"
 model: gemini-3.5-flash-lite
-image: "images/Curriculumontwikkeling.png"
+image: "images/Opleiding.png"
 tags:
-  - "Curriculumontwikkeling"
+  - "Opleiding"
 wat_doet_het: |
   Verbindt twee tot vier thema’s uit de onderwijsvisie met beroepsontwikkelingen en het beoogde eindniveau.
 voorbeelden:

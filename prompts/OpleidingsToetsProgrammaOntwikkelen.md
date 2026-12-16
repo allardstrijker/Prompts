@@ -1,9 +1,9 @@
 ---
 title: "Een opleidingsprogramma en toetsprogramma ontwerpen"
 model: gemini-3.5-flash-lite
-image: "images/Curriculumontwikkeling.png"
+image: "images/Opleiding.png"
 tags:
-  - "Curriculumontwikkeling"
+  - "Opleiding"
 wat_doet_het: |
   Verdeelt cursussen, studiepunten, deeltaken en strategische thema’s over de leerjaren en koppelt deze aan toetsing.
 voorbeelden:
