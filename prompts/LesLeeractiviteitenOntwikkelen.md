@@ -7,7 +7,7 @@ tags:
 wat_doet_het: |
   Koppelt de activiteiten van docent en student in vijf lesfasen aan leerdoelen en toetscriteria.
 voorbeelden:
-  - titel: "Oorspronkelijk voorbeeld"
+  - titel: "2025DGAI"
     tekst: |
       **Instelling:** HBO
       **Opleiding:** Media, Onderzoek en Innovatie

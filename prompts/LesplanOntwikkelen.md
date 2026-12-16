@@ -7,32 +7,31 @@ tags:
 wat_doet_het: |
   Begeleidt docenten bij het ontwerpen van een samenhangend lesplan met concrete leerdoelen, activerende werkvormen, een tijdsplanning en formatieve evaluatie.
 voorbeelden:
-  - titel: "Oorspronkelijk voorbeeld"
+  - titel: "2025DGAI"
     tekst: |
-      Instelling: HBO
-      Opleiding: Media, Onderzoek en Innovatie
-      Cursus: Digitale Geletterdheid en AI
-      Niveau: Propedeuse (jaar 1) HBO
-      Miller: Knows How
-      Zelcom: Laag
-      Studiepunten (EC): 5 EC
-      Toetsvorm: Casustoets (met realistische beroepssituatie)
-      Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
-      Toetscode: 2025DGAI
-      Afnameperiode: Start 1 september, studiejaar 2026–2027
-      Herkansingsvorm: Casus
-      Beoordeling: Individueel, op basis van rubric
-      Cursusdoelen: 
-      4. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
-      Lesdoelen: 
-      4.1. Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
-      4.2. Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
-      4.3. Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
-      4.4. Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
+      **Instelling:** HBO
+      **Opleiding:** Media, Onderzoek en Innovatie
+      **Cursus:** Digitale Geletterdheid en AI
+      **Niveau:** Propedeuse (jaar 1) HBO
+      **Miller:** Knows How
+      **Zelcom:** Laag
+      **Studiepunten (EC):** 5 EC
+      **Toetsvorm:** Casustoets (met realistische beroepssituatie)
+      **Afnamevorm:** Digitaal, Testvision. Schoolyear, BYOD, individueel
+      **Toetscode:** 2025DGAI
+      **Afnameperiode:** Start 1 september, studiejaar 2026–2027
+      **Herkansingsvorm:** Casus
+      **Beoordeling:** Individueel, op basis van rubric
+      **Cursusdoelen:** 
+      5. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+      **Lesdoelen:**
+      5.1. Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
+      5.2. Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
+      5.3. Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
+      5.4. Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
       
       De les is op locatie met 24 studenten in groepjes van vier. Beschikbaar zijn 30 minuten individuele voorbereiding, 120 minuten bijeenkomst en 30 minuten individuele verwerking.
-      
-      Nummering: lees 4 en 4.1 tot en met 4.4 hier als lokale nummers van dit voorbeeld. Koppel de inhoud aan cursusdoel 5, Kritisch omgaan met AI, uit het volledige cursusoverzicht. Gebruik de lestitels voor de koppeling.
+
   - titel: "Respons berekenen"
     tekst: |
       **Onderwerp en opleiding**

@@ -8,28 +8,29 @@ tags:
 wat_doet_het: |
   Laat studenten gericht oefenen met toepassingsvragen over de leerstof en geeft na ieder antwoord inhoudelijke feedback op basis van het aangeleverde materiaal.
 voorbeelden:
-  - titel: "Oorspronkelijk voorbeeld"
+  - titel: "2025DGAI"
     tekst: |
-      Instelling: HBO
-      Opleiding: Media, Onderzoek en Innovatie
-      Cursus: Digitale Geletterdheid en AI
-      Niveau: Propedeuse (jaar 1) HBO
-      Miller: Knows How
-      Zelcom: Laag
-      Studiepunten (EC): 5 EC
-      Toetsvorm: Casustoets (met realistische beroepssituatie)
-      Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
-      Toetscode: 2025DGAI
-      Afnameperiode: Start 1 september, studiejaar 2026–2027
-      Herkansingsvorm: Casus
-      Beoordeling: Individueel, op basis van rubric
-      Cursusdoelen: 
-      - Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
-      Lesdoelen: 
-      - Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
-      - Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
-      - Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
-      - Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
+      **Instelling:** HBO
+      **Opleiding:** Media, Onderzoek en Innovatie
+      **Cursus:** Digitale Geletterdheid en AI
+      **Niveau:** Propedeuse (jaar 1) HBO
+      **Miller:** Knows How
+      **Zelcom:** Laag
+      **Studiepunten (EC):** 5 EC
+      **Toetsvorm:** Casustoets (met realistische beroepssituatie)
+      **Afnamevorm:** Digitaal, Testvision. Schoolyear, BYOD, individueel
+      **Toetscode:** 2025DGAI
+      **Afnameperiode:** Start 1 september, studiejaar 2026–2027
+      **Herkansingsvorm:** Casus
+      **Beoordeling:** Individueel, op basis van rubric
+      **Cursusdoelen:** 
+      1. Begrip van basisprincipes en technologieën van AI -Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.
+      2. Ontwikkelen van digitale vaardigheden en AI - Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.
+      3. Toepassen van generatieve AI in beroep -AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.
+      4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI - Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.
+      5. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+      6. Innovatie met generatieve AI - AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.
+      7. Ontwikkelen en uitvoeren van visie en beleid - AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing.
       
       Mijn eigen samenvatting. Behandelde leerstof bij kritisch omgaan met AI: een bronvermelding is een aanwijzing, geen bewijs. Controleer auteur, titel en datum bij de uitgever. Vergelijk de bewering met de oorspronkelijke passage. Een bestaande publicatie kan iets anders beweren dan de samenvatting. Is de passage niet te vinden, markeer de claim als onbevestigd. Een vrijwillige enquête onder één klas rechtvaardigt geen conclusie over alle studenten. Oefen uitsluitend de behandelde broncontrole en de reikwijdte van conclusies. Wacht na elke vraag op mijn antwoord.
   - titel: "Steekproef en populatie"

@@ -7,22 +7,22 @@ tags:
 wat_doet_het: |
   Ontwerpt een samenhangende lessenserie met leerdoelen, voorbereiding, bijeenkomst, verwerking en feedback.
 voorbeelden:
-  - titel: "Oorspronkelijk voorbeeld"
+  - titel: "2025DGAI"
     tekst: |
-      Instelling: HBO
-      Opleiding: Media, Onderzoek en Innovatie
-      Cursus: Digitale Geletterdheid en AI
-      Niveau: Propedeuse (jaar 1) HBO
-      Miller: Knows How
-      Zelcom: Laag
-      Studiepunten (EC): 5 EC
-      Toetsvorm: Casustoets (met realistische beroepssituatie)
-      Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
-      Toetscode: 2025DGAI
-      Afnameperiode: Start 1 september, studiejaar 2026–2027
-      Herkansingsvorm: Casus
-      Beoordeling: Individueel, op basis van rubric
-      Cursusdoelen: 
+      **Instelling:** HBO
+      **Opleiding:** Media, Onderzoek en Innovatie
+      **Cursus:** Digitale Geletterdheid en AI
+      **Niveau:** Propedeuse (jaar 1) HBO
+      **Miller:** Knows How
+      **Zelcom:** Laag
+      **Studiepunten (EC):** 5 EC
+      **Toetsvorm:** Casustoets (met realistische beroepssituatie)
+      **Afnamevorm:** Digitaal, Testvision. Schoolyear, BYOD, individueel
+      **Toetscode:** 2025DGAI
+      **Afnameperiode:** Start 1 september, studiejaar 2026–2027
+      **Herkansingsvorm:** Casus
+      **Beoordeling:** Individueel, op basis van rubric
+      **Cursusdoelen:** 
       1. Begrip van basisprincipes en technologieën van AI -Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.
       2. Ontwikkelen van digitale vaardigheden en AI - Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.
       3. Toepassen van generatieve AI in beroep -AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.

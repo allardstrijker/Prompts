@@ -7,22 +7,29 @@ tags:
 wat_doet_het: |
   Vertaalt deeltaken en prestaties naar observeerbare criteria voor de vier niveaus van Miller en zet deze in een tabel.
 voorbeelden:
-  - titel: "Oorspronkelijk voorbeeld"
+  - titel: "2025DGAI"
     tekst: |
-      Instelling: HBO
-      Opleiding: Media, Onderzoek en Innovatie
-      Niveau: leerjaar 1, Miller, Can Do
-      Leerdoelen:
-      Kerntaak 5: Kritisch omgaan met AI
-      Prestatie 5: De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
-      Deeltaak 5.1: Analyseren van informatiebronnen
-      Prestatie 5.1: De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
-      Deeltaak 5.2: Beoordelen van AI-toepassingen
-      Prestatie 5.2: De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
-      Deeltaak 5.3: Kritisch bevragen van inhoud
-      Prestatie 5.3: De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
-      Deeltaak 5.4: Ontwikkelen van bewustzijn over bias en manipulatie
-      Prestatie 5.4: De deelnemer kan bias en manipulatie herkennen in AI-systemen en verantwoord daarmee omgaan.
+      **Instelling:** HBO
+      **Opleiding:** Media, Onderzoek en Innovatie
+      **Cursus:** Digitale Geletterdheid en AI
+      **Niveau:** Propedeuse (jaar 1) HBO
+      **Miller:** Knows How
+      **Zelcom:** Laag
+      **Studiepunten (EC):** 5 EC
+      **Toetsvorm:** Casustoets (met realistische beroepssituatie)
+      **Afnamevorm:** Digitaal, Testvision. Schoolyear, BYOD, individueel
+      **Toetscode:** 2025DGAI
+      **Afnameperiode:** Start 1 september, studiejaar 2026–2027
+      **Herkansingsvorm:** Casus
+      **Beoordeling:** Individueel, op basis van rubric
+      **Cursusdoelen:** 
+      1. Begrip van basisprincipes en technologieën van AI -Inzicht in hoe AI werkt en hoe je het herkent en toepast in praktijkgerichte situaties.
+      2. Ontwikkelen van digitale vaardigheden en AI - Vaardigheden ontwikkelen om effectief met AI-systemen te werken, inclusief informatie zoeken en promptgebruik.
+      3. Toepassen van generatieve AI in beroep -AI inzetten binnen je vakgebied en de impact op beroep en onderwijs begrijpen.
+      4. Begrip van ethiek, wetgeving en maatschappelijke impact van AI - Ethische, juridische en maatschappelijke overwegingen bij het gebruik van AI herkennen en toepassen.
+      5. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+      6. Innovatie met generatieve AI - AI inzetten voor creatieve en toekomstgerichte oplossingen in je werkveld.
+      7. Ontwikkelen en uitvoeren van visie en beleid - AI integreren in beleidsontwikkeling en onderwijs, inclusief verantwoorde toetsing.
       
       Module: Digitale Geletterdheid en AI. Gebruik kerntaak 5 en de deeltaken hierboven als invoer. Gebruik bij deze kerntaak de volgende criteria als concept. Prestatiecriteria: de student controleert de herkomst van een claim, vergelijkt deze met de bron en motiveert de bruikbaarheid voor een mediaproduct.
       Kennis: herkomst, bewijskracht en selectiebias. Vaardigheden: een bron terugvinden, vergelijken en de conclusie onderbouwen. Houding: twijfel expliciet melden en eigen aannames controleren.
