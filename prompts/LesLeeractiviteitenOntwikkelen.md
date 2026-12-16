@@ -9,42 +9,35 @@ wat_doet_het: |
 voorbeelden:
   - titel: "Oorspronkelijk voorbeeld"
     tekst: |
-      Instelling: HBO
-      Opleiding: Media, Onderzoek en Innovatie
-      Cursus: Digitale Geletterdheid en AI
-      Niveau: Propedeuse (jaar 1) HBO
-      Miller: Knows How
-      Zelcom: Laag
-      Studiepunten (EC): 5 EC
-      Toetsvorm: Casustoets (met realistische beroepssituatie)
-      Afnamevorm: Digitaal, Testvision. Schoolyear, BYOD, individueel
-      Toetscode: 2025DGAI
-      Afnameperiode: Start 1 september, studiejaar 2026–2027
-      Herkansingsvorm: Casus
-      Beoordeling: Individueel, op basis van rubric
-      Cursusdoelen: 
-      4. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
+      **Instelling:** HBO
+      **Opleiding:** Media, Onderzoek en Innovatie
+      **Cursus:** Digitale Geletterdheid en AI
+      **Niveau:** Propedeuse (jaar 1) HBO
+      **Miller:** Knows How
+      **Zelcom:** Laag
+      **Studiepunten (EC):** 5 EC
+      **Toetsvorm:** Casustoets (met realistische beroepssituatie)
+      **Afnamevorm:** Digitaal, Testvision. Schoolyear, BYOD, individueel
+      **Toetscode:** 2025DGAI
+      **Afnameperiode:** Start 1 september, studiejaar 2026–2027
+      **Herkansingsvorm:** Casus
+      **Beoordeling:** Individueel, op basis van rubric
+      **Cursusdoelen:** 
+      5. Kritisch omgaan met AI -AI-systemen en bronnen analyseren, beoordelen en bewust omgaan met risico’s zoals bias en manipulatie.
       Lesdoelen: 
-      4.1. Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
-      4.2. Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
-      4.3. Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
-      4.4. Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
+      5.1. Kritisch omgaan met AI – De deelnemer kan AI-uitvoer kritisch analyseren en beoordelen op betrouwbaarheid en toepasbaarheid.
+      5.2. Analyseren van informatiebronnen – De deelnemer kan informatiebronnen, ook gegenereerd door AI, analyseren op inhoud, herkomst en waarde.
+      5.3. Beoordelen van AI-toepassingen – De deelnemer kan AI-toepassingen evalueren op bruikbaarheid, ethiek en effectiviteit.
+      5.4. Kritisch bevragen van inhoud – De deelnemer kan inhoud van AI-uitvoer kritisch bevragen en verifiëren.
       
       Beoordeel of de student bij een gegenereerde claim de oorspronkelijke bron vindt, een afwijking aanwijst en de bruikbaarheid voor een publicatie beargumenteert. Gebruik deze criteria bij het feedbackmoment in fase 4.
-      
-      Nummering: lees 4 en 4.1 tot en met 4.4 hier als lokale nummers van dit voorbeeld. Koppel de inhoud aan cursusdoel 5, Kritisch omgaan met AI, uit het volledige cursusoverzicht. Gebruik de lestitels voor de koppeling.
-      
+          
       **Oorspronkelijke ontwerpcontext ter bevestiging**
       * Houd strikt vast aan de 5-fasen structuur en tijdsindeling (15-30-90-25-15 minuten).
-      
       2. Werk Fase 1 uit: Activatie & Contextualisering (15 min) met activerende opening.
-      
       3. Werk Fase 2 uit: Doelgerichte Instructie & BOK Kennis (30 min) met kennisoverdracht.
-      
       4. Werk Fase 3 uit: Beroepsgerichte Verwerking & BOKSA Vaardigheden (90 min) met praktijktoepassing.
-      
       5. Werk Fase 4 uit: Formatieve Leeractiviteit & Synthese (25 min) met verplichte formatieve toetsing.
-      
       6. Werk Fase 5 uit: Transfer & Beroepshouding (15 min) met reflectie en vooruitblik.
   - titel: "Argumenteren"
     tekst: |
