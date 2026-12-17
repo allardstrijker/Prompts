@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="style.css?v=90workflow">
   <script src="vendor/mammoth.browser.min.js"></script>
   <script>if(location.protocol==='file:')document.write('<script src="lokaal.js?v=90workflow"><\/script>')</script>
+  <link rel="stylesheet" href="kolommen.css?v=1">
 </head>
 <body>
 
@@ -25,7 +26,7 @@
   </div>
 </header>
 
-<main class="workspace" id="workspace">
+<main class="workspace as-layout" id="workspace">
   <!-- KOLOM 1 (25%): Menublokken -->
   <aside class="col-sidebar" id="sidebar">
     <div class="sidebar-controls">
@@ -117,7 +118,7 @@
   </section>
 
   <!-- KOLOM 3 (25%): Toelichting & Voorbeelden -->
-  <aside class="col-right">
+  <aside class="col-right as-right">
     <div class="panel">
       <h4 style="margin-top:0;">Wat doet de prompt?</h4>
       <div id="detail-uitleg" style="font-size:0.92rem; line-height:1.55;"></div>
@@ -138,7 +139,21 @@
       <h4 style="margin-top:0;">Voorbeelden</h4><p>Alleen het gekozen voorbeeld gaat mee bij kopiëren of uitvoeren met voorbeeld.</p><button class="btn-sec" id="wijzig">Voorbeelden bewerken</button><button class="btn-sec" id="herstelvb">Uit bestand herstellen</button>
       <div id="detail-voorbeeld" class="voorbeeld-box"></div><details id="ref"><summary>Referentiemateriaal bekijken</summary><div id="materiaal"></div></details>
     </div>
-  </aside>
+    <div class="as-box as-links" role="navigation" aria-label="Andere websites">
+    <h2>Andere websites</h2>
+      <a href="https://www.allardstrijker.nl/">Allard Strijker</a>
+      <a href="https://ainieuws.allardstrijker.nl/">AI nieuws</a>
+      <a href="https://allardstrijker.github.io/toetsingai/">AI en toetsing</a>
+      <a href="https://allardstrijker.github.io/21ev/">Algemene vaardigheden</a>
+      <a href="https://avatars.allardstrijker.nl/">Collegiale consultatie</a>
+      <a href="https://curriculumontwikkeling.allardstrijker.nl/">Curriculumontwikkeling</a>
+      <a href="https://allardstrijker.github.io/CRCPLNNR/">Curriculumplanner</a>
+      <a href="https://allardstrijker.github.io/CRCPLNNRHBO/">Curriculumplanner hbo</a>
+      <a href="https://allardstrijker.github.io/DGAI2026/">Digitale geletterdheid en AI</a>
+      <a href="https://allardstrijker.github.io/Mindmaps/">Mindmaps</a>
+      <a href="https://prompts.allardstrijker.nl/" aria-current="true">Prompts</a>
+      <a href="https://toetsing.allardstrijker.nl/">Toetsing</a>
+  </div></aside>
 </main>
 
 <!-- API-sleutel Modal -->
