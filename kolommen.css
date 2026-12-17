@@ -91,3 +91,9 @@
   .as-layout.sidebar-collapsed { grid-template-columns: minmax(0,1fr); }
   .as-layout > .col-sidebar { max-height: 16rem; position: static; }
 }
+
+#rapport {width:min(94vw,60rem);max-height:90dvh;padding:1rem;overflow:auto;overflow-wrap:anywhere}
+#rapport article {margin:1rem 0;padding:1rem;border:1px solid #dfcec6;border-top:3px solid #d32b10;border-radius:.6rem}
+#rapport summary {cursor:pointer;color:#98210e;padding:.4rem 0}
+#rapport pre {white-space:pre-wrap;font:inherit}
+#rapport form {position:sticky;top:0;background:white}

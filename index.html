@@ -30,6 +30,7 @@
   <!-- KOLOM 1 (25%): Menublokken -->
   <aside class="col-sidebar" id="sidebar">
     <div class="sidebar-controls">
+      <a href="?controle=1">Controle van de voorbeelden</a>
       <button class="btn" id="maak" onclick="startSjabloon()">Nieuwe prompt</button>
       <div class="zoekregel"><input type="search" name="promptfilter" id="zoekbalk" aria-label="Zoek prompt" autocomplete="off" placeholder="Zoek prompt..." oninput="filterPrompts()"><button type="button" class="btn-sec" onclick="wisZoektekst()">Wis</button></div>
       <div id="aantal" role="status"></div>
@@ -228,5 +229,14 @@
   </form>
 </dialog>
 <script src="workflow.js?v=90workflow"></script>
+<dialog id="rapport" aria-label="Controle van de voorbeelden">
+  <form method="dialog"><button class="btn">Terug naar de bibliotheek</button></form>
+  <div id="rapportIntro"></div>
+  <input type="search" aria-label="Zoeken in het rapport" placeholder="Zoek op titel of invoerveld">
+  <select aria-label="Bewerking"><option value="">Alle prompts</option><option>Context aangepast</option><option>Werkwijze behouden</option></select>
+  <p role="status">Rapport laden…</p>
+  <div id="rapportTekst"></div>
+</dialog>
+<script src="controle.js"></script>
 </body>
 </html>
