@@ -37,3 +37,8 @@ Kies Verder met dit antwoord onder het gewenste antwoord. Selecteer een prompt e
 
 ## Suggesties beheren
 Kies Suggesties bewerken bij Suggesties voor je workflow. Zoek op promptnaam en vink per prompt Ervoor of Erna aan. Bewaar in browser houdt je keuzes op dit apparaat bij. Opslaan als .md maakt een bestand met alle voorbeelden en suggesties. Voeg dat bestand toe aan de map prompts in je repository om de suggesties voor anderen zichtbaar te maken. De suggesties worden ook getoond bij het kiezen van een volgende stap.
+
+
+## Terminologie en invoer
+
+De bibliotheek gebruikt Onderwerp, Subonderwerp, Opleidingsdoel, Cursusdoel, Lesdoel en KVA (kennis, vaardigheden en attitude). Beoordelingscriteria zijn kwaliteitsmaatstaven, geen doelen. De invoervelden, vereiste informatie en voorbeeldlabels worden per prompt gelijk gehouden. Vraag ontbrekende informatie eerst na. Is een ontwerpgegeven niet beschikbaar, stel een concreet voorstel op, markeer het als nog niet bevestigd en vraag om akkoord. Presenteer ontbrekende officiële gegevens nooit als feiten. De bestandsnamen en deelbare links zijn behouden vanwege compatibiliteit. De lokale momentopname en index zijn bijgewerkt.

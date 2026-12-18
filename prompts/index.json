@@ -19,21 +19,21 @@
   },
   {
     "slug": "CursusBOKSA",
-    "title": "BOKSA en prestatiecriteria uitwerken",
+    "title": "KVA en cursusdoelen uitwerken",
     "tags": [
       "Cursus"
     ],
     "image": "images/Cursus.png",
-    "summary": "Vertaalt opleidingsdoelen naar benodigde kennis, vaardigheden en attitudes (BOKSA) en formuleert bijbehorende toetsbare prestatiecriteria. "
+    "summary": "Vertaalt opleidingsdoelen naar benodigde kennis, vaardigheden en attitude (KVA) en formuleert bijbehorende toetsbare cursusdoelen. "
   },
   {
     "slug": "CursusDoelenOntwikkelen",
-    "title": "Cursusdoelen uit deeltaken afleiden",
+    "title": "Cursusdoelen uit subonderwerpen afleiden",
     "tags": [
       "Cursus"
     ],
     "image": "images/Cursus.png",
-    "summary": "Ontwikkelt concrete en toetsbare cursusdoelen op basis van deeltaken, beroepsprestaties en de benodigde kennis, vaardigheden en attitudes. "
+    "summary": "Ontwikkelt concrete en toetsbare cursusdoelen op basis van subonderwerpen, opleidingsdoelen en de benodigde KVA. "
   },
   {
     "slug": "CursusHBOOntwikkelen",
@@ -42,7 +42,7 @@
       "Cursus"
     ],
     "image": "images/Cursus.png",
-    "summary": "Ontwikkelt stapsgewijs een beroepsgerichte cursus van 5 EC voor het hbo, met samenhangende leerdoelen, leeractiviteiten en toetsing volgens ADDIE en Miller. "
+    "summary": "Ontwikkelt stapsgewijs een beroepsgerichte cursus van 5 EC voor het hbo, met samenhangende cursusdoelen, leeractiviteiten en toetsing volgens ADDIE en Miller. "
   },
   {
     "slug": "CursusLessenserieOntwikkelen",
@@ -51,7 +51,7 @@
       "Onderwijs"
     ],
     "image": "images/Onderwijs.png",
-    "summary": "Ontwerpt een samenhangende lessenserie met leerdoelen, voorbereiding, bijeenkomst, verwerking en feedback. "
+    "summary": "Ontwerpt een samenhangende lessenserie met cursusdoelen, voorbereiding, bijeenkomst, verwerking en feedback. "
   },
   {
     "slug": "CursusOnderwijskundigontwerperDocentOntwikkelen",
@@ -69,7 +69,7 @@
       "Cursus"
     ],
     "image": "images/Cursus.png",
-    "summary": "Ontwikkelt een cursus voor Google Sites met leerdoelen, uitleg, opdrachten, oefenvragen en bronnen. "
+    "summary": "Ontwikkelt een cursus voor Google Sites met cursusdoelen, uitleg, opdrachten, oefenvragen en bronnen. "
   },
   {
     "slug": "CursusOnlinePerOnderdeel",
@@ -79,7 +79,7 @@
       "Toetsing"
     ],
     "image": "images/Onderwijs.png",
-    "summary": "Laat de docent per onderwerp kiezen tussen leerdoelen, inleiding, uitleg, opdracht en toets en werkt de gekozen onderdelen uit. "
+    "summary": "Laat de docent per onderwerp kiezen tussen cursusdoelen, inleiding, uitleg, opdracht en toets en werkt de gekozen onderdelen uit. "
   },
   {
     "slug": "CursusOntwikkelaar",
@@ -101,12 +101,12 @@
   },
   {
     "slug": "CursusPrestatieIndicatorenMiller",
-    "title": "Prestatiecriteria uitwerken met Miller",
+    "title": "Cursusdoelen uitwerken met Miller",
     "tags": [
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Vertaalt deeltaken en prestaties naar observeerbare criteria voor de vier niveaus van Miller en zet deze in een tabel. "
+    "summary": "Vertaalt subonderwerpen en opleidingsdoelen naar observeerbare cursusdoelen voor de vier niveaus van Miller en zet deze in een tabel. "
   },
   {
     "slug": "CursusToetsplanOntwikkelen",
@@ -134,7 +134,7 @@
       "Cursus"
     ],
     "image": "images/Cursus.png",
-    "summary": "Vertaalt cursusdoelen en BOKSA naar een concreet weekprogramma met contacttijd, zelfstudie, leeractiviteiten, feedbackmomenten en afsluitende toetsing. "
+    "summary": "Vertaalt cursusdoelen en KVA naar een concreet weekprogramma met contacttijd, zelfstudie, leeractiviteiten, feedbackmomenten en afsluitende toetsing. "
   },
   {
     "slug": "LesAPABronnenControleren",
@@ -210,7 +210,7 @@
       "Les"
     ],
     "image": "images/Les.png",
-    "summary": "Koppelt de activiteiten van docent en student in vijf lesfasen aan leerdoelen en toetscriteria. "
+    "summary": "Koppelt de activiteiten van docent en student in vijf lesfasen aan lesdoelen en toetscriteria. "
   },
   {
     "slug": "LesOpdrachtOntwikkelen",
@@ -312,7 +312,7 @@
       "Les"
     ],
     "image": "images/Les.png",
-    "summary": "Begeleidt docenten bij het ontwerpen van een samenhangend lesplan met concrete leerdoelen, activerende werkvormen, een tijdsplanning en formatieve evaluatie. "
+    "summary": "Begeleidt docenten bij het ontwerpen van een samenhangend lesplan met concrete lesdoelen, activerende werkvormen, een tijdsplanning en formatieve evaluatie. "
   },
   {
     "slug": "OnderwijsOntwerpenBOO",
@@ -348,7 +348,7 @@
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Werkt vanuit een beroepsprofiel toe naar een samenhangend programma met kerntaken, deeltaken, modules en studiepunten. "
+    "summary": "Werkt vanuit een beroepsprofiel toe naar een samenhangend programma met onderwerpen, subonderwerpen, modules en studiepunten. "
   },
   {
     "slug": "OpleidingCurriculumStartplan",
@@ -370,12 +370,12 @@
   },
   {
     "slug": "OpleidingDeeltakenOntwikkelen",
-    "title": "Deeltaken per kerntaak ontwikkelen",
+    "title": "Subonderwerpen per onderwerp ontwikkelen",
     "tags": [
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Vertaalt iedere kerntaak uit een landelijk opleidingsprofiel naar concrete deeltaken en controleert de samenhang met strategische thema’s en beroepsvereisten. "
+    "summary": "Vertaalt ieder onderwerp uit een landelijk opleidingsprofiel naar concrete subonderwerpen en controleert de samenhang met strategische thema’s en beroepsvereist"
   },
   {
     "slug": "OpleidingKadersVisieMissie",
@@ -388,12 +388,12 @@
   },
   {
     "slug": "OpleidingKerntaken",
-    "title": "Kerntaken uit een beroepsprofiel afleiden",
+    "title": "Onderwerpen uit een beroepsprofiel afleiden",
     "tags": [
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Vertaalt een landelijk opleidingsprofiel naar kerntaken op eindniveau en verbindt die met de strategische thema’s van de opleiding. "
+    "summary": "Vertaalt een landelijk opleidingsprofiel naar onderwerpen op eindniveau en verbindt die met de strategische thema’s van de opleiding. "
   },
   {
     "slug": "OpleidingNVAOControle",
@@ -406,12 +406,12 @@
   },
   {
     "slug": "OpleidingPrestatiesEindniveau",
-    "title": "Prestaties op eindniveau formuleren",
+    "title": "Opleidingsdoelen op eindniveau formuleren",
     "tags": [
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Formuleert per deeltaak maximaal drie toetscriteria die laten zien wat een startbekwame beroepsbeoefenaar moet kunnen. "
+    "summary": "Formuleert per subonderwerp maximaal drie opleidingsdoelen die laten zien wat een startbekwame beroepsbeoefenaar moet kunnen. "
   },
   {
     "slug": "OpleidingStrategischeThemas",
@@ -433,12 +433,12 @@
   },
   {
     "slug": "OpleidingVerpleegkundeKerntaken",
-    "title": "Kerntaken voor de bachelor Verpleegkunde herzien",
+    "title": "Onderwerpen voor de bachelor Verpleegkunde herzien",
     "tags": [
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Helpt een opleiding Verpleegkunde om kerntaken te herzien en de complexiteit en zelfstandigheid per taak te onderbouwen. "
+    "summary": "Helpt een opleiding Verpleegkunde om onderwerpen te herzien en de complexiteit en zelfstandigheid per taak te onderbouwen. "
   },
   {
     "slug": "OpleidingsToetsProgrammaOntwikkelen",
@@ -447,16 +447,16 @@
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Verdeelt cursussen, studiepunten, deeltaken en strategische thema’s over de leerjaren en koppelt deze aan toetsing. "
+    "summary": "Verdeelt cursussen, studiepunten, subonderwerpen en strategische thema’s over de leerjaren en koppelt deze aan toetsing. "
   },
   {
     "slug": "OpleidingsprofielKerntakenDeeltakenPrestaties",
-    "title": "Van opleidingsprofiel naar kerntaken, deeltaken en prestaties",
+    "title": "Van opleidingsprofiel naar onderwerpen, subonderwerpen en opleidingsdoelen",
     "tags": [
       "Opleiding"
     ],
     "image": "images/Opleiding.png",
-    "summary": "Vertaalt een landelijk opleidingsprofiel naar kerntaken, deeltaken, beroepsprestaties en leeruitkomsten voor het curriculum. "
+    "summary": "Vertaalt een landelijk opleidingsprofiel naar onderwerpen, subonderwerpen, beroepshandelen en opleidingsdoelen voor het curriculum. "
   },
   {
     "slug": "PromptBlogpagina",
@@ -503,7 +503,7 @@
       "Cursus"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Maakt interviewvragen, vervolgvragen en beoordelingscriteria waarmee een docent de beheersing van leerdoelen kan onderzoeken. "
+    "summary": "Maakt interviewvragen, vervolgvragen en beoordelingscriteria waarmee een docent de beheersing van cursusdoelen kan onderzoeken. "
   },
   {
     "slug": "ToetsDrieVarianten",
@@ -530,7 +530,7 @@
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Genereert gesloten toetsvragen op basis van leerdoelen en lesmateriaal en levert deze aan in een gestructureerd CSV bestand voor verwerking in TestVision. "
+    "summary": "Genereert gesloten toetsvragen op basis van cursusdoelen en lesmateriaal en levert deze aan in een gestructureerd CSV bestand voor verwerking in TestVision. "
   },
   {
     "slug": "ToetsMeerkeuzevragenOntwikkelen",
@@ -539,7 +539,7 @@
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Ontwikkelt meerkeuzevragen op basis van leerdoelen en vakinhoud, met een duidelijke vraagstelling, een correct antwoord en geloofwaardige afleiders. "
+    "summary": "Ontwikkelt meerkeuzevragen op basis van cursusdoelen en vakinhoud, met een duidelijke vraagstelling, een correct antwoord en geloofwaardige afleiders. "
   },
   {
     "slug": "ToetsNulMetingAIAct",
@@ -596,7 +596,7 @@
       "Cursus"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Begeleidt docenten stapsgewijs bij het opstellen van een toetsplan waarin leerdoelen, toetsvormen, opdrachten en beoordeling op elkaar worden afgestemd. "
+    "summary": "Begeleidt docenten stapsgewijs bij het opstellen van een toetsplan waarin cursusdoelen, toetsvormen, opdrachten en beoordeling op elkaar worden afgestemd. "
   },
   {
     "slug": "ToetsvormAIAnalyse",
@@ -605,11 +605,11 @@
       "Toetsing"
     ],
     "image": "images/Toetsing.png",
-    "summary": "Onderzoekt waar AI het werk van studenten kan overnemen en adviseert hoe hun eigen prestaties zichtbaar blijven. "
+    "summary": "Onderzoekt waar AI het werk van studenten kan overnemen en adviseert hoe hun eigen handelen en studentwerk zichtbaar blijven. "
   },
   {
     "slug": "ToetsvormAIRobuustOntwikkelen",
-    "title": "Toetsvormen ontwerpen die eigen prestaties zichtbaar maken",
+    "title": "Toetsvormen ontwerpen die eigen handelen en studentwerk zichtbaar maken",
     "tags": [
       "Toetsing"
     ],
