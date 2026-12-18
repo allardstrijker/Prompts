@@ -35,6 +35,8 @@ gespreksopeningen: ""
 bronnen: |
   Instellingsstrategie, onderwijsvisie en beleid voor toetsing en AI.
 invoervelden: ["Opleiding en domein", "Profiel en missie", "Visie en samenhang", "Beleidsfragmenten", "Status"]
+ervoor: ["OpleidingKadersVisieMissie"]
+erna: ["OpleidingThemasWerkveld","OpleidingStrategischeThemas"]
 ---
 # Strategische thema’s uit beleidsdocumenten afleiden
 

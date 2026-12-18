@@ -39,6 +39,8 @@ bronnen: |
   https://www.han.nl/opleidingen/hbo/facility-management/voltijd/praktische-info/fm-opleidingsstatuut-en-onderwijs-en-examenregeling-bacheloropleiding-facility-management.pdf
   Strategische technologie agenda Nederland https://open.overheid.nl/documenten/21220633-4dcf-4334-8f7c-c390eda7d29a/file
 invoervelden: ["Opleiding en niveau", "Visiefragment", "Werkveldvraag", "Ontwikkelingen"]
+ervoor: ["OpleidingKadersVisieMissie"]
+erna: ["OpleidingThemasWerkveld","OpleidingStrategischeThemas"]
 ---
 # Strategische thema’s verbinden met het werkveld
 

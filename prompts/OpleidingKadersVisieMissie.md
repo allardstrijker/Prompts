@@ -38,6 +38,8 @@ gespreksopeningen: ""
 bronnen: |
   Landelijk opleidingsprofiel, instellingsstrategie, onderwijsvisie, toetsbeleid, afspraken over AI, OER en toepasselijk beoordelingskader.
 invoervelden: ["Opleiding en variant", "Niveau en omvang", "Fictieve profielpassage", "Instellingsvisie", "Opleidingsvisie", "Status"]
+ervoor: ["OpleidingKadersVisieMissie"]
+erna: ["OpleidingThemasWerkveld","OpleidingStrategischeThemas"]
 ---
 # Visie, missie en beroepsopdracht formuleren
 

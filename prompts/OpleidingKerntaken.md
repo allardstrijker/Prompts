@@ -9,6 +9,8 @@ wat_doet_het: |
 voorbeelden:
   - titel: "Oorspronkelijk voorbeeld"
     tekst: |
+      **Opleidingsprofiel**
+      https://www.vereniginghogescholen.nl/system/profiles/documents/000/000/351/original/LOP_Facility_Management.pdf?1751364224
       **Context en niveau**
       Evenementenmanagement, startbekwame bachelor.
       **Doel**
@@ -29,14 +31,12 @@ voorbeelden:
       Regionaal festival met gemeente, bezoekers en leveranciers
 gespreksopeningen: ""
 bronnen: |
-  Landelijk opleidingsprofiel vereniging hogescholen -
-  https://www.vereniginghogescholen.nl/system/profiles/documents/000/000/351/original/LOP_Facility_Management.pdf?1751364224
   Visie stukken instelling -
   https://cms.web.hva.nl/sites/default/files/imported/2025-04/hva-instellingsplan-2021-2026.pdf
   Visie stukken opleiding -
   https://www.han.nl/opleidingen/hbo/facility-management/voltijd/praktische-info/fm-opleidingsstatuut-en-onderwijs-en-examenregeling-bacheloropleiding-facility-management.pdf
-invoervelden: ["Opleiding en eindniveau", "Profieltekst", "Strategische thema’s", "Beroepscontext"]
-ervoor: []
+invoervelden: ["Opleidingsprofiel", "Opleiding en eindniveau", "Profieltekst", "Strategische thema’s", "Beroepscontext"]
+ervoor: ["OpleidingKadersVisieMissie"]
 erna: ["OpleidingDeeltakenOntwikkelen"]
 ---
 # Kerntaken uit een beroepsprofiel afleiden

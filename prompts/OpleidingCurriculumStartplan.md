@@ -26,8 +26,6 @@ voorbeelden:
       Landelijk profiel beschikbaar, toetsvisie in concept, werkveldadvies ontbreekt
 gespreksopeningen: ""
 bronnen: |
-  Opgeslagen curricula uit de lokale projectbibliotheek en Google Drive (Curriculum Planner HBO Projecten/<Opleiding>/Brondocumenten).
-  Aantal en status van reeds geüploade/gekoppelde brondocumenten (uploadedProfileDoc en aanvullendeDocumenten).
   Eventueel gekozen Landelijk HBO Referentieprofiel (bijv. LOFM, HBO-i, BN2020, LOOB, Bouwkunde).
 invoervelden: ["Opleiding en domein", "Niveau en omvang", "Fase en opdracht", "Documenten en status"]
 ---

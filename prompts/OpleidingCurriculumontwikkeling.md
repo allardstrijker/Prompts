@@ -73,6 +73,8 @@ referentie: |
   ## Voorbeelden
   **Origineel leerdoel:** "De student kan een marketingplan opstellen voor een MKB-onderneming."
   **Suggestie:** "De student kan een marketingplan opstellen voor een MKB-onderneming, waarbij ze generatieve AI inzetten voor ideegeneratie en marktanalyse (Kerntaak 6.2 – Creativiteit en AI), en de AI-uitvoer kritisch beoordelen op betrouwbaarheid en toepasbaarheid (Kerntaak 5.3 – Kritisch bevragen van inhoud)."
+ervoor: ["OpleidingKadersVisieMissie"]
+erna: ["OpleidingThemasWerkveld","OpleidingStrategischeThemas"]
 ---
 # AI integreren in het curriculum
 
